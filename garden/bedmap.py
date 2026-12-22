@@ -46,6 +46,9 @@ CSS = """
 .sq.empty .ct { opacity: .75; }
 .sq.sel { box-shadow: inset 0 0 0 3px #1f3b1c, inset 0 0 0 5px #ffffff; }
 .sq:focus-visible { outline: 3px solid #1d4ed8; outline-offset: -3px; }
+.sq .pl { position: absolute; bottom: 4px; left: 4px; width: 9px; height: 9px; border-radius: 50%;
+          background: #2f6b2a; box-shadow: 0 0 0 2px #fff; }
+.sq.planned { background: #6e5440 !important; color: #f3e9d8 !important; }
 .sq .warn { position: absolute; top: 4px; right: 4px; width: 10px; height: 10px; border-radius: 50%;
             background: #b3261e; box-shadow: 0 0 0 2px #fff; }
 """
@@ -81,11 +84,11 @@ export default function (component) {
       for (let i = 0; i < b.w; i++) for (let j = 0; j < b.h; j++) covered.add(`${b.x + i},${b.y + j}`);
       const p = place(b.x, b.y, b.w, b.h);
       const sel = d.selected && d.selected[0] >= b.x && d.selected[0] < b.x + b.w && d.selected[1] >= b.y && d.selected[1] < b.y + b.h;
-      cells += `<button class="sq${sel ? " sel" : ""}" data-x="${b.x}" data-y="${b.y}"
+      cells += `<button class="sq${sel ? " sel" : ""}${b.planned ? " planned" : ""}" data-x="${b.x}" data-y="${b.y}"
         style="grid-column:${p.c + 1} / span ${p.sc};grid-row:${p.r + 1} / span ${p.sr};background:${esc(b.bg)};color:${esc(b.fg)}"
         aria-label="${esc(b.aria)}" title="${esc(b.aria)}">
         <span class="nm${String(b.name).includes(" ") ? "" : " one"}">${esc(b.name)}</span><span class="ct">${esc(b.count)}</span>
-        ${b.warn ? '<span class="warn" aria-hidden="true"></span>' : ""}</button>`;
+        ${b.warn ? '<span class="warn" aria-hidden="true"></span>' : ""}${b.planted ? '<span class="pl" aria-hidden="true"></span>' : ""}</button>`;
     }
     for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++) {
       if (covered.has(`${x},${y}`)) continue;
@@ -131,9 +134,15 @@ def colors(p: dict | None) -> tuple[str, str]:
     return FAMILY_COLORS.get(p.get("family_key", ""), DEFAULT_COLORS)
 
 
-def blocks(layout: Layout, catalog: dict, warn: set[tuple[int, int]] | None = None) -> list[dict]:
-    """One drawing block per plant (big plants cover several squares)."""
+def blocks(layout: Layout, catalog: dict, warn: set[tuple[int, int]] | None = None,
+           planted: set[tuple[int, int]] | None = None, status: dict | None = None) -> list[dict]:
+    """One drawing block per plant (big plants cover several squares).
+
+    planted: squares marked as planted (a small green dot). status: square -> (fill, text, word) for the
+    Today map; planned squares with no status are drawn as bare soil.
+    """
     warn = warn or set()
+    planted = planted or set()
     out = []
     done = set()
     for (x, y), (pid, gid) in sorted(layout.items(), key=lambda kv: (kv[0][1], kv[0][0])):
@@ -153,20 +162,34 @@ def blocks(layout: Layout, catalog: dict, warn: set[tuple[int, int]] | None = No
         else:
             count = ""
         aria = f"Row {y0 + 1}, square {x0 + 1}: {p['name'] if p else pid}, {P.plants_in(p, len(squares)) if p else ''}"
+        is_planted = any(s in planted for s in squares)
+        planned = False
+        if status is not None:
+            st_ = next((status[s] for s in squares if s in status), None)
+            if st_:
+                bg, fg, count = st_
+                aria += f", {count}"
+            else:
+                planned, count = True, "planned"
+                aria += ", planned, not planted yet"
+        elif is_planted:
+            aria += ", planted"
         out.append({
             "x": x0, "y": y0, "w": w, "h": h, "name": name, "count": count, "bg": bg, "fg": fg,
-            "aria": aria, "warn": any(s in warn for s in squares),
+            "aria": aria, "warn": any(s in warn for s in squares), "planned": planned,
+            "planted": is_planted and status is None,
         })
     return out
 
 
-def bed_map(bed: Bed, layout: Layout, catalog: dict, *, key: str, selected=None, warn=None, empty_label: str = ""):
+def bed_map(bed: Bed, layout: Layout, catalog: dict, *, key: str, selected=None, warn=None, empty_label: str = "",
+            planted=None, status=None):
     """Draw the bed. Returns the tapped square as (x, y), or None."""
     result = _bedmap(
         data={
             "cols": bed.cols,
             "rows": bed.rows,
-            "blocks": blocks(layout, catalog, warn),
+            "blocks": blocks(layout, catalog, warn, planted, status),
             "selected": list(selected) if selected else None,
             "label": f"{bed.name}, {bed.cols} by {bed.rows} feet, north at the top",
             "empty_label": empty_label,

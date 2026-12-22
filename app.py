@@ -6,12 +6,16 @@ Run it on your computer:
 
 import streamlit as st
 
-from garden import ui
+from garden import store, ui
 
 st.set_page_config(page_title="Raised bed garden", page_icon=":material/yard:", layout="wide")
 
+# Once something is planted, the app opens on Today; until then, on Start here.
+in_season = store.any_planted(ui.plan_year())
+
 pages = {
-    "start": st.Page("views/start.py", title="Start here", icon=":material/home:", default=True),
+    "today": st.Page("views/today.py", title="Today", icon=":material/today:", default=in_season),
+    "start": st.Page("views/start.py", title="Start here", icon=":material/home:", default=not in_season),
     "where": st.Page("views/where.py", title="1. Where you garden", icon=":material/location_on:"),
     "beds": st.Page("views/beds.py", title="2. Your beds", icon=":material/grid_view:"),
     "choose": st.Page("views/choose.py", title="3. What to grow", icon=":material/potted_plant:"),
@@ -24,7 +28,7 @@ ui.PAGES.update(pages)
 
 nav = st.navigation(
     {
-        "": [pages["start"]],
+        "": [pages["today"], pages["start"]],
         "Plan your garden": [pages[k] for k in ("where", "beds", "choose", "layout", "calendar")],
         "Learn": [pages["guide"], pages["about"]],
     }

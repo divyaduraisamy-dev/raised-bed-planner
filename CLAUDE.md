@@ -37,6 +37,9 @@ saves to data/garden.db. Read README.md first.
   with URL and access date). Frost dates: NOAA normals (public domain). ZIP points: Census
   Gazetteer (public domain). Downloading new copies needs the user's OK.
 - The ZIP code never leaves the computer: no online geocoding.
+- Weather (garden/weather.py): Open-Meteo only, approved by the user 2026-12-22. Send nothing but the
+  ZIP center rounded to 2 decimals; cache 3 hours; credit Open-Meteo (CC BY 4.0) where weather shows.
+  Tests never call it: build Weather objects by hand.
 
 ## Style
 - Plain language for beginners. No emojis anywhere (UI, docs, captions). Monochrome Material icons

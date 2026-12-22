@@ -1,3 +1,5 @@
+from datetime import date
+
 import streamlit as st
 
 from garden import layout as LY
@@ -110,7 +112,9 @@ for (x, y), (pid, _gid) in layout.items():
         warn.add((x, y))
 
 with map_col:
-    tapped = bed_map(bed, layout, catalog, key=f"bedmap_{bed.id}_{year}", selected=st.session_state.get("selected"), warn=warn)
+    planted_here = store.get_plantings(bed.id, year)
+    tapped = bed_map(bed, layout, catalog, key=f"bedmap_{bed.id}_{year}", selected=st.session_state.get("selected"),
+                     warn=warn, planted=set(planted_here))
     if tapped:
         st.session_state["selected"] = tapped
         planting = other if tool == "other" else tool
@@ -147,6 +151,32 @@ with info_col:
                 ui.show_note(note)
         else:
             st.write("No neighbor notes for this square.")
+        # In the ground yet? ---------------------------------------------------------------
+        st.markdown("##### Planted")
+        same = [s for s, c in layout.items() if c[0] == cell[0]]
+        pl = planted_here.get(tuple(sel))
+        if pl:
+            on, method = pl
+            how = "seeds" if method == "seeds" else "seedlings or plants"
+            st.write(f"Planted {on:%B} {on.day} as {how}.")
+            if st.button("Not planted after all", key=f"unplant_{bed.id}_{sel[0]}_{sel[1]}", type="tertiary"):
+                store.set_planted(bed.id, year, squares, cell[0], None)
+                st.rerun()
+        else:
+            methods = p["planting"]["methods"]
+            seeds_first = methods[0] == "direct_sow"
+            with st.form(f"plant_{bed.id}_{sel[0]}_{sel[1]}", border=False):
+                on = st.date_input("Planted on", value=date.today(), format="MM/DD/YYYY")
+                choices = ["Seeds", "Seedlings or plants"]
+                what = st.radio("What went in", choices, index=0 if seeds_first else 1, horizontal=True)
+                every = False
+                if len(same) > len(squares):
+                    every = st.checkbox(f"All {len(same)} {p['short'].lower()} squares in this bed", value=True)
+                if st.form_submit_button("Mark as planted", icon=":material/yard:"):
+                    store.set_planted(bed.id, year, same if every else squares, cell[0], on,
+                                      "seeds" if what == "Seeds" else "plants")
+                    st.rerun()
+            st.caption("Once something is planted, the Today page tells you when to water, feed, check and pick it.")
         if st.button("Read the plant guide", icon=":material/menu_book:", type="tertiary"):
             ui.go_to_guide(cell[0])
     elif sel:
@@ -158,7 +188,7 @@ with info_col:
 
 st.caption(
     "The number in each square is how many plants it holds. A red dot means there's something to check: "
-    "tap the square to see what. Colors show plant families."
+    "tap the square to see what. A green dot means it's planted. Colors show plant families."
 )
 ui.legend(sorted({catalog[pid]["family_key"] for pid, _ in layout.values() if pid in catalog}))
 

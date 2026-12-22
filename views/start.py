@@ -28,6 +28,12 @@ for i, (name, label, done, detail) in enumerate(ui.status(), start=1):
         with right:
             ui.page_link(name, "Open" if done else "Start", icon=":material/arrow_forward:")
 
+st.info(
+    "Once something is in the ground, mark it as planted on the Layout page. The **Today** page then tells you "
+    "when to water (going by the weather), feed, check for pests and pick.",
+    icon=":material/today:",
+)
+
 with st.expander("How the planning works"):
     st.markdown(
         """

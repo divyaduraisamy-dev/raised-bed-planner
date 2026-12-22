@@ -18,8 +18,11 @@ steps:
 The **Plant guide** covers each plant stage by stage: what it needs, what to watch for, common
 problems with hands-on fixes, and when and how to harvest.
 
-Coming next: the season helper (a Today list, watering that follows the weather, and reminders of
-what to watch for as plants grow).
+**Today** is the season helper. Mark squares as planted on the Layout page, and Today lists what the
+garden needs: watering that goes by recent rain and the forecast, feeding at the right stage, what
+to check for as plants grow, and when to pick. The bed map colors each square by what it needs, frost
+and heat warnings come from the forecast, and "See another day" previews any date. Reminders stay
+inside the app.
 
 ## Run it
 
@@ -40,7 +43,9 @@ Tests: `uv run pytest`
 
 - `data/garden.db`: your beds, plant list and layouts, on your computer only (not in git). Delete it
   to start over.
-- Nothing is sent anywhere. The ZIP code lookup uses files stored with the app.
+- The ZIP code lookup uses files stored with the app. The only thing that leaves your computer is the
+  weather request: the ZIP code's center point, rounded to two decimals, sent to Open-Meteo
+  (https://open-meteo.com, free for personal use, data under CC BY 4.0), cached for 3 hours.
 
 ## Where the information comes from
 

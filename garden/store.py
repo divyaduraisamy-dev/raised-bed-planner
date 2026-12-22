@@ -10,6 +10,7 @@ import os
 import sqlite3
 from contextlib import contextmanager
 from dataclasses import dataclass
+from datetime import date, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -27,6 +28,26 @@ CREATE TABLE IF NOT EXISTS beds (
     position INTEGER NOT NULL DEFAULT 0
 );
 CREATE TABLE IF NOT EXISTS wishlist (plant_id TEXT PRIMARY KEY, squares INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS plantings (
+    bed_id INTEGER NOT NULL,
+    year INTEGER NOT NULL,
+    x INTEGER NOT NULL,
+    y INTEGER NOT NULL,
+    plant_id TEXT NOT NULL,
+    planted_on TEXT NOT NULL,
+    method TEXT NOT NULL,
+    PRIMARY KEY (bed_id, year, x, y)
+);
+CREATE TABLE IF NOT EXISTS log (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    day TEXT NOT NULL,
+    kind TEXT NOT NULL,
+    task TEXT NOT NULL,
+    bed_id INTEGER,
+    plant_id TEXT,
+    note TEXT
+);
+CREATE TABLE IF NOT EXISTS cache (key TEXT PRIMARY KEY, saved_at TEXT NOT NULL, value TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS squares (
     bed_id INTEGER NOT NULL,
     year INTEGER NOT NULL,
@@ -213,3 +234,84 @@ def set_layout(bed_id: int, year: int, layout: Layout) -> None:
 def years_with_layouts() -> list[int]:
     with connect() as con:
         return [y for (y,) in con.execute("SELECT DISTINCT year FROM squares ORDER BY year")]
+
+
+# What's actually in the ground ---------------------------------------------------------------
+# A planting is kept per square, with the plant it was for. If the square's plan changes to another
+# plant, the old planting no longer matches and is ignored.
+
+Planting = tuple[date, str]  # (planted on, "seeds" or "plants")
+
+
+def get_plantings(bed_id: int, year: int) -> dict[tuple[int, int], Planting]:
+    layout = get_layout(bed_id, year)
+    with connect() as con:
+        rows = con.execute(
+            "SELECT x, y, plant_id, planted_on, method FROM plantings WHERE bed_id = ? AND year = ?", (bed_id, year)
+        ).fetchall()
+    out = {}
+    for x, y, pid, on, method in rows:
+        if layout.get((x, y), (None,))[0] == pid:
+            out[(x, y)] = (date.fromisoformat(on), method)
+    return out
+
+
+def set_planted(bed_id: int, year: int, squares: list[tuple[int, int]], plant_id: str, on: date | None, method: str = "seeds") -> None:
+    """Mark squares as planted on a day, or clear them with on=None."""
+    with connect() as con:
+        for x, y in squares:
+            con.execute("DELETE FROM plantings WHERE bed_id = ? AND year = ? AND x = ? AND y = ?", (bed_id, year, x, y))
+            if on is not None:
+                con.execute(
+                    "INSERT INTO plantings (bed_id, year, x, y, plant_id, planted_on, method) VALUES (?, ?, ?, ?, ?, ?, ?)",
+                    (bed_id, year, x, y, plant_id, on.isoformat(), method),
+                )
+
+
+def any_planted(year: int) -> bool:
+    return any(get_plantings(b.id, year) for b in list_beds())
+
+
+# The done log ------------------------------------------------------------------------------------
+
+
+def add_log(day: date, kind: str, task: str, bed_id: int | None = None, plant_id: str | None = None, note: str = "") -> None:
+    with connect() as con:
+        con.execute(
+            "INSERT INTO log (day, kind, task, bed_id, plant_id, note) VALUES (?, ?, ?, ?, ?, ?)",
+            (day.isoformat(), kind, task, bed_id, plant_id, note),
+        )
+
+
+def remove_log(day: date, task: str) -> None:
+    with connect() as con:
+        con.execute("DELETE FROM log WHERE day = ? AND task = ?", (day.isoformat(), task))
+
+
+def get_log(since: date | None = None) -> list[dict]:
+    with connect() as con:
+        rows = con.execute(
+            "SELECT day, kind, task, bed_id, plant_id, note FROM log WHERE day >= ? ORDER BY day, id",
+            ((since or date(1900, 1, 1)).isoformat(),),
+        ).fetchall()
+    return [dict(day=date.fromisoformat(d), kind=k, task=t, bed_id=b, plant_id=p, note=n) for d, k, t, b, p, n in rows]
+
+
+# A small cache (weather answers) ------------------------------------------------------------------
+
+
+def cache_get(key: str, max_age_hours: float):
+    with connect() as con:
+        row = con.execute("SELECT saved_at, value FROM cache WHERE key = ?", (key,)).fetchone()
+    if not row:
+        return None
+    age = (datetime.now() - datetime.fromisoformat(row[0])).total_seconds() / 3600
+    return json.loads(row[1]) if age <= max_age_hours else None
+
+
+def cache_set(key: str, value) -> None:
+    with connect() as con:
+        con.execute(
+            "INSERT INTO cache (key, saved_at, value) VALUES (?, ?, ?) ON CONFLICT(key) DO UPDATE SET saved_at = excluded.saved_at, value = excluded.value",
+            (key, datetime.now().isoformat(timespec="seconds"), json.dumps(value)),
+        )

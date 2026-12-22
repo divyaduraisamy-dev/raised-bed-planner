@@ -71,9 +71,18 @@ found = re.search(r"accessed (\d{1,2} \w+ \d{4})", notice.read_text()) if notice
 if found:
     st.caption(f"PRISM Group, Oregon State University, https://prism.oregonstate.edu, accessed {found.group(1)}.")
 
+st.subheader("Weather")
+st.write(
+    "The Today page uses recent rain, today's temperatures and the forecast to decide when to water and to "
+    "warn about frost and heat. Weather data by [Open-Meteo.com](https://open-meteo.com), free for personal "
+    "use and shared under the CC BY 4.0 license."
+)
+
 st.subheader("Your data")
 st.write(
-    "Everything you enter is saved on this computer, in the app's data/garden.db file. Nothing is sent "
-    "anywhere: the ZIP code lookup uses files stored with the app."
+    "Everything you enter is saved on this computer, in the app's data/garden.db file. The ZIP code lookup "
+    "uses files stored with the app. The one thing that leaves your computer is the weather request: it sends "
+    "your ZIP code's center point, rounded to within about a mile, to Open-Meteo, never an address. Answers "
+    "are kept for 3 hours, so it isn't asked again on every click."
 )
 st.caption(f"Plant guide: {len(P.catalog())} plants. Neighbor pairs: {len(P.pairs())}.")

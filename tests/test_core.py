@@ -194,3 +194,76 @@ def test_organic_options_are_checked_and_linked():
                 assert key in options, f"{pid}: {pr['name']} -> {key}"
             if pr["type"] == "disorder" or "swallowtail" in pr["name"].lower():
                 assert not pr.get("organic"), f"{pid}: {pr['name']}"
+
+
+# The season helper ----------------------------------------------------------------------------
+from datetime import timedelta  # noqa: E402
+
+from garden import season as SE  # noqa: E402
+from garden.weather import Day, Weather, parse  # noqa: E402
+
+JULY = date(2027, 7, 12)
+ANCHORS = {"last_frost": date(2027, 4, 30), "safe_date": date(2027, 5, 13), "first_frost": date(2027, 10, 12)}
+BED = store.Bed(1, "Bed 1", 8, 4, 12, 8, "long")
+LAYOUT = {(0, 0): ("tomato", None), (1, 0): ("tomato", None), (3, 3): ("lettuce", None)}
+
+
+def week_of(rain_by_day, high=80, low=60, chance=20):
+    return Weather(tuple(Day(JULY + timedelta(days=i), r, chance, high, low) for i, r in zip(range(-7, 3), rain_by_day)))
+
+
+def run(plantings, log=(), weather=None, day=JULY):
+    return SE.tasks_for_day(day, [BED], {1: LAYOUT}, {1: plantings}, list(log), weather, ANCHORS, P.catalog())
+
+
+def test_weather_parse():
+    w = parse({"daily": {"time": ["2027-07-11", "2027-07-12"], "precipitation_sum": [0.5, None],
+                         "precipitation_probability_max": [80, 10], "temperature_2m_max": [70, 88],
+                         "temperature_2m_min": [55, 66]}})
+    assert w.on(date(2027, 7, 12)).high_f == 88 and w.rain_between(date(2027, 7, 11), date(2027, 7, 12)) == 0.5
+
+
+def test_water_after_dry_days_and_wait_after_rain():
+    tomatoes = {(0, 0): (date(2027, 5, 15), "plants"), (1, 0): (date(2027, 5, 15), "plants")}
+    dry = run(tomatoes, weather=week_of([0] * 10))
+    assert any(t.kind == "water" and t.title.startswith("Water") and not t.done for t in dry)
+    wet = run(tomatoes, weather=week_of([0, 0, 0, 0, 0, 0.7, 0, 0, 0, 0]))
+    assert any(t.kind == "water" and "can wait" in t.title for t in wet)
+    logged = run(tomatoes, log=[dict(day=JULY - timedelta(days=1), task="water:1", kind="water")], weather=week_of([0] * 10))
+    assert not any(t.kind == "water" and not t.done for t in logged)
+
+
+def test_feeding_shows_until_done_and_picking_starts_on_time():
+    tomatoes = {(0, 0): (date(2027, 5, 15), "plants")}
+    early = run(tomatoes, day=date(2027, 6, 25))  # about 41 days: flowering
+    feed = [t for t in early if t.kind == "feed"]
+    assert feed and not feed[0].done
+    done = run(tomatoes, day=date(2027, 6, 26), log=[dict(day=date(2027, 6, 25), task=feed[0].key, kind="feed")])
+    assert all(t.done for t in done if t.kind == "feed")
+    assert not any(t.kind == "pick" for t in early)
+    assert any(t.kind == "pick" for t in run(tomatoes, day=date(2027, 7, 25)))
+
+
+def test_frost_warning_for_tender_plants():
+    tomatoes = {(0, 0): (date(2027, 5, 15), "plants")}
+    cold = run(tomatoes, weather=week_of([0] * 10, low=31))
+    assert any(t.kind == "alert" and "Frost" in t.title for t in cold)
+
+
+def test_nothing_planted_still_lists_this_weeks_planting():
+    tasks = SE.tasks_for_day(date(2027, 3, 8), [BED], {1: LAYOUT}, {1: {}}, [], None, ANCHORS, P.catalog())
+    assert any(t.kind == "plant" and "tomato" in t.title for t in tasks)
+
+
+def test_plantings_follow_the_layout():
+    bed_id = store.add_bed("Bed", 4, 4, 12, 8, "long")
+    store.set_layout(bed_id, 2027, {(0, 0): ("tomato", None)})
+    store.set_planted(bed_id, 2027, [(0, 0)], "tomato", date(2027, 5, 15), "plants")
+    assert store.get_plantings(bed_id, 2027) == {(0, 0): (date(2027, 5, 15), "plants")}
+    store.set_layout(bed_id, 2027, {(0, 0): ("basil", None)})
+    assert store.get_plantings(bed_id, 2027) == {}  # the square holds something else now
+
+
+def test_no_watering_in_cold_weather():
+    tomatoes = {(0, 0): (date(2027, 5, 15), "plants")}
+    assert not any(t.kind == "water" for t in run(tomatoes, weather=week_of([0] * 10, high=38, low=20)))

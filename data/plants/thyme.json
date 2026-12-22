@@ -1,0 +1,205 @@
+{
+  "id": "thyme",
+  "name": "Thyme",
+  "plural": "Thyme plants",
+  "short": "Thyme",
+  "kind": "herb",
+  "family_key": "mint",
+  "summary": "Thyme is a low, woody herb with tiny fragrant leaves. It comes back every year and likes dry, sunny, well-drained raised beds.",
+  "beginner": {
+    "level": "easy",
+    "note": "Hard to kill if it gets sun and good drainage, but it hates soggy soil."
+  },
+  "life_cycle": "perennial",
+  "hardy_zones": [
+    5,
+    9
+  ],
+  "season": "warm",
+  "frost": "hardy",
+  "sun": {
+    "min_hours": 6,
+    "part_shade_ok": false,
+    "note": "Full sun keeps it compact and flavorful."
+  },
+  "size": {
+    "height_in": [
+      6,
+      12
+    ],
+    "trellis": null,
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 1,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 12,
+    "note": "Sources say 8 to 12 inches for thin plants, and up to 12 to 36 inches for a full mound. One per square leaves room."
+  },
+  "depth_in": {
+    "min": 6,
+    "best": 8
+  },
+  "water": {
+    "need": "low",
+    "note": "Water new plants until they root, then only in long dry spells. Raised beds drain fast, which thyme loves. Wet soil rots the roots."
+  },
+  "feeding": {
+    "need": "light",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix in a little sand or gravel if soil is heavy, and skip rich fertilizer."
+      },
+      {
+        "stage": "growing",
+        "what": "Each spring, scatter a thin layer of compost around the plant. Too much feeding weakens the flavor."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "plants"
+    ],
+    "start_indoors": null,
+    "plant_out": {
+      "anchor": "last_frost",
+      "weeks": [
+        -2,
+        2
+      ]
+    },
+    "direct_sow": null,
+    "fall": null,
+    "succession_days": null,
+    "soil_temp_f": null,
+    "note": "Nursery plants are easiest. Seeds are slow and the seedlings tiny. Plant after the hardest frosts have passed. Raised beds warm early, so you can often start sooner."
+  },
+  "days_to_harvest": {
+    "from": "transplant",
+    "days": [
+      30,
+      60
+    ]
+  },
+  "harvest_weeks": 30,
+  "stages": [
+    {
+      "key": "settling",
+      "name": "Settling in",
+      "day": 0,
+      "what_happens": "The plant roots in over a few weeks.",
+      "care": [
+        "Water when the soil is dry a finger deep.",
+        "Keep weeds away."
+      ],
+      "watch_for": [
+        "Wet soil that stays soggy."
+      ]
+    },
+    {
+      "key": "growing",
+      "name": "Growing",
+      "day": 30,
+      "what_happens": "The plant spreads into a low mound of woody stems.",
+      "care": [
+        "Take a few sprigs for cooking.",
+        "Trim lightly to keep it bushy."
+      ],
+      "watch_for": [
+        "Browning stems in a wet spot."
+      ]
+    },
+    {
+      "key": "flowering",
+      "name": "Flowering",
+      "day": 60,
+      "what_happens": "Small pink or lavender flowers cover the plant, loved by bees.",
+      "care": [
+        "Cut tops and flowers for drying.",
+        "Trim back after flowering."
+      ],
+      "watch_for": [
+        "Woody, bare patches in the center."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Root rot",
+      "type": "disease",
+      "stages": [
+        "any"
+      ],
+      "look_for": "Browning, wilting stems and a dying plant in wet soil.",
+      "gentle_fix": "Plant in well-drained soil, water sparingly, and add sand or grit if the bed holds water."
+    },
+    {
+      "name": "Woody, leggy plants",
+      "type": "disorder",
+      "stages": [
+        "growing",
+        "flowering"
+      ],
+      "look_for": "Bare, hard stems with leaves only at the tips.",
+      "gentle_fix": "Trim stems by about a third each spring and after flowering. Replace or divide plants every few years."
+    },
+    {
+      "name": "Winter dieback",
+      "type": "disorder",
+      "stages": [
+        "any"
+      ],
+      "look_for": "Brown, dead stems in spring after a wet or very cold winter.",
+      "gentle_fix": "Make sure the bed drains well, and mulch lightly with straw or leaves in cold zones. Trim out dead stems in spring."
+    },
+    {
+      "name": "Aphids and spider mites",
+      "type": "pest",
+      "stages": [
+        "growing"
+      ],
+      "look_for": "Tiny insects or fine webbing, with dull or yellowed leaves. Problems are uncommon.",
+      "gentle_fix": "Knock them off with a strong spray of water. For anything serious, ask your local extension office.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Stems are long enough to cut.",
+      "The strongest flavor is when the first flowers open.",
+      "Leaves smell strongly."
+    ],
+    "how": "Snip sprigs just above a set of leaves. Cut no more than a third of the plant at once.",
+    "often": "Pick as needed through the season.",
+    "keep": "Hang sprigs to dry, or freeze them. Dried thyme keeps its flavor well."
+  },
+  "tips": [
+    "Give it your driest, sunniest square.",
+    "Trim back lightly each spring.",
+    "In cold zones, mulch lightly after the ground freezes."
+  ],
+  "sources": [
+    {
+      "title": "Thyme",
+      "publisher": "University of Maryland Extension",
+      "url": "https://extension.umd.edu/resource/thyme"
+    },
+    {
+      "title": "Thymus vulgaris, Plant Toolbox",
+      "publisher": "NC State Extension",
+      "url": "https://plants.ces.ncsu.edu/plants/thymus-vulgaris/"
+    },
+    {
+      "title": "Growing Herbs in the Garden",
+      "publisher": "Penn State Extension",
+      "url": "https://extension.psu.edu/growing-herbs-in-the-garden"
+    }
+  ]
+}

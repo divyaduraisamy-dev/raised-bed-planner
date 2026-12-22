@@ -1,0 +1,84 @@
+{
+  "id": "onion",
+  "name": "Onion",
+  "plural": "Onions",
+  "short": "Onion",
+  "kind": "vegetable",
+  "family_key": "onion",
+  "summary": "Bulb onions grow from small sets (baby bulbs) or transplants set out in early spring and are dug up in late summer. They are tidy, shallow-rooted and easy to tuck into a raised bed.",
+  "beginner": {"level": "moderate", "note": "Easy to plant, but you must pick the right day-length type for where you live, and the bulbs need patient watering and curing."},
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "cool",
+  "frost": "hardy",
+  "sun": {"min_hours": 6, "part_shade_ok": false, "note": "Full sun makes the biggest bulbs."},
+  "size": {"height_in": [12, 24], "trellis": null, "sprawls": false},
+  "spacing": {"per_square": 9, "footprint": [1, 1], "inches_apart": 4, "note": "Four inches apart gives medium bulbs. Sources say 4 to 8 inches for big bulbs, so use 4 per square for jumbo bulbs."},
+  "depth_in": {"min": 6, "best": 8},
+  "water": {"need": "medium", "note": "Onion roots are shallow, so give steady water, about an inch a week, more in a raised bed in hot weather. Mulch helps. Stop watering when the tops start to fall over."},
+  "feeding": {
+    "need": "heavy",
+    "steps": [
+      {"stage": "planting", "what": "Mix a few handfuls of compost into each square before planting."},
+      {"stage": "bulbing", "what": "When bulbs begin to swell, scatter compost along the rows and water it in. Stop feeding once bulbs are nearly full size."}
+    ]
+  },
+  "planting": {
+    "methods": ["sets", "transplant"],
+    "start_indoors": {"weeks_before_last_frost": [12, 8]},
+    "plant_out": {"anchor": "last_frost", "weeks": [-4, 0]},
+    "direct_sow": null,
+    "fall": null,
+    "succession_days": null,
+    "soil_temp_f": null,
+    "note": "Plant as soon as the soil can be worked, but not into a hard cold snap, which can make plants bolt. Set sets pointed end up under about an inch of soil. Raised beds warm early."
+  },
+  "days_to_harvest": {"from": "planting", "days": [85, 120]},
+  "harvest_weeks": 3,
+  "stages": [
+    {"key": "settling", "name": "Settling in", "day": 0,
+     "what_happens": "Sets or transplants root in and start to send up green tops.",
+     "care": ["Water well after planting.", "Keep the bed weeded by hand, since onions compete poorly."],
+     "watch_for": ["Sets pushed up by frost: press them back in."]},
+    {"key": "leaves", "name": "Leaf growth", "day": 21,
+     "what_happens": "Each leaf above ground becomes a ring of the bulb later, so more leaves make a bigger bulb.",
+     "care": ["Water about an inch a week.", "Pull a few as green onions if the bed is crowded."],
+     "watch_for": ["Yellowing leaves from onion maggot or allium leafminer.", "Flower stalks forming."]},
+    {"key": "bulbing", "name": "Bulbing", "day": 60,
+     "what_happens": "Long summer days trigger the bulb to swell at the base.",
+     "care": ["Keep watering evenly.", "Do not pile soil up around bulbs, since that encourages rot."],
+     "watch_for": ["Mold or soft spots at the neck.", "Flower stalks: pinch them and use those onions first."]},
+    {"key": "harvest", "name": "Harvest", "day": 95,
+     "what_happens": "Tops turn yellow and fall over as the bulbs finish.",
+     "care": ["Stop watering once most tops flop.", "Lift bulbs on a dry day and cure them."],
+     "watch_for": ["Bruised bulbs, which do not store well."]}
+  ],
+  "problems": [
+    {"name": "Bolting", "type": "disorder", "stages": ["leaves", "bulbing"],
+     "look_for": "A thick flower stalk shoots up from the center and the bulb stays small or hollow.",
+     "gentle_fix": "Do not plant too early in cold weather, and choose the right day-length type. Pinch off the stalk and use that onion soon."},
+    {"name": "Onion maggot", "type": "pest", "stages": ["settling", "leaves", "bulbing"],
+     "look_for": "Yellow, wilting plants, with white worms boring into the bulb base.",
+     "gentle_fix": "Cover the bed with row cover (light fabric) at planting. Pull and bin sick plants, and move onions to a new bed each year."},
+    {"name": "Allium leafminer", "type": "pest", "stages": ["leaves", "bulbing"],
+     "look_for": "Rows of white dots on leaves in spring, then tunnels and white maggots in the stems.",
+     "gentle_fix": "Use row cover through spring and fall, crush eggs on leaves by hand, and remove and bin damaged plants."},
+    {"name": "Neck rot and bulb rots", "type": "disease", "stages": ["bulbing", "harvest"],
+     "look_for": "Soft, gray or moldy bulbs, often at the neck, that smell bad in storage.",
+     "gentle_fix": "Harvest on a dry day, cure the bulbs fully, avoid too much nitrogen late in the season, and pick resistant varieties."},
+    {"name": "Weed competition", "type": "disorder", "stages": ["settling", "leaves"],
+     "look_for": "Small onions crowded by weeds.",
+     "gentle_fix": "Hand-pull weeds while small, mulch, and avoid deep digging near the shallow roots."}
+  ],
+  "harvest": {
+    "signs": ["About half to two thirds of the tops have flopped over and turned yellow.", "The bulb necks feel soft and the skins are drying.", "Bulbs are full size for their type."],
+    "how": "Loosen the soil with a fork and lift the bulbs on a dry day. Handle them gently, then cure: leave them with tops on in a warm, shaded, breezy spot for 1 to 4 weeks until the necks are tight and dry.",
+    "often": "Lift them all in a short window once tops are down.",
+    "keep": "After curing, trim the tops and roots and keep in a cool, dry, airy spot. Many types keep for months. Store sprouting or thick-necked onions for the kitchen first."
+  },
+  "tips": ["Day length decides bulbing. Long-day onions suit northern areas, short-day types suit the South, and intermediate (day-neutral) types suit in-between areas. Check the catalog for your region.", "Sets are easiest for beginners. Transplants usually give bigger bulbs.", "Never hill soil around the bulbs."],
+  "sources": [
+    {"title": "Growing Onions in the Home Garden", "publisher": "University of Maryland Extension", "url": "https://extension.umd.edu/resource/growing-onions-home-garden"},
+    {"title": "Growing Onions", "publisher": "University of Minnesota Extension", "url": "https://extension.umn.edu/vegetables/growing-onions"}
+  ]
+}

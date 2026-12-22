@@ -1,0 +1,232 @@
+{
+  "id": "parsley",
+  "name": "Parsley",
+  "plural": "Parsley plants",
+  "short": "Parsley",
+  "kind": "herb",
+  "family_key": "carrot",
+  "summary": "Parsley is a leafy herb you can snip for cooking all season. It is a biennial (a plant that lives two years), but most gardeners grow it as an annual because leaves are best in the first year.",
+  "beginner": {
+    "level": "easy",
+    "note": "Easy to keep going once up, but seeds are slow to sprout, so nursery plants save time."
+  },
+  "life_cycle": "biennial",
+  "hardy_zones": null,
+  "season": "cool",
+  "frost": "half_hardy",
+  "sun": {
+    "min_hours": 6,
+    "part_shade_ok": true,
+    "note": "Light afternoon shade helps in hot summers."
+  },
+  "size": {
+    "height_in": [
+      10,
+      18
+    ],
+    "trellis": null,
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 4,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 6,
+    "note": "Sources suggest about 6 inches apart."
+  },
+  "depth_in": {
+    "min": 8,
+    "best": 12,
+    "note": "Parsley grows a long taproot, so a deeper bed suits it best."
+  },
+  "water": {
+    "need": "medium",
+    "note": "Keep the soil evenly damp. Raised beds dry out fast in summer, so check often. Dry soil leads to yellow, tough leaves."
+  },
+  "feeding": {
+    "need": "medium",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix a couple of handfuls of compost into the square."
+      },
+      {
+        "stage": "leafy",
+        "what": "Mid-season, scatter a thin layer of compost around the plants and water it in to keep leaves coming."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "transplant",
+      "direct_sow"
+    ],
+    "start_indoors": {
+      "weeks_before_last_frost": [
+        10,
+        8
+      ]
+    },
+    "plant_out": {
+      "anchor": "last_frost",
+      "weeks": [
+        -3,
+        1
+      ]
+    },
+    "direct_sow": {
+      "anchor": "last_frost",
+      "weeks": [
+        -4,
+        0
+      ]
+    },
+    "fall": {
+      "anchor": "first_frost",
+      "weeks": [
+        -12,
+        -8
+      ],
+      "method": "transplant",
+      "note": "A fall planting gives leaves into late autumn. In mild areas, plants may keep going through winter."
+    },
+    "succession_days": null,
+    "soil_temp_f": {
+      "min": 50,
+      "best": [
+        60,
+        75
+      ]
+    },
+    "note": "Seeds take three weeks or more to sprout. Soaking them in warm water overnight helps. Nursery plants can be cut soon after planting. Handle roots gently when transplanting."
+  },
+  "days_to_harvest": {
+    "from": "transplant",
+    "days": [
+      30,
+      60
+    ]
+  },
+  "harvest_weeks": 20,
+  "stages": [
+    {
+      "key": "settling",
+      "name": "Settling in",
+      "day": 0,
+      "what_happens": "The plant roots in and puts out new leaves.",
+      "care": [
+        "Water often to keep the soil damp.",
+        "Pick off yellow leaves."
+      ],
+      "watch_for": [
+        "Wilting in hot sun."
+      ]
+    },
+    {
+      "key": "leafy",
+      "name": "Leafy growth",
+      "day": 21,
+      "what_happens": "The plant fills out with lots of stems and leaves.",
+      "care": [
+        "Start cutting outer stems.",
+        "Keep the center growing."
+      ],
+      "watch_for": [
+        "Fat green striped caterpillars.",
+        "Aphids."
+      ]
+    },
+    {
+      "key": "harvest",
+      "name": "Steady harvest",
+      "day": 45,
+      "what_happens": "The plant keeps making new stems as you cut.",
+      "care": [
+        "Cut often to keep it bushy.",
+        "Water through dry spells."
+      ],
+      "watch_for": [
+        "Leaf spots in humid weather."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Swallowtail caterpillars",
+      "type": "pest",
+      "stages": [
+        "leafy",
+        "harvest"
+      ],
+      "look_for": "Fat green caterpillars with black and yellow stripes chewing leaves. They turn into black swallowtail butterflies.",
+      "gentle_fix": "Pick them off and move them to a wild carrot-family plant. Or plant one extra parsley for them to eat."
+    },
+    {
+      "name": "Aphids",
+      "type": "pest",
+      "stages": [
+        "leafy",
+        "harvest"
+      ],
+      "look_for": "Clusters of small soft insects on stems and new growth.",
+      "gentle_fix": "Knock them off with a strong spray of water and wash well before eating.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Leaf spot",
+      "type": "disease",
+      "stages": [
+        "leafy",
+        "harvest"
+      ],
+      "look_for": "Brown or tan spots on leaves in warm, wet weather.",
+      "gentle_fix": "Cut off spotted leaves, water the soil rather than the leaves, and space plants for airflow."
+    },
+    {
+      "name": "Bolting in year two",
+      "type": "disorder",
+      "stages": [
+        "any"
+      ],
+      "look_for": "A tall flower stalk in the second spring, with leaves that turn bitter.",
+      "gentle_fix": "This is natural for a biennial. Pull the old plant and replant fresh parsley each year."
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Stems have three leaf branches.",
+      "Plants are about 6 inches tall.",
+      "Leaves are bright green."
+    ],
+    "how": "Cut whole outer stems at the base with scissors. Leave the center.",
+    "often": "Cut every week or two to keep plants bushy.",
+    "keep": "Stand stems in a glass of water in the fridge, or chop and freeze. You can also dry them."
+  },
+  "tips": [
+    "Buy nursery plants if you want leaves sooner.",
+    "Grow a spare plant for caterpillars to eat.",
+    "Pull and replant in spring each year."
+  ],
+  "sources": [
+    {
+      "title": "Parsley",
+      "publisher": "University of Maryland Extension",
+      "url": "https://extension.umd.edu/resource/parsley"
+    },
+    {
+      "title": "How to Grow Fall Herbs in South Carolina",
+      "publisher": "Clemson Home and Garden Information Center",
+      "url": "https://hgic.clemson.edu/how-to-grow-fall-herbs-in-south-carolina/"
+    },
+    {
+      "title": "Growing Herbs in the Garden",
+      "publisher": "Penn State Extension",
+      "url": "https://extension.psu.edu/growing-herbs-in-the-garden"
+    }
+  ]
+}

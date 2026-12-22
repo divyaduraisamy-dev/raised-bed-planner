@@ -1,0 +1,17 @@
+[theme]
+base = "light"
+primaryColor = "#3f6b3a"
+backgroundColor = "#faf7ef"
+secondaryBackgroundColor = "#efe8d6"
+textColor = "#2b2b24"
+
+[browser]
+# Keep this private app from sending usage statistics to Streamlit.
+gatherUsageStats = false
+
+# Keeping the app to this computer is done in the run command (--server.address localhost),
+# not here, so the same settings also work on Streamlit Community Cloud later.
+
+[client]
+# Hide Streamlit's Deploy button and developer menu: this app stays on your computer for now.
+toolbarMode = "minimal"

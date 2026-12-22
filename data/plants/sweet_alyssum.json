@@ -1,0 +1,74 @@
+{
+  "id": "sweet_alyssum",
+  "name": "Sweet alyssum",
+  "plural": "Sweet alyssum plants",
+  "short": "Alyssum",
+  "kind": "flower",
+  "family_key": "cabbage",
+  "summary": "Sweet alyssum is a low, honey-scented flower. Its tiny blooms feed hoverflies and small wasps that eat garden pests, so it makes a good helper plant at the edge of a bed.",
+  "beginner": {"level": "easy", "note": "Grows easily from seed, but flowering slows in midsummer heat."},
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "cool",
+  "frost": "half_hardy",
+  "sun": {"min_hours": 4, "part_shade_ok": true, "note": "Full sun in cool areas. Afternoon shade helps in hot ones."},
+  "size": {"height_in": [3, 9], "trellis": null, "sprawls": true},
+  "spacing": {"per_square": 2, "footprint": [1, 1], "inches_apart": 8, "note": "Plants spread 8 to 12 inches wide and spill over the edge of a square."},
+  "depth_in": {"min": 6, "best": 8},
+  "water": {"need": "medium", "note": "Keep the soil lightly damp. It handles short dry spells but rots if crowded and soggy. Raised beds drain well, which suits it."},
+  "feeding": {
+    "need": "light",
+    "steps": [
+      {"stage": "planting", "what": "Plain soil is fine. Too much feeding makes leaves instead of flowers."},
+      {"stage": "bloom", "what": "If blooms slow, shear lightly and water. Only a little compost if needed."}
+    ]
+  },
+  "planting": {
+    "methods": ["direct_sow", "transplant"],
+    "start_indoors": {"weeks_before_last_frost": [8, 6]},
+    "plant_out": {"anchor": "last_frost", "weeks": [-2, 0]},
+    "direct_sow": {"anchor": "last_frost", "weeks": [-4, 0]},
+    "fall": null,
+    "succession_days": null,
+    "soil_temp_f": null,
+    "note": "Press seeds on the soil and barely cover them, since they need light to sprout. In mild-winter areas it can be sown in early fall for fall to winter blooms."
+  },
+  "days_to_harvest": {"from": "sowing", "days": [42, 56]},
+  "harvest_weeks": 16,
+  "stages": [
+    {"key": "sprouting", "name": "Sprouting", "day": 0,
+     "what_happens": "Tiny seedlings appear in one to two weeks.",
+     "care": ["Keep the surface lightly damp.", "Thin crowded seedlings."],
+     "watch_for": ["Seeds washed away by heavy watering."]},
+    {"key": "growing", "name": "Growing", "day": 28,
+     "what_happens": "Low mats of leaves spread out.",
+     "care": ["Water when the soil is dry.", "Leave space for spreading."],
+     "watch_for": ["Rot if plants are crowded and wet."]},
+    {"key": "bloom", "name": "Blooming", "day": 42,
+     "what_happens": "Small honey-scented flowers cover the plants and attract helpful insects.",
+     "care": ["Snip off faded flowers.", "Shear back leggy plants in midsummer."],
+     "watch_for": ["Ragged look in hot weather."]}
+  ],
+  "problems": [
+    {"name": "Summer heat slump", "type": "disorder", "stages": ["bloom"],
+     "look_for": "Plants stop flowering and look ragged in hot midsummer weather.",
+     "gentle_fix": "Shear them back by about a third, water, and give afternoon shade. They bloom again when it cools."},
+    {"name": "Crowding rot", "type": "disease", "stages": ["growing", "bloom"],
+     "look_for": "Brown, mushy stems in the middle of dense, wet plants.",
+     "gentle_fix": "Thin plants, water at the soil, and remove rotted parts. Keep the mat from smothering neighboring plants."},
+    {"name": "Cabbage-family pests", "type": "pest", "stages": ["growing", "bloom"],
+     "look_for": "Holes in leaves from flea beetles or caterpillars, since alyssum is in the cabbage family.",
+     "gentle_fix": "Pick off caterpillars by hand. Do not grow it next to cabbage-family crops that have had trouble, and rotate its spot."}
+  ],
+  "harvest": {
+    "signs": ["Flowers are open and covered in tiny insects visiting.", "Plants are blooming heavily."],
+    "how": "You do not eat it. Leave flowers on so insects can feed, and snip faded ones to keep new blooms coming.",
+    "often": "Check every week or two for faded flowers.",
+    "keep": "It reseeds a bit on its own, or you can collect seed from dry brown seed pods."
+  },
+  "tips": ["Plant it along the edges of beds, near leafy greens and broccoli.", "Let some plants flower all season to keep helpful insects around.", "Shear it back if it looks tired in summer."],
+  "sources": [
+    {"title": "Sweet Alyssum", "publisher": "Clemson Home and Garden Information Center", "url": "https://hgic.clemson.edu/sweet-alyssum/"},
+    {"title": "Sweet Alyssum (Lobularia maritima)", "publisher": "University of Wisconsin-Madison Extension Horticulture", "url": "https://hort.extension.wisc.edu/articles/sweet-alyssum-lobularia-maritima/"}
+  ]
+}

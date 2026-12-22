@@ -1,0 +1,249 @@
+{
+  "id": "broccoli",
+  "name": "Broccoli",
+  "plural": "Broccoli plants",
+  "short": "Broccoli",
+  "kind": "vegetable",
+  "family_key": "cabbage",
+  "summary": "Broccoli makes one big central head, then many smaller side heads after you cut it. It likes cool weather, so plant it in early spring or for a fall crop.",
+  "beginner": {
+    "level": "moderate",
+    "note": "Needs good timing, rich soil and steady water, and caterpillars like it."
+  },
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "cool",
+  "frost": "half_hardy",
+  "sun": {
+    "min_hours": 6,
+    "part_shade_ok": false,
+    "note": "6 hours is the least. 8 to 10 hours gives the best heads."
+  },
+  "size": {
+    "height_in": [
+      24,
+      36
+    ],
+    "trellis": null,
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 1,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 18,
+    "note": "Sources say 12 to 24 inches apart. Very tight spacing gives small heads. A full square for each plant is the tightest to use."
+  },
+  "depth_in": {
+    "min": 12,
+    "best": 18
+  },
+  "water": {
+    "need": "medium",
+    "note": "Give about an inch or more a week, and more once heads start to form. Roots are shallow, so mulch. Raised beds dry out fast."
+  },
+  "feeding": {
+    "need": "heavy",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix plenty of compost into the square before planting."
+      },
+      {
+        "stage": "growing",
+        "what": "About three weeks later, scatter compost around the plant and water it in."
+      },
+      {
+        "stage": "harvest",
+        "what": "After you cut the main head, add compost again to help the side heads."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "transplant"
+    ],
+    "start_indoors": {
+      "weeks_before_last_frost": [
+        11,
+        8
+      ]
+    },
+    "plant_out": {
+      "anchor": "last_frost",
+      "weeks": [
+        -4,
+        -2
+      ]
+    },
+    "direct_sow": null,
+    "fall": {
+      "anchor": "first_frost",
+      "weeks": [
+        -14,
+        -10
+      ],
+      "method": "transplant",
+      "note": "Fall broccoli often does better than spring broccoli. Count back from your first frost, and pick varieties that handle cold."
+    },
+    "succession_days": null,
+    "soil_temp_f": null,
+    "note": "Harden off transplants (get seedlings used to outdoor sun and wind) for a week first. Cold snaps below about 45 F can make young plants form tiny heads early. Row cover helps."
+  },
+  "days_to_harvest": {
+    "from": "transplant",
+    "days": [
+      55,
+      75
+    ]
+  },
+  "harvest_weeks": 5,
+  "stages": [
+    {
+      "key": "settling",
+      "name": "Settling in",
+      "day": 0,
+      "what_happens": "Transplants root in and start growing new leaves.",
+      "care": [
+        "Water often.",
+        "Cover with row cover (light cloth) to keep pests off."
+      ],
+      "watch_for": [
+        "Cutworms or flea beetle holes.",
+        "Cabbage moths."
+      ]
+    },
+    {
+      "key": "growing",
+      "name": "Growing leaves",
+      "day": 21,
+      "what_happens": "Big leaves grow and the plant gets thick and sturdy.",
+      "care": [
+        "Mulch around the plant.",
+        "Add compost around the plant."
+      ],
+      "watch_for": [
+        "Green caterpillars.",
+        "Aphids."
+      ]
+    },
+    {
+      "key": "heading",
+      "name": "Forming a head",
+      "day": 40,
+      "what_happens": "A tight cluster of green buds appears at the center.",
+      "care": [
+        "Keep water even.",
+        "Check the head every day or two."
+      ],
+      "watch_for": [
+        "Yellow flowers opening, which means you waited too long."
+      ]
+    },
+    {
+      "key": "harvest",
+      "name": "Harvest",
+      "day": 60,
+      "what_happens": "The main head is ready, then side shoots make small heads.",
+      "care": [
+        "Cut the main head, leave the plant.",
+        "Feed with compost."
+      ],
+      "watch_for": [
+        "Side heads opening quickly in warm weather."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Cabbage worms and loopers",
+      "type": "pest",
+      "stages": [
+        "settling",
+        "growing",
+        "heading"
+      ],
+      "look_for": "Green caterpillars on leaves and in the head, with ragged holes and dark droppings.",
+      "gentle_fix": "Row cover from planting day keeps moths out. Pick caterpillars off by hand, and soak heads in salty water before eating.",
+      "organic": [
+        "bt"
+      ]
+    },
+    {
+      "name": "Flea beetles",
+      "type": "pest",
+      "stages": [
+        "settling",
+        "growing"
+      ],
+      "look_for": "Lots of tiny round holes in young leaves. Small black beetles hop away when touched.",
+      "gentle_fix": "Cover young plants with row cover. Healthy plants grow out of mild damage.",
+      "organic": [
+        "kaolin_clay"
+      ]
+    },
+    {
+      "name": "Aphids",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "heading"
+      ],
+      "look_for": "Clusters of small gray-green insects under leaves or in the head, with curled leaves.",
+      "gentle_fix": "Knock them off with a strong spray of water. Sweet alyssum nearby draws insects that eat aphids.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Early bolting or buttoning",
+      "type": "disorder",
+      "stages": [
+        "settling",
+        "growing",
+        "heading"
+      ],
+      "look_for": "A tiny head forms on a small plant, or flowers open before the head gets big. Cold snaps and heat both cause it.",
+      "gentle_fix": "Time planting so heads form in cool weather. Plant out transplants that are not too old, cover on cold nights, and keep water even."
+    },
+    {
+      "name": "Leaf spot",
+      "type": "disease",
+      "stages": [
+        "growing",
+        "heading"
+      ],
+      "look_for": "Dark spots with rings on leaves or heads, worse in wet weather.",
+      "gentle_fix": "Remove spotted leaves, water the soil not the leaves, and move cabbage-family plants to a new bed each year."
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "The head is tight and the buds are small and dark green.",
+      "Cut before any yellow flowers open."
+    ],
+    "how": "Cut the main head with about 6 inches of stem, on a slant. Leave the plant. Side heads grow after that.",
+    "often": "Check daily once heads form, since they can flower fast in warm weather.",
+    "keep": "Fridge, unwashed, for 10 to 14 days, or blanch (dip briefly in boiling water) and freeze."
+  },
+  "tips": [
+    "Do not pull the plant after cutting the main head. Side heads follow.",
+    "Give broccoli a full square of room.",
+    "Fall crops often beat spring crops."
+  ],
+  "sources": [
+    {
+      "title": "Growing Broccoli in the Home Garden",
+      "publisher": "University of Maryland Extension",
+      "url": "https://extension.umd.edu/resource/growing-broccoli-home-garden"
+    },
+    {
+      "title": "How to Grow Broccoli in Your Garden",
+      "publisher": "Utah State University Extension",
+      "url": "https://extension.usu.edu/yardandgarden/research/broccoli-in-the-garden.php"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "carrot",
+  "name": "Carrot",
+  "plural": "Carrots",
+  "short": "Carrot",
+  "kind": "vegetable",
+  "family_key": "carrot",
+  "summary": "Carrots are root vegetables sown straight into the bed. They love the loose, deep soil of a raised bed, and homegrown ones taste much sweeter than store carrots.",
+  "beginner": {"level": "moderate", "note": "Easy to grow once up, but the seeds sprout slowly and need to stay damp, and the seedlings must be thinned."},
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "cool",
+  "frost": "half_hardy",
+  "sun": {"min_hours": 6, "part_shade_ok": false, "note": "Six hours works, and 8 to 10 hours gives the best roots."},
+  "size": {"height_in": [8, 18], "trellis": null, "sprawls": false},
+  "spacing": {"per_square": 16, "footprint": [1, 1], "inches_apart": 3, "note": "Sources say thin to anywhere from 1 to 4 inches. Three inches gives fat, even roots in a grid square."},
+  "depth_in": {"min": 8, "best": 12, "note": "Long types need about 12 inches. In a shallow bed (8 inches), grow short, stubby or round types such as Chantenay or Paris Market."},
+  "water": {"need": "medium", "note": "Keep the top of the soil evenly damp until seedlings are up, then water deeply once or twice a week. Raised beds dry out fast, so check often. Swings between dry and soaked can crack the roots."},
+  "feeding": {
+    "need": "light",
+    "steps": [
+      {"stage": "planting", "what": "Mix a thin layer of compost into the bed before sowing. Skip fresh manure, which makes forked roots."},
+      {"stage": "roots", "what": "Carrots need little extra. If leaves look pale, scatter a little compost beside the row and water it in."}
+    ]
+  },
+  "planting": {
+    "methods": ["direct_sow"],
+    "start_indoors": null,
+    "plant_out": null,
+    "direct_sow": {"anchor": "last_frost", "weeks": [-3, 2]},
+    "fall": {"anchor": "first_frost", "weeks": [-12, -10], "method": "direct_sow", "note": "Sow 10 to 12 weeks before first frost. In cold areas, mulch with straw to keep digging into winter."},
+    "succession_days": 21,
+    "soil_temp_f": {"min": 45, "best": [55, 75]},
+    "note": "Sow seeds about a quarter inch deep and keep the soil damp for 2 to 3 weeks until they sprout. Laying a board or burlap over the seeds helps keep them damp, but take it off as soon as sprouts show. Raised beds warm early, so you can often sow soon after the soil thaws."
+  },
+  "days_to_harvest": {"from": "sowing", "days": [65, 80]},
+  "harvest_weeks": 4,
+  "stages": [
+    {"key": "sprouting", "name": "Sprouting", "day": 0,
+     "what_happens": "Seeds sprout slowly, usually in 2 to 3 weeks, as thin grass-like shoots.",
+     "care": ["Keep the top of the soil damp, never crusty.", "Mark the row so you do not weed out the seedlings."],
+     "watch_for": ["Crusted soil that blocks sprouts.", "Birds or ants digging at the seeds."]},
+    {"key": "thinning", "name": "Thinning", "day": 21,
+     "what_happens": "Feathery tops grow and the roots begin to swell.",
+     "care": ["Thin seedlings to 3 inches apart by snipping extras at the soil line.", "Weed gently by hand."],
+     "watch_for": ["Pulling extras out can hurt the neighbors, so snip instead."]},
+    {"key": "roots", "name": "Root growth", "day": 45,
+     "what_happens": "The orange roots fatten under the soil while the tops fill out.",
+     "care": ["Water deeply and evenly.", "Cover any exposed root tops with soil or mulch."],
+     "watch_for": ["Green shoulders on roots poking above the soil.", "Rust fly tunnels or leaf damage."]},
+    {"key": "harvest", "name": "Harvest", "day": 65,
+     "what_happens": "Roots reach full size and the shoulders are visible at the soil surface.",
+     "care": ["Water the day before pulling so roots slide out.", "Ease off watering near harvest to avoid cracks."],
+     "watch_for": ["Roots that crack after heavy watering or rain."]}
+  ],
+  "problems": [
+    {"name": "Forked or twisted roots", "type": "disorder", "stages": ["roots", "harvest"],
+     "look_for": "Roots split into legs or twist around each other.",
+     "gentle_fix": "Remove rocks, clods and fresh manure before sowing and loosen the bed deeply. Thin on time and choose shorter varieties if your bed is shallow."},
+    {"name": "Green shoulders", "type": "disorder", "stages": ["roots", "harvest"],
+     "look_for": "The top of the root turns green and bitter where sun hits it.",
+     "gentle_fix": "Hill a little soil or mulch over the root tops as they push up."},
+    {"name": "Cracked roots", "type": "disorder", "stages": ["roots", "harvest"],
+     "look_for": "Splits along the root after a dry spell followed by heavy water or rain.",
+     "gentle_fix": "Keep moisture even with regular watering and mulch. Eat cracked roots first, they are still fine."},
+    {"name": "Leafhoppers and carrot yellows", "type": "pest", "stages": ["roots", "harvest"],
+     "look_for": "Tiny green hopping insects, and leaves that turn yellow or reddish and roots that taste bitter.",
+     "gentle_fix": "Cover the bed with row cover (light fabric that lets in water and air) from sowing. Pull and bin plants that look sick."},
+    {"name": "Leaf blight", "type": "disease", "stages": ["roots", "harvest"],
+     "look_for": "Dark brown spots on leaves that spread and make the tops look burnt.",
+     "gentle_fix": "Water the soil and not the leaves, space plants for airflow, and remove badly spotted leaves. Rotate carrots to a new bed each year."}
+  ],
+  "harvest": {
+    "signs": ["Roots are about 1 inch across at the shoulder.", "The days to maturity on the seed packet have passed.", "Shoulders show orange at the soil surface."],
+    "how": "Water first to soften the soil, then loosen beside the row with a fork and pull gently by the base of the tops. Twist off the green tops right away.",
+    "often": "Start pulling the biggest roots as they are ready and leave the small ones to grow.",
+    "keep": "Remove tops and store unwashed in a bag in the fridge, where they keep several weeks. In a cold, damp spot they can last 4 to 5 months."
+  },
+  "tips": ["Mark rows with a few radish seeds, which sprout fast and show you where the carrots are.", "Choose short or round types for beds under 12 inches deep.", "Sow a small batch every three weeks for steady picking."],
+  "sources": [
+    {"title": "Growing Carrots in the Home Garden", "publisher": "University of Maryland Extension", "url": "https://extension.umd.edu/resource/growing-carrots-home-garden"},
+    {"title": "Carrot, Beet, Radish and Parsnip (HGIC)", "publisher": "Clemson Home and Garden Information Center", "url": "https://hgic.clemson.edu/factsheet/carrot/"}
+  ]
+}

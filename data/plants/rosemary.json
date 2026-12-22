@@ -1,0 +1,210 @@
+{
+  "id": "rosemary",
+  "name": "Rosemary",
+  "plural": "Rosemary plants",
+  "short": "Rosemary",
+  "kind": "herb",
+  "family_key": "mint",
+  "summary": "Rosemary is a woody, evergreen herb with needle-like leaves that smell wonderful. In mild climates it lives for years, and in cold ones it is grown for one summer or kept indoors over winter.",
+  "beginner": {
+    "level": "moderate",
+    "note": "Easy in sun and dry soil, but it dies if overwatered, and it will not survive winter outdoors in cold zones."
+  },
+  "life_cycle": "tender_perennial",
+  "hardy_zones": [
+    8,
+    10
+  ],
+  "season": "warm",
+  "frost": "half_hardy",
+  "sun": {
+    "min_hours": 6,
+    "part_shade_ok": false,
+    "note": "Full sun, and the more the better."
+  },
+  "size": {
+    "height_in": [
+      24,
+      48
+    ],
+    "trellis": null,
+    "sprawls": true
+  },
+  "spacing": {
+    "per_square": 1,
+    "footprint": [
+      2,
+      2
+    ],
+    "inches_apart": 24,
+    "note": "A mature plant can reach 3 to 6 feet in mild climates. In colder areas where it is grown as an annual or in a pot, it stays smaller."
+  },
+  "depth_in": {
+    "min": 12,
+    "best": 18
+  },
+  "water": {
+    "need": "low",
+    "note": "Water new plants until they root, then let the soil dry out between drinks. Soggy soil kills it faster than drought. Raised beds drain well, which suits rosemary."
+  },
+  "feeding": {
+    "need": "light",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix a little compost into well-drained soil and add sand if the bed is heavy."
+      },
+      {
+        "stage": "growing",
+        "what": "Feed lightly in spring with a thin layer of compost. Too much food makes weak, bland growth."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "plants"
+    ],
+    "start_indoors": null,
+    "plant_out": {
+      "anchor": "last_frost",
+      "weeks": [
+        0,
+        2
+      ]
+    },
+    "direct_sow": null,
+    "fall": null,
+    "succession_days": null,
+    "soil_temp_f": null,
+    "note": "Buy a nursery plant, since seed is slow and unreliable. Plant after the last frost. Rosemary survives only where winters stay above about 5 to 10 degrees F, so in zones colder than 7 or 8, treat it as an annual or grow it in a pot to bring indoors."
+  },
+  "days_to_harvest": {
+    "from": "transplant",
+    "days": [
+      30,
+      60
+    ]
+  },
+  "harvest_weeks": 24,
+  "stages": [
+    {
+      "key": "settling",
+      "name": "Settling in",
+      "day": 0,
+      "what_happens": "The plant roots in and makes new shoots.",
+      "care": [
+        "Water when the soil is dry 2 inches down.",
+        "Pinch the tips to encourage branching."
+      ],
+      "watch_for": [
+        "Yellow needles from wet soil."
+      ]
+    },
+    {
+      "key": "growing",
+      "name": "Growing",
+      "day": 30,
+      "what_happens": "It grows into a bush, with woody lower stems.",
+      "care": [
+        "Pick sprigs as needed.",
+        "Let the soil dry between waterings."
+      ],
+      "watch_for": [
+        "White powder on leaves in humid weather."
+      ]
+    },
+    {
+      "key": "late_summer",
+      "name": "Late season",
+      "day": 120,
+      "what_happens": "The plant is at its biggest, and small blue flowers may appear.",
+      "care": [
+        "Zone 7 and colder: pot it up and bring it indoors before frost.",
+        "Stop pruning hard by late summer."
+      ],
+      "watch_for": [
+        "Frost on the way if you plan to keep it."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Root rot",
+      "type": "disease",
+      "stages": [
+        "any"
+      ],
+      "look_for": "Needles turn yellow or brown and the plant wilts, even though the soil is wet.",
+      "gentle_fix": "Plant in fast-draining soil, water only when the soil is dry, and never let the roots sit in water."
+    },
+    {
+      "name": "Powdery mildew",
+      "type": "disease",
+      "stages": [
+        "growing",
+        "late_summer"
+      ],
+      "look_for": "White dusty coating on needles and stems in humid weather or crowded spots.",
+      "gentle_fix": "Give plants space and airflow, prune to thin the center, and water the soil rather than the leaves.",
+      "organic": [
+        "potassium_bicarbonate",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Winter kill",
+      "type": "disorder",
+      "stages": [
+        "any"
+      ],
+      "look_for": "Brown, dry or dead stems in spring after cold weather.",
+      "gentle_fix": "In cold zones, grow it in a pot and bring it indoors to a bright window, or treat it as an annual. In borderline zones, plant in a sheltered sunny spot and mulch lightly."
+    },
+    {
+      "name": "Spider mites",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "late_summer"
+      ],
+      "look_for": "Fine webbing and speckled, dull needles, most often on plants kept indoors.",
+      "gentle_fix": "Spray the plant with water, keep air moving, and avoid letting it dry out completely indoors.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Stems are at least 6 inches long.",
+      "The plant has made a good bush.",
+      "Needles feel firm and smell strong."
+    ],
+    "how": "Snip sprigs 2 to 3 inches long and take no more than a third of the plant at once.",
+    "often": "Pick as needed, and prune lightly to keep it bushy.",
+    "keep": "Use fresh, or hang sprigs to dry and strip the needles. It also freezes well."
+  },
+  "tips": [
+    "In zones colder than 7, plan on a pot you can carry indoors, or buy a fresh plant each spring.",
+    "Do not overwater.",
+    "Pick often so it stays bushy."
+  ],
+  "sources": [
+    {
+      "title": "Rosemary",
+      "publisher": "University of Maryland Extension",
+      "url": "https://extension.umd.edu/resource/rosemary"
+    },
+    {
+      "title": "How to Grow Fall Herbs in South Carolina",
+      "publisher": "Clemson Home and Garden Information Center",
+      "url": "https://hgic.clemson.edu/how-to-grow-fall-herbs-in-south-carolina/"
+    },
+    {
+      "title": "Easy Herbs Growing Tips",
+      "publisher": "UMass Extension",
+      "url": "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/easy-herbs-growing-tips"
+    }
+  ]
+}

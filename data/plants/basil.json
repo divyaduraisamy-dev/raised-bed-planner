@@ -1,0 +1,247 @@
+{
+  "id": "basil",
+  "name": "Basil (sweet basil)",
+  "plural": "Basil plants",
+  "short": "Basil",
+  "kind": "herb",
+  "family_key": "mint",
+  "summary": "A fragrant summer herb that grows quickly and gives you leaves for cooking all season. It hates cold, so wait for warm weather.",
+  "beginner": {
+    "level": "easy",
+    "note": "Grows fast in warm sun; the main job is pinching it back and protecting it from cold."
+  },
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "warm",
+  "frost": "tender",
+  "sun": {
+    "min_hours": 6,
+    "part_shade_ok": true,
+    "note": "Full sun is best; about 6 hours works."
+  },
+  "size": {
+    "height_in": [
+      12,
+      24
+    ],
+    "trellis": null,
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 4,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 8,
+    "note": "Square foot charts give 2 to 4 per square. Clemson lists wide row spacing for big gardens; 4 per square is bushy but fine with regular picking."
+  },
+  "depth_in": {
+    "min": 8,
+    "best": 10
+  },
+  "water": {
+    "need": "medium",
+    "note": "Keep soil evenly moist but not soggy, and water at the base. Raised beds dry quickly, so mulch."
+  },
+  "feeding": {
+    "need": "light",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix a handful of compost into the square."
+      },
+      {
+        "stage": "growing",
+        "what": "If growth slows or leaves look pale, scatter a little compost around the plants. Too much feeding weakens the flavor."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "transplant",
+      "direct_sow"
+    ],
+    "start_indoors": {
+      "weeks_before_last_frost": [
+        6,
+        4
+      ]
+    },
+    "plant_out": {
+      "anchor": "safe_date",
+      "weeks": [
+        0,
+        3
+      ]
+    },
+    "direct_sow": {
+      "anchor": "safe_date",
+      "weeks": [
+        0,
+        4
+      ]
+    },
+    "fall": null,
+    "succession_days": 21,
+    "soil_temp_f": {
+      "min": 60,
+      "best": [
+        70,
+        85
+      ]
+    },
+    "note": "Plant out only when nights stay above 50 F, since cool nights blacken the leaves. Sow seed 1/4 inch deep; it sprouts in about a week."
+  },
+  "days_to_harvest": {
+    "from": "transplant",
+    "days": [
+      21,
+      35
+    ]
+  },
+  "harvest_weeks": 14,
+  "stages": [
+    {
+      "key": "settling",
+      "name": "Settling in",
+      "day": 0,
+      "what_happens": "The plant grows new roots and adds a few leaves.",
+      "care": [
+        "Water gently.",
+        "Cover on a chilly night."
+      ],
+      "watch_for": [
+        "Black leaves after a cold night."
+      ]
+    },
+    {
+      "key": "growing",
+      "name": "Growing",
+      "day": 14,
+      "what_happens": "Stems branch and fill with leaves.",
+      "care": [
+        "Pinch the top above two leaves to make it bushy.",
+        "Mulch lightly."
+      ],
+      "watch_for": [
+        "Slugs chewing holes.",
+        "Aphids on tips."
+      ]
+    },
+    {
+      "key": "flowering",
+      "name": "Flower buds",
+      "day": 45,
+      "what_happens": "Flower spikes try to form, which makes the leaves bitter.",
+      "care": [
+        "Pinch off every bud you see.",
+        "Keep harvesting."
+      ],
+      "watch_for": [
+        "Yellow patches on leaves with gray fuzz beneath."
+      ]
+    },
+    {
+      "key": "harvest",
+      "name": "Late season",
+      "day": 75,
+      "what_happens": "The plant keeps growing until cold weather arrives.",
+      "care": [
+        "Take a final big cutting before frost."
+      ],
+      "watch_for": [
+        "Frost; one cold night can kill it."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Downy mildew",
+      "type": "disease",
+      "stages": [
+        "growing",
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "Yellow patches on top of leaves and gray fuzzy growth underneath, in cool wet weather.",
+      "gentle_fix": "Water at the base, space plants for airflow, and pull sick plants early. Pick resistant types such as Prospera, and plant basil in a new place each year."
+    },
+    {
+      "name": "Slugs",
+      "type": "pest",
+      "stages": [
+        "settling",
+        "growing"
+      ],
+      "look_for": "Ragged holes in leaves and silvery slime trails.",
+      "gentle_fix": "Hunt them at dusk with a flashlight and remove by hand. Water in the morning so the soil is drier at night.",
+      "organic": [
+        "iron_phosphate"
+      ]
+    },
+    {
+      "name": "Japanese beetles",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "flowering"
+      ],
+      "look_for": "Metallic green and bronze beetles that skeletonize leaves in summer.",
+      "gentle_fix": "Pick them off in the cool morning and drop them in a bucket of water."
+    },
+    {
+      "name": "Aphids",
+      "type": "pest",
+      "stages": [
+        "growing"
+      ],
+      "look_for": "Clusters of tiny bugs on tender tips.",
+      "gentle_fix": "Knock them off with a strong spray of water.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Bolting and bitter leaves",
+      "type": "disorder",
+      "stages": [
+        "flowering"
+      ],
+      "look_for": "Tall flower spikes and leaves that taste bitter.",
+      "gentle_fix": "Pinch buds off as soon as they form and harvest often."
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Plants have at least 6 leaves and are 6 inches tall.",
+      "Leaves are glossy and full size."
+    ],
+    "how": "Pinch or snip stems just above a pair of leaves so the plant branches. Never strip all the leaves.",
+    "often": "Pick every week or so; frequent picking makes it bushier.",
+    "keep": "Stand stems in a glass of water on the counter. The fridge turns leaves dark. You can also dry or freeze leaves."
+  },
+  "tips": [
+    "Planting basil near tomatoes is a popular pairing but has little research behind it.",
+    "Wait for warm weather; basil sulks below 50 F.",
+    "Bring a cutting indoors before the first frost to root in water."
+  ],
+  "sources": [
+    {
+      "title": "Basil",
+      "publisher": "Clemson Home and Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/basil/"
+    },
+    {
+      "title": "Basil",
+      "publisher": "University of Illinois Extension",
+      "url": "https://extension.illinois.edu/herbs/basil"
+    },
+    {
+      "title": "Edible Landscapes: Herbs and Flowers",
+      "publisher": "Penn State Extension",
+      "url": "https://extension.psu.edu/edible-landscapes-herbs-and-flowers"
+    }
+  ]
+}

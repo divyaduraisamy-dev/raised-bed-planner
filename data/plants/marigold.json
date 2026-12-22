@@ -1,0 +1,215 @@
+{
+  "id": "marigold",
+  "name": "French marigold",
+  "plural": "French marigolds",
+  "short": "Marigold",
+  "kind": "flower",
+  "family_key": "daisy",
+  "summary": "A small, cheerful orange and yellow flower that blooms from early summer until frost and brings pollinators and helpful insects into the bed. Single-flowered types are easier for bees to use than frilly double ones.",
+  "beginner": {
+    "level": "easy",
+    "note": "Grows easily from seed or a nursery pot and needs little care."
+  },
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "warm",
+  "frost": "tender",
+  "sun": {
+    "min_hours": 6,
+    "part_shade_ok": false,
+    "note": "Full sun gives the most flowers."
+  },
+  "size": {
+    "height_in": [
+      6,
+      18
+    ],
+    "trellis": null,
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 4,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 8,
+    "note": "Extension guides say 8 to 10 inches apart; Colorado State gives up to 18 inches for bigger plants. 4 per square suits small French types."
+  },
+  "depth_in": {
+    "min": 6,
+    "best": 8
+  },
+  "water": {
+    "need": "low",
+    "note": "Keep the soil moist for the first two weeks, then water about once a week and let it dry a bit between waterings."
+  },
+  "feeding": {
+    "need": "light",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix a little compost into the soil; after that they need no feeding."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "transplant",
+      "direct_sow"
+    ],
+    "start_indoors": {
+      "weeks_before_last_frost": [
+        6,
+        4
+      ]
+    },
+    "plant_out": {
+      "anchor": "safe_date",
+      "weeks": [
+        0,
+        3
+      ]
+    },
+    "direct_sow": {
+      "anchor": "safe_date",
+      "weeks": [
+        0,
+        3
+      ]
+    },
+    "fall": null,
+    "succession_days": null,
+    "soil_temp_f": {
+      "min": 60,
+      "best": [
+        70,
+        80
+      ]
+    },
+    "note": "Press seeds in about 1/4 inch deep. Colorado State says marigolds can go out a couple of weeks early, but a late frost kills them."
+  },
+  "days_to_harvest": {
+    "from": "sowing",
+    "days": [
+      45,
+      60
+    ]
+  },
+  "harvest_weeks": 16,
+  "stages": [
+    {
+      "key": "sprout",
+      "name": "Sprouting",
+      "day": 0,
+      "what_happens": "Seeds sprout in under a week.",
+      "care": [
+        "Keep soil lightly moist."
+      ],
+      "watch_for": [
+        "Slugs eating seedlings."
+      ]
+    },
+    {
+      "key": "growing",
+      "name": "Growing",
+      "day": 21,
+      "what_happens": "Plants get bushy.",
+      "care": [
+        "Pinch tips to encourage branching.",
+        "Mulch lightly."
+      ],
+      "watch_for": [
+        "Slugs.",
+        "Webbing on leaves in hot dry weather."
+      ]
+    },
+    {
+      "key": "flowering",
+      "name": "Flowering",
+      "day": 50,
+      "what_happens": "Flowers open and keep coming until frost.",
+      "care": [
+        "Remove faded flowers for more blooms."
+      ],
+      "watch_for": [
+        "Gray mold on blooms in damp weather."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Spider mites",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "flowering"
+      ],
+      "look_for": "Fine webbing and pale speckles on leaves in hot dry weather.",
+      "gentle_fix": "Spray leaf undersides with a strong stream of water every few days.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Slugs",
+      "type": "pest",
+      "stages": [
+        "sprout",
+        "growing",
+        "flowering"
+      ],
+      "look_for": "Ragged holes in leaves and flowers, with slime trails.",
+      "gentle_fix": "Check at dusk with a flashlight and remove by hand. Keep mulch off the stems.",
+      "organic": [
+        "iron_phosphate"
+      ]
+    },
+    {
+      "name": "Gray mold",
+      "type": "disease",
+      "stages": [
+        "flowering"
+      ],
+      "look_for": "Brown mushy blooms with gray fuzz in damp weather.",
+      "gentle_fix": "Pick off faded and rotting flowers, space plants for airflow, and water the soil only."
+    },
+    {
+      "name": "Virus diseases",
+      "type": "disease",
+      "stages": [
+        "growing",
+        "flowering"
+      ],
+      "look_for": "Stunted plants with distorted, mottled or yellowed leaves and greenish flowers.",
+      "gentle_fix": "Pull and discard affected plants; they cannot be cured."
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Flowers are fully open.",
+      "Pick in the morning."
+    ],
+    "how": "Cut at the branch and use petals only. Clemson only describes signet marigolds as edible, so check before eating French ones.",
+    "often": "Pick or deadhead (remove faded flowers) weekly.",
+    "keep": "Use cut flowers fresh in a vase."
+  },
+  "tips": [
+    "Do not count on marigolds to repel pests or nematodes; extension tests found little protection.",
+    "Tuck a few near tomatoes and beans for flowers and pollinators.",
+    "Pick faded flowers to keep blooming."
+  ],
+  "sources": [
+    {
+      "title": "How to Grow and Care for Marigolds in South Carolina",
+      "publisher": "Clemson Home and Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/how-to-grow-and-care-for-marigolds-in-south-carolina/"
+    },
+    {
+      "title": "How to Grow, Harvest and Eat 12 Tasty Edible Annual Flowers in Colorado",
+      "publisher": "Colorado State University Extension",
+      "url": "https://extension.colostate.edu/resource/how-to-grow-harvest-and-eat-12-tasty-edible-annual-flowers-in-colorado/"
+    }
+  ]
+}

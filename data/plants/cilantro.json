@@ -1,0 +1,211 @@
+{
+  "id": "cilantro",
+  "name": "Cilantro",
+  "plural": "Cilantro plants",
+  "short": "Cilantro",
+  "kind": "herb",
+  "family_key": "carrot",
+  "summary": "Cilantro gives fresh, citrusy leaves for cooking. It bolts (goes to seed) quickly in heat, so sow a little every few weeks. The seeds it makes are the spice coriander.",
+  "beginner": {
+    "level": "moderate",
+    "note": "Sprouts easily but bolts fast in warm weather, so you must sow again and again."
+  },
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "cool",
+  "frost": "half_hardy",
+  "sun": {
+    "min_hours": 4,
+    "part_shade_ok": true,
+    "note": "Sun in spring and fall. A cool, partly shaded spot delays bolting in warm weather."
+  },
+  "size": {
+    "height_in": [
+      12,
+      24
+    ],
+    "trellis": null,
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 2,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 8,
+    "note": "Sources say to thin to 7 to 10 inches apart."
+  },
+  "depth_in": {
+    "min": 8,
+    "best": 12
+  },
+  "water": {
+    "need": "medium",
+    "note": "Keep soil evenly damp. Raised beds dry out fast in summer, and dry soil speeds up bolting."
+  },
+  "feeding": {
+    "need": "light",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix in a little compost. It does fine in fertile soil without extra feeding."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "direct_sow"
+    ],
+    "start_indoors": null,
+    "plant_out": null,
+    "direct_sow": {
+      "anchor": "last_frost",
+      "weeks": [
+        -4,
+        2
+      ]
+    },
+    "fall": {
+      "anchor": "first_frost",
+      "weeks": [
+        -10,
+        -6
+      ],
+      "method": "direct_sow",
+      "note": "Early fall sowings do very well. Stop sowing about a month before first frost."
+    },
+    "succession_days": 14,
+    "soil_temp_f": {
+      "min": 55,
+      "best": [
+        60,
+        68
+      ]
+    },
+    "note": "Sow seeds in the bed, about half an inch deep. Do not transplant, because its long root (taproot) dislikes being moved. Avoid sowing in midsummer, when plants bolt within weeks."
+  },
+  "days_to_harvest": {
+    "from": "sowing",
+    "days": [
+      35,
+      55
+    ]
+  },
+  "harvest_weeks": 4,
+  "stages": [
+    {
+      "key": "sprouting",
+      "name": "Sprouting",
+      "day": 0,
+      "what_happens": "Seeds sprout in one to three weeks.",
+      "care": [
+        "Keep soil damp.",
+        "Thin to the spacing above."
+      ],
+      "watch_for": [
+        "Seeds drying out."
+      ]
+    },
+    {
+      "key": "growing",
+      "name": "Growing leaves",
+      "day": 21,
+      "what_happens": "Low, lacy leaves build up.",
+      "care": [
+        "Water evenly.",
+        "Sow the next batch."
+      ],
+      "watch_for": [
+        "Aphids."
+      ]
+    },
+    {
+      "key": "harvest",
+      "name": "Harvest",
+      "day": 35,
+      "what_happens": "Leaves are ready to cut. In warm weather a tall, feathery stalk soon rises.",
+      "care": [
+        "Pinch off flower stalks to extend picking.",
+        "Cut leaves often."
+      ],
+      "watch_for": [
+        "Flower stalks starting."
+      ]
+    },
+    {
+      "key": "seed",
+      "name": "Coriander seed",
+      "day": 70,
+      "what_happens": "Flowers form, then round green seeds that turn brown. These seeds are coriander.",
+      "care": [
+        "Let some plants finish for seed.",
+        "Cut the heads when brown."
+      ],
+      "watch_for": [
+        "Seeds dropping and reseeding."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Bolting",
+      "type": "disorder",
+      "stages": [
+        "harvest"
+      ],
+      "look_for": "A tall stalk with white flowers forms, and leaves turn thin and feathery. Hot, long days cause it.",
+      "gentle_fix": "Sow every two weeks in cool weather, give afternoon shade, keep soil damp and cut often. Let the last plants make coriander seed."
+    },
+    {
+      "name": "Aphids",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "harvest"
+      ],
+      "look_for": "Small soft insects clustered on stems and leaf undersides.",
+      "gentle_fix": "Knock them off with a strong spray of water. Its flowers draw helpful insects too.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Damping off and root rot",
+      "type": "disease",
+      "stages": [
+        "sprouting",
+        "growing"
+      ],
+      "look_for": "Seedlings fall over at the soil line or plants wilt in soggy soil.",
+      "gentle_fix": "Sow in well-drained soil, do not overwater, and thin so air moves between plants."
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Plants are about 6 inches tall.",
+      "Leaves are bright and tender. Seeds are brown and dry for coriander."
+    ],
+    "how": "Snip outer leaves, or cut stems near the base, taking only some at a time. For coriander, cut seed heads when brown and dry them in a paper bag.",
+    "often": "Every few days in cool weather.",
+    "keep": "Use fresh. Put stems in water or wrap in a damp towel in the fridge for a few days."
+  },
+  "tips": [
+    "Sow a short row every two weeks.",
+    "Let one patch bolt on purpose to get coriander seeds.",
+    "Do not move seedlings. Sow in place."
+  ],
+  "sources": [
+    {
+      "title": "How to grow cilantro for leaves or coriander seeds",
+      "publisher": "Oregon State University Extension",
+      "url": "https://extension.oregonstate.edu/news/how-grow-cilantro-leaves-or-coriander-seeds"
+    },
+    {
+      "title": "Cilantro and Coriander",
+      "publisher": "University of Maryland Extension",
+      "url": "https://extension.umd.edu/resource/cilantrocoriander"
+    }
+  ]
+}

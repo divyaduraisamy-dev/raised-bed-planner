@@ -1,0 +1,196 @@
+"""Checks for the planner's logic. Run with: uv run pytest"""
+
+from __future__ import annotations
+
+import os
+import sys
+from datetime import date
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from garden import layout as LY  # noqa: E402
+from garden import location as L  # noqa: E402
+from garden import plants as P  # noqa: E402
+from garden import schedule as SC  # noqa: E402
+from garden import schema as S  # noqa: E402
+from garden import store  # noqa: E402
+from tools import check_data  # noqa: E402
+
+
+@pytest.fixture(autouse=True)
+def temp_db(tmp_path, monkeypatch):
+    monkeypatch.setenv("GARDEN_DB", str(tmp_path / "garden.db"))
+    yield
+
+
+def test_every_plant_file_passes_the_checker():
+    catalog = P.catalog()
+    assert set(S.PLANT_IDS) <= set(catalog), "a plant in the starter list has no file"
+    for pid in S.PLANT_IDS:
+        errors, _ = check_data.check_plant(pid)
+        assert not errors, f"{pid}: {errors}"
+
+
+def test_neighbors_file_passes_the_checker_when_present():
+    if not P.NEIGHBORS_FILE.exists():
+        pytest.skip("data/neighbors.json not written yet")
+    errors, _ = check_data.check_neighbors()
+    assert not errors, errors
+
+
+def test_no_pesticide_products_anywhere():
+    for pid, p in P.catalog().items():
+        for where, text in check_data.strings(p):
+            if where.startswith("sources") or ".organic[" in where:
+                continue
+            assert not check_data.PRODUCTS.search(text) or check_data.re.search(r"\b(no|never|don't|avoid|without)\b", text, check_data.re.I), f"{pid} {where}"
+
+
+needs_location = pytest.mark.skipif(not L.data_ready(), reason="run tools/build_location_data.py first")
+
+
+@needs_location
+def test_zip_lookup_gives_zone_and_ordered_frost_dates():
+    place = L.lookup("80202")  # Denver
+    assert place and place.zone == "6a"
+    a = L.anchors(place.frost, 2027)
+    assert a["last_frost"] <= a["safe_date"] < a["first_frost"]
+    assert place.frost.distance_mi < 25
+
+
+@needs_location
+def test_frost_free_and_unknown_zips():
+    assert L.lookup("96813").frost.status == "no_freeze"  # Honolulu
+    assert L.anchors(L.lookup("96813").frost, 2027) is None
+    assert L.lookup("99999") is None
+    assert L.lookup("abcde") is None
+
+
+@needs_location
+def test_po_box_zip_borrows_a_nearby_location():
+    place = L.lookup("30301")  # Atlanta PO boxes
+    assert place.near_zip and place.near_zip.startswith("303")
+    assert place.frost and place.frost.status == "dated"
+
+
+@needs_location
+def test_rare_frost_places_put_the_first_frost_in_the_next_year():
+    a = L.anchors(L.lookup("85004").frost, 2027)  # Phoenix
+    assert a["first_frost"] > a["safe_date"]
+
+
+def test_bed_orientation():
+    long_north = store.Bed(1, "A", 8, 4, 12, 8, "long")
+    short_north = store.Bed(2, "B", 8, 4, 12, 8, "short")
+    assert (long_north.cols, long_north.rows) == (8, 4)
+    assert (short_north.cols, short_north.rows) == (4, 8)
+
+
+def test_store_round_trip():
+    bed_id = store.add_bed("Bed 1", 8, 4, 12, 8, "long")
+    store.set_wish("tomato", 2)
+    store.set_layout(bed_id, 2027, {(0, 0): ("tomato", None)})
+    assert store.get_wishlist() == {"tomato": 2}
+    assert store.get_layout(bed_id, 2027) == {(0, 0): ("tomato", None)}
+    store.update_bed(bed_id, "Bed 1", 3, 3, 12, 8, "long")
+    store.delete_bed(bed_id)
+    assert store.list_beds() == []
+
+
+def test_suggestion_puts_tall_plants_north_and_keeps_plants_together():
+    bed = store.Bed(1, "Bed", 8, 4, 12, 8, "long")
+    wishes = {"tomato": 2, "lettuce": 2, "carrot": 2, "zucchini": 4, "pole_bean": 2}
+    result = LY.suggest([bed], wishes, P.catalog())
+    layout = result.layouts[1]
+    assert not result.unplaced
+    rows = {pid: [y for (_, y), (q, _) in layout.items() if q == pid] for pid in wishes}
+    assert max(rows["tomato"]) == 0 and max(rows["pole_bean"]) == 0
+    assert min(rows["lettuce"]) >= 1 and min(rows["carrot"]) >= 1
+    for pid in ("tomato", "lettuce", "carrot", "pole_bean"):
+        squares = [s for s, (q, _) in layout.items() if q == pid]
+        assert any(abs(a[0] - b[0]) + abs(a[1] - b[1]) == 1 for a in squares for b in squares), pid
+    zucchini = [s for s, (q, _) in layout.items() if q == "zucchini"]
+    assert len(zucchini) == 4 and len({layout[s][1] for s in zucchini}) == 1
+
+
+def test_suggestion_respects_soil_depth():
+    shallow = store.Bed(1, "Shallow", 4, 4, 6, 8, "long")
+    result = LY.suggest([shallow], {"tomato": 1, "lettuce": 1}, P.catalog())
+    assert "tomato" in result.unplaced and "deepest bed" in result.reasons["tomato"]
+    assert any(q == "lettuce" for q, _ in result.layouts[1].values())
+
+
+def test_placing_a_big_plant_replaces_whole_neighbors():
+    bed = store.Bed(1, "Bed", 4, 4, 12, 8, "long")
+    layout, msg = LY.place(bed, {}, 3, 3, "zucchini")
+    assert msg is None and len(layout) == 4  # shifted to fit inside the bed
+    layout, _ = LY.place(bed, layout, 3, 3, "lettuce")
+    assert list(layout.values()) == [("lettuce", None)]  # the whole zucchini went
+
+
+def test_shade_note_when_tall_plant_is_south_of_a_sun_lover():
+    bed = store.Bed(1, "Bed", 4, 4, 12, 8, "long")
+    layout = {(1, 1): ("pepper", None), (1, 2): ("tomato", None)}
+    kinds = {n.kind for n in LY.square_notes(bed, layout, 1, 1)}
+    assert "shade" in kinds
+
+
+def test_calendar_dates_follow_the_frost_dates():
+    anchors = {"last_frost": date(2027, 4, 30), "safe_date": date(2027, 5, 13), "first_frost": date(2027, 10, 12)}
+    catalog = P.catalog()
+    tasks, _ = SC.tasks_for("tomato", catalog["tomato"], anchors)
+    plant = next(t for t in tasks if t.kind == "plant")
+    assert plant.start >= anchors["safe_date"]  # tender plants wait for the safe date
+    indoors = next(t for t in tasks if t.kind == "indoors")
+    assert indoors.end < anchors["last_frost"]
+    garlic, _ = SC.tasks_for("garlic", catalog["garlic"], anchors)
+    fall = next(t for t in garlic if t.kind == "fall")
+    assert fall.start.month in (9, 10, 11)
+    harvest = next(t for t in garlic if t.kind == "harvest")
+    assert harvest.start.year == 2028
+
+
+def test_every_plant_gets_a_calendar():
+    anchors = {"last_frost": date(2027, 4, 30), "safe_date": date(2027, 5, 13), "first_frost": date(2027, 10, 12)}
+    for pid, p in P.catalog().items():
+        tasks, _ = SC.tasks_for(pid, p, anchors)
+        assert any(t.kind in ("plant", "sow", "fall") for t in tasks), pid
+        assert any(t.kind in ("harvest", "bloom") for t in tasks), pid
+
+
+def test_unproven_and_shared_pest_pairs_are_not_problems():
+    if not P.NEIGHBORS_FILE.exists():
+        pytest.skip("data/neighbors.json not written yet")
+    bed = store.Bed(1, "Bed", 4, 4, 12, 8, "long")
+    # Beans and onions: a chart claim with no evidence behind it.
+    lore = LY.square_notes(bed, {(0, 1): ("bush_bean", None), (1, 1): ("onion", None)}, 0, 1)
+    assert lore and all(n.kind == "lore" and not n.is_problem for n in lore)
+    # Kale and broccoli share pests: worth watching, not a red dot.
+    watch = LY.square_notes(bed, {(0, 1): ("kale", None), (1, 1): ("broccoli", None)}, 0, 1)
+    assert any(n.kind == "watch" for n in watch) and not any(n.is_problem for n in watch)
+    # Lettuce next to zucchini gets smothered: that one is worth fixing.
+    avoid = LY.square_notes(bed, {(0, 3): ("lettuce", None), (1, 3): ("zucchini", None)}, 0, 3)
+    assert any(n.kind == "avoid" and n.is_problem for n in avoid)
+
+
+def test_suggestion_ignores_unproven_chart_claims():
+    weights = LY.WEIGHT
+    assert weights["tradition"] == 0.0 and weights["research"] > weights["mixed"]
+
+
+def test_organic_options_are_checked_and_linked():
+    if not P.ORGANIC_FILE.exists():
+        pytest.skip("data/organic.json not written yet")
+    errors, _ = check_data.check_organic()
+    assert not errors, errors
+    options = P.organic()["options"]
+    for pid, p in P.catalog().items():
+        for pr in p["problems"]:
+            for key in pr.get("organic", []):
+                assert key in options, f"{pid}: {pr['name']} -> {key}"
+            if pr["type"] == "disorder" or "swallowtail" in pr["name"].lower():
+                assert not pr.get("organic"), f"{pid}: {pr['name']}"

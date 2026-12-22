@@ -1,0 +1,235 @@
+{
+  "id": "swiss_chard",
+  "name": "Swiss chard",
+  "plural": "Swiss chard plants",
+  "short": "Chard",
+  "kind": "vegetable",
+  "family_key": "beet",
+  "summary": "Swiss chard is a colorful leafy green that grows through spring, summer and fall. You pick the outer leaves and it keeps growing.",
+  "beginner": {
+    "level": "easy",
+    "note": "Handles cold and warm weather better than most greens and rarely has serious trouble."
+  },
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "cool",
+  "frost": "half_hardy",
+  "sun": {
+    "min_hours": 4,
+    "part_shade_ok": true,
+    "note": "6 to 8 hours of sun is best. It tolerates part shade."
+  },
+  "size": {
+    "height_in": [
+      18,
+      24
+    ],
+    "trellis": null,
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 2,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 8,
+    "note": "Sources say 6 inches for cutting young leaves and 8 to 12 inches for full-size plants. Two per square is a middle choice."
+  },
+  "depth_in": {
+    "min": 8,
+    "best": 12
+  },
+  "water": {
+    "need": "medium",
+    "note": "Keep soil evenly damp with 1 to 2 inches of water a week. Uneven watering makes leaves tough. Raised beds dry quickly, so mulch."
+  },
+  "feeding": {
+    "need": "heavy",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix compost into the bed before sowing or planting."
+      },
+      {
+        "stage": "growing",
+        "what": "Every month or so, scatter compost around the plants and water it in."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "direct_sow",
+      "transplant"
+    ],
+    "start_indoors": {
+      "weeks_before_last_frost": [
+        8,
+        6
+      ]
+    },
+    "plant_out": {
+      "anchor": "last_frost",
+      "weeks": [
+        -1,
+        2
+      ]
+    },
+    "direct_sow": {
+      "anchor": "last_frost",
+      "weeks": [
+        -3,
+        2
+      ]
+    },
+    "fall": {
+      "anchor": "first_frost",
+      "weeks": [
+        -11,
+        -8
+      ],
+      "method": "direct_sow",
+      "note": "Sow in late summer so plants are full-size before hard frost."
+    },
+    "succession_days": null,
+    "soil_temp_f": {
+      "min": 40,
+      "best": [
+        55,
+        75
+      ]
+    },
+    "note": "Seeds are really small clusters, so each one may give several seedlings. Thin to the spacing above. Cut thinnings for salads."
+  },
+  "days_to_harvest": {
+    "from": "sowing",
+    "days": [
+      50,
+      70
+    ]
+  },
+  "harvest_weeks": 20,
+  "stages": [
+    {
+      "key": "sprouting",
+      "name": "Sprouting",
+      "day": 0,
+      "what_happens": "Seeds sprout in one to two weeks.",
+      "care": [
+        "Keep the soil damp.",
+        "Thin to the spacing above when seedlings are about 2 inches tall."
+      ],
+      "watch_for": [
+        "Slugs eating seedlings."
+      ]
+    },
+    {
+      "key": "growing",
+      "name": "Growing leaves",
+      "day": 28,
+      "what_happens": "Leaves and colorful stems grow from the center.",
+      "care": [
+        "Mulch to hold moisture.",
+        "Feed with compost."
+      ],
+      "watch_for": [
+        "Winding tunnels in leaves.",
+        "Aphids."
+      ]
+    },
+    {
+      "key": "harvest",
+      "name": "Harvest",
+      "day": 50,
+      "what_happens": "Outer leaves are big enough to pick. New ones keep coming for months.",
+      "care": [
+        "Cut outer leaves often.",
+        "Leave the center growing."
+      ],
+      "watch_for": [
+        "Spots on old leaves."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Leaf miners",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "harvest"
+      ],
+      "look_for": "Pale winding tunnels or blotches inside leaves, and tiny white egg clusters on leaf undersides.",
+      "gentle_fix": "Pick off and throw away affected leaves and squish eggs. Row cover after planting keeps the flies out."
+    },
+    {
+      "name": "Aphids",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "harvest"
+      ],
+      "look_for": "Small soft insects in clusters under leaves, with curled leaves.",
+      "gentle_fix": "Knock them off with a strong spray of water.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Cercospora leaf spot",
+      "type": "disease",
+      "stages": [
+        "growing",
+        "harvest"
+      ],
+      "look_for": "Small round spots with tan centers on leaves, mostly in warm, damp weather.",
+      "gentle_fix": "Remove spotted leaves, water the soil not the leaves, space plants for airflow, and move chard to a new spot next year."
+    },
+    {
+      "name": "Bolting",
+      "type": "disorder",
+      "stages": [
+        "growing",
+        "harvest"
+      ],
+      "look_for": "A flower stalk rises and leaves get tough. Chard usually does this in its second year, or after a cold snap in spring.",
+      "gentle_fix": "Cut the stalk off and keep picking. Plant fresh seeds if leaves turn tough."
+    },
+    {
+      "name": "Root knot nematodes",
+      "type": "pest",
+      "stages": [
+        "any"
+      ],
+      "look_for": "Stunted, wilting plants with swollen lumps on roots. They are tiny worms in the soil, mostly in warm regions.",
+      "gentle_fix": "Move chard to a different bed next year and ask your local extension office if you see lumps."
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Leaves are 8 inches or so long.",
+      "Young leaves under 4 inches work well in salads."
+    ],
+    "how": "Cut or snap the outer leaves near the base, about 2 inches above the crown (where stems meet the soil), so the center keeps growing.",
+    "often": "Every week or two.",
+    "keep": "Chard wilts fast. Keep it in a bag in the fridge and eat within a week or two."
+  },
+  "tips": [
+    "Pick often. Cutting leaves makes new ones grow.",
+    "Stems can be cooked like celery.",
+    "Fall plantings often do best."
+  ],
+  "sources": [
+    {
+      "title": "Growing Swiss Chard in the Home Garden",
+      "publisher": "University of Maryland Extension",
+      "url": "https://extension.umd.edu/resource/growing-swiss-chard-home-garden"
+    },
+    {
+      "title": "How to Grow Swiss Chard in Your Garden",
+      "publisher": "Utah State University Extension",
+      "url": "https://extension.usu.edu/yardandgarden/research/swiss-chard-in-the-garden.php"
+    }
+  ]
+}

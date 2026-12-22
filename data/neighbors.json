@@ -1,0 +1,954 @@
+{
+  "pairs": [
+    {
+      "a": "lettuce",
+      "b": "sweet_alyssum",
+      "relation": "good",
+      "why": "helper_insects",
+      "reason": "In California lettuce fields, flowering sweet alyssum drew in aphid enemies such as hoverflies, whose larvae eat aphids, and lettuce grown with it had far fewer aphids. Keep a few alyssum plants blooming in or beside the lettuce.",
+      "evidence": "research",
+      "sources": [
+        {
+          "title": "Aphid Relief from Sweet Alyssum",
+          "publisher": "University of California, Davis",
+          "url": "https://ucdavis.edu/news/aphid-relief-sweet-alyssum"
+        },
+        {
+          "title": "Del-Pozo Valdivia Confirms the Benefit of Insectary Plants in Lettuce",
+          "publisher": "UC Statewide IPM Program",
+          "url": "https://ipm.ucanr.edu/highlights/2019/del-pozo-valdivia-confirms-the-benefit-of-insectary-plants-in-lettuce/"
+        }
+      ]
+    },
+    {
+      "a": "broccoli",
+      "b": "sweet_alyssum",
+      "relation": "good",
+      "why": "helper_insects",
+      "reason": "In Brazilian field trials, alyssum flowers grown with collards, broccoli and cabbage brought in more natural enemies and cut aphid numbers. Alyssum is itself a cabbage-family plant that can host clubroot, so leave it out of beds where clubroot has shown up.",
+      "evidence": "research",
+      "sources": [
+        {
+          "title": "The interspecific variation of plant traits in brassicas engenders stronger aphid suppression than the intraspecific variation of single plant trait (abstract)",
+          "publisher": "Journal of Pest Science, via FAO AGRIS",
+          "url": "https://agris.fao.org/search/en/records/65deec300f3e94b9e5d2c4e2"
+        },
+        {
+          "title": "Alyssum: pests and diseases",
+          "publisher": "UC Statewide IPM Program",
+          "url": "https://ipm.ucanr.edu/PMG/GARDEN/FLOWERS/alyssum.html"
+        }
+      ]
+    },
+    {
+      "a": "bush_bean",
+      "b": "radish",
+      "relation": "avoid",
+      "why": "shade",
+      "reason": "Charts say radishes grow well with bush beans, but in a West Virginia garden trial, radishes sown after the beans were up got shaded, stunted and slow. Sow radishes a few weeks ahead of the beans, or where the beans will not shade them.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Yield, Pest Density, and Tomato Flavor Effects of Companion Planting in Garden-Scale Studies Incorporating Tomato, Basil, and Brussels Sprout (PhD dissertation, M. Bomford)",
+          "publisher": "West Virginia University",
+          "url": "https://orgprints.org/6614/1/6614.pdf"
+        }
+      ]
+    },
+    {
+      "a": "carrot",
+      "b": "radish",
+      "relation": "good",
+      "why": "timing",
+      "reason": "Radishes sprout in a few days and mark the row while slow carrot seed is still coming up. Pull the radishes within about a month, before the carrots need the room.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Growing Radishes in a Home Garden",
+          "publisher": "University of Maryland Extension",
+          "url": "https://extension.umd.edu/resource/growing-radishes-home-garden"
+        },
+        {
+          "title": "Companion planting in home gardens",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/planting-and-growing-guides/companion-planting-home-gardens"
+        }
+      ]
+    },
+    {
+      "a": "lettuce",
+      "b": "tomato",
+      "relation": "good",
+      "why": "shade",
+      "reason": "Lettuce on the shady side of tall tomatoes stays cooler in summer and is slower to bolt (go to seed) and turn bitter. It still needs a few hours of direct sun, so do not tuck it fully under the tomato.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Companion Planting",
+          "publisher": "Oregon State University Extension Service (Food Hero)",
+          "url": "https://extension.oregonstate.edu/imported-publication/companion-planting"
+        },
+        {
+          "title": "Growing Lettuce in Warm Weather",
+          "publisher": "UC Master Gardeners of Sacramento County",
+          "url": "https://ucanr.edu/site/uc-master-gardeners-sacramento-county/growing-lettuce-warm-weather"
+        }
+      ]
+    },
+    {
+      "a": "lettuce",
+      "b": "pole_bean",
+      "relation": "good",
+      "why": "shade",
+      "reason": "A trellis of pole beans gives summer lettuce some shade, which keeps it cooler and slower to bolt. Sow the lettuce on the shady side of the trellis, where it still gets a few hours of direct sun.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Growing Lettuce in Warm Weather",
+          "publisher": "UC Master Gardeners of Sacramento County",
+          "url": "https://ucanr.edu/site/uc-master-gardeners-sacramento-county/growing-lettuce-warm-weather"
+        },
+        {
+          "title": "Planning the Vegetable Garden (426-312)",
+          "publisher": "Virginia Cooperative Extension",
+          "url": "https://pubs.ext.vt.edu/426/426-312/426-312.html"
+        }
+      ]
+    },
+    {
+      "a": "spinach",
+      "b": "tomato",
+      "relation": "good",
+      "why": "timing",
+      "reason": "Spinach sown in early spring is ready to pick before young tomato plants need the room. Spinach bolts as the days get longer, so plan to pull it by early summer anyway.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Companion planting in home gardens",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/planting-and-growing-guides/companion-planting-home-gardens"
+        },
+        {
+          "title": "Heat Proofing Your Vegetable Garden",
+          "publisher": "Penn State Extension",
+          "url": "https://extension.psu.edu/heat-proofing-your-vegetable-garden"
+        }
+      ]
+    },
+    {
+      "a": "lettuce",
+      "b": "pepper",
+      "relation": "good",
+      "why": "timing",
+      "reason": "Lettuce sown in early spring can be picked while young pepper plants are still small, so the same space feeds you twice. Pull the lettuce once the peppers start to fill in.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Companion planting in home gardens",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/planting-and-growing-guides/companion-planting-home-gardens"
+        }
+      ]
+    },
+    {
+      "a": "lettuce",
+      "b": "pea",
+      "relation": "good",
+      "why": "space",
+      "reason": "Put the pea trellis on the north edge of the bed and the lettuce on its sunny side, so the peas do not block the lettuce's light. Both are cool-weather crops you can sow at the same time in early spring.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Planning the Vegetable Garden (426-312)",
+          "publisher": "Virginia Cooperative Extension",
+          "url": "https://pubs.ext.vt.edu/426/426-312/426-312.html"
+        },
+        {
+          "title": "Make a Plan (Home Vegetable Gardening)",
+          "publisher": "University of Illinois Extension",
+          "url": "https://extension.illinois.edu/gardening/make-plan"
+        }
+      ]
+    },
+    {
+      "a": "lettuce",
+      "b": "zucchini",
+      "relation": "avoid",
+      "why": "space",
+      "reason": "One zucchini plant spreads 2 to 3 feet or more, and its big leaves smother small neighbors like lettuce by midsummer. Lettuce can share the spot only early, if you pick it before the zucchini fills in.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Growing summer squash and zucchini in home gardens",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/vegetables/growing-summer-squash-and-zucchini"
+        }
+      ]
+    },
+    {
+      "a": "pepper",
+      "b": "zucchini",
+      "relation": "avoid",
+      "why": "space",
+      "reason": "Zucchini leaves spread 2 to 3 feet or more and will shade and crowd a pepper planted beside it. Give the zucchini its own corner or edge of the bed.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Growing summer squash and zucchini in home gardens",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/vegetables/growing-summer-squash-and-zucchini"
+        }
+      ]
+    },
+    {
+      "a": "cucumber",
+      "b": "zucchini",
+      "relation": "watch",
+      "why": "shared_pests",
+      "reason": "Both are squash-family crops that share cucumber beetles and powdery mildew, and the beetles spread bacterial wilt, which hits cucumbers hardest. If they share a bed, space them for airflow and check both plants often.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Cucumber beetles",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/yard-and-garden-insects/cucumber-beetles"
+        },
+        {
+          "title": "Powdery mildew of cucurbits",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/disease-management/powdery-mildew-cucurbits"
+        }
+      ]
+    },
+    {
+      "a": "broccoli",
+      "b": "kale",
+      "relation": "watch",
+      "why": "shared_pests",
+      "reason": "Both are cabbage-family crops that share cabbage worms, cabbage loopers, diamondback moth caterpillars and flea beetles. Mixing other crops between them slows pests a little, but row cover is the surest protection.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Caterpillars on cole crops",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/yard-and-garden-insects/caterpillars-cole-crops"
+        },
+        {
+          "title": "Flea beetles",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/yard-and-garden-insects/flea-beetles"
+        },
+        {
+          "title": "Gardening with Companion Plants (EM128E)",
+          "publisher": "Washington State University Extension",
+          "url": "https://rex.libraries.wsu.edu/esploro/outputs/report/Gardening-with-companion-plants/99901076631401842"
+        }
+      ]
+    },
+    {
+      "a": "broccoli",
+      "b": "radish",
+      "relation": "watch",
+      "why": "shared_pests",
+      "reason": "Radish is a cabbage-family crop that flea beetles love, and it also hosts cabbage caterpillars, so it can draw these pests right next to young broccoli. Cover broccoli seedlings with row cover, since flea beetles do the most harm to young plants.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Flea beetles",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/yard-and-garden-insects/flea-beetles"
+        },
+        {
+          "title": "Caterpillars on cole crops",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/yard-and-garden-insects/caterpillars-cole-crops"
+        }
+      ]
+    },
+    {
+      "a": "pepper",
+      "b": "tomato",
+      "relation": "watch",
+      "why": "shared_disease",
+      "reason": "Both are tomato-family crops, and some strains of bacterial spot infect both, spreading in splashing water. Many gardeners grow them side by side; the main defenses are good airflow, watering at the base, and not replanting the family in the same spot for 3 to 4 years.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Bacterial spot of tomato and pepper",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/disease-management/bacterial-spot-tomato-and-pepper"
+        }
+      ]
+    },
+    {
+      "a": "carrot",
+      "b": "parsley",
+      "relation": "watch",
+      "why": "shared_pests",
+      "reason": "Parsley and carrots are relatives that share carrot rust fly, whose maggots tunnel into carrot roots, and parsleyworm caterpillars. Where the fly is a problem, keep parsley away from carrots and cover carrot seedlings with row cover.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Carrot Rust Fly",
+          "publisher": "UC Statewide IPM Program",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/carrot-rust-fly/"
+        },
+        {
+          "title": "Parsleyworm / Eastern Black Swallowtail",
+          "publisher": "NC State Extension",
+          "url": "https://content.ces.ncsu.edu/parsleyworm"
+        }
+      ]
+    },
+    {
+      "a": "beet",
+      "b": "swiss_chard",
+      "relation": "watch",
+      "why": "shared_pests",
+      "reason": "Beets and chard are close relatives that share leafminers, tiny maggots that tunnel inside leaves and leave pale blotches. Check leaf undersides for eggs, pick off mined leaves, and use row cover in spring where these crops did not grow last year.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Beet and Spinach Leafminer",
+          "publisher": "UMass Amherst Extension Vegetable Program",
+          "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/beet-spinach-leafminer"
+        }
+      ]
+    },
+    {
+      "a": "beet",
+      "b": "spinach",
+      "relation": "watch",
+      "why": "shared_pests",
+      "reason": "Beets and spinach share the same leafminers, tiny maggots that tunnel inside leaves and leave pale blotches. Pick off mined leaves early, and pull weeds like lambsquarters that also host them.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Beet and Spinach Leafminer",
+          "publisher": "UMass Amherst Extension Vegetable Program",
+          "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/beet-spinach-leafminer"
+        }
+      ]
+    },
+    {
+      "a": "spinach",
+      "b": "swiss_chard",
+      "relation": "watch",
+      "why": "shared_pests",
+      "reason": "Spinach and chard share leafminers, so a problem on one quickly moves to the other. Pick off leaves with pale tunnels or blotches, and cover young plants with row cover in spring.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Beet and Spinach Leafminer",
+          "publisher": "UMass Amherst Extension Vegetable Program",
+          "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/beet-spinach-leafminer"
+        }
+      ]
+    },
+    {
+      "a": "strawberry",
+      "b": "tomato",
+      "relation": "avoid",
+      "why": "shared_disease",
+      "reason": "Tomatoes and strawberries both get Verticillium wilt, a soil fungus that builds up where tomatoes and potatoes grow and can last for years. Since strawberries stay in one bed for years, keep tomatoes out of their bed and do not plant strawberries where tomatoes grew recently.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Strawberry Disease - Verticillium Wilt",
+          "publisher": "Penn State Extension",
+          "url": "https://extension.psu.edu/strawberry-disease-verticillium-wilt"
+        },
+        {
+          "title": "Verticillium Wilt on Strawberries",
+          "publisher": "UC Statewide IPM Program",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/verticillium-wilt-on-strawberries/"
+        }
+      ]
+    },
+    {
+      "a": "basil",
+      "b": "rosemary",
+      "relation": "avoid",
+      "why": "soil",
+      "reason": "Rosemary needs well-drained soil and handles drought once settled, while basil, a fast-growing annual, needs steadier moisture. Put rosemary at a dry, sunny edge of the bed and basil where you water more often.",
+      "evidence": "practical",
+      "sources": [
+        {
+          "title": "Easy-to-Grow Herbs for the Landscape (P3677)",
+          "publisher": "Mississippi State University Extension",
+          "url": "https://extension.msstate.edu/publications/easy-grow-herbs-for-the-landscape"
+        }
+      ]
+    },
+    {
+      "a": "cilantro",
+      "b": "lettuce",
+      "relation": "good",
+      "why": "helper_insects",
+      "reason": "Cilantro flowers feed hoverflies, but in California lettuce fields, flower strips that mixed cilantro with alyssum had more aphids than alyssum alone. Let some cilantro bloom if you like, but count on alyssum to help with lettuce aphids.",
+      "evidence": "mixed",
+      "sources": [
+        {
+          "title": "Del-Pozo Valdivia Confirms the Benefit of Insectary Plants in Lettuce",
+          "publisher": "UC Statewide IPM Program",
+          "url": "https://ipm.ucanr.edu/highlights/2019/del-pozo-valdivia-confirms-the-benefit-of-insectary-plants-in-lettuce/"
+        },
+        {
+          "title": "Insectary Plants: Flower Power for Natural Enemies of Vegetable Pests",
+          "publisher": "UMass Amherst Extension Vegetable Program (University of Connecticut IPM)",
+          "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/insectary-plants-flower-power-for-natural-enemies-of-vegetable-pests"
+        }
+      ]
+    },
+    {
+      "a": "broccoli",
+      "b": "dill",
+      "relation": "good",
+      "why": "helper_insects",
+      "reason": "Dill flowers feed hoverflies and tiny parasitic wasps that attack aphids and caterpillars, but studies show more helper visits rather than clearly less damage, and nectar plants can also feed cabbage white butterflies. Grow dill nearby, but keep checking broccoli for caterpillars.",
+      "evidence": "mixed",
+      "sources": [
+        {
+          "title": "Insectary Plants: Flower Power for Natural Enemies of Vegetable Pests",
+          "publisher": "UMass Amherst Extension Vegetable Program (University of Connecticut IPM)",
+          "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/insectary-plants-flower-power-for-natural-enemies-of-vegetable-pests"
+        },
+        {
+          "title": "Gardening with Companion Plants (EM128E)",
+          "publisher": "Washington State University Extension",
+          "url": "https://rex.libraries.wsu.edu/esploro/outputs/report/Gardening-with-companion-plants/99901076631401842"
+        },
+        {
+          "title": "Yield, Pest Density, and Tomato Flavor Effects of Companion Planting in Garden-Scale Studies Incorporating Tomato, Basil, and Brussels Sprout (PhD dissertation, M. Bomford)",
+          "publisher": "West Virginia University",
+          "url": "https://orgprints.org/6614/1/6614.pdf"
+        }
+      ]
+    },
+    {
+      "a": "sweet_alyssum",
+      "b": "zucchini",
+      "relation": "good",
+      "why": "helper_insects",
+      "reason": "A Florida study found sweet alyssum and marigolds beside squash drew more aphid enemies and gave a small yield gain, but an extension review cautions that just a few kinds of flowers often add little pest control. Worth adding, as long as you still check the zucchini for pests.",
+      "evidence": "mixed",
+      "sources": [
+        {
+          "title": "Companion planting in home gardens",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/planting-and-growing-guides/companion-planting-home-gardens"
+        },
+        {
+          "title": "Gardening with Companion Plants (EM128E)",
+          "publisher": "Washington State University Extension",
+          "url": "https://rex.libraries.wsu.edu/esploro/outputs/report/Gardening-with-companion-plants/99901076631401842"
+        }
+      ]
+    },
+    {
+      "a": "strawberry",
+      "b": "sweet_alyssum",
+      "relation": "good",
+      "why": "helper_insects",
+      "reason": "In Purdue high tunnels, strawberries grown with alyssum had more hoverflies and tiny wasps and almost no aphids, but the researchers could not prove the alyssum caused it. Its flowers may also draw flies that help pollinate strawberries.",
+      "evidence": "mixed",
+      "sources": [
+        {
+          "title": "Observations on the Companion Plant: Sweet Alyssum",
+          "publisher": "Purdue University, Facts for Fancy Fruit",
+          "url": "https://fff.hort.purdue.edu/article/observations-on-the-companion-plant-sweet-alyssum/"
+        }
+      ]
+    },
+    {
+      "a": "basil",
+      "b": "tomato",
+      "relation": "good",
+      "why": "repels_pests",
+      "reason": "Blind taste tests found basil does not change tomato flavor, and pest results are mixed: a few studies saw fewer thrips, while a garden trial saw no drop in tomato pests. Basil competes weakly, so it can share space without lowering tomato yields.",
+      "evidence": "mixed",
+      "sources": [
+        {
+          "title": "Yield, Pest Density, and Tomato Flavor Effects of Companion Planting in Garden-Scale Studies Incorporating Tomato, Basil, and Brussels Sprout (PhD dissertation, M. Bomford)",
+          "publisher": "West Virginia University",
+          "url": "https://orgprints.org/6614/1/6614.pdf"
+        },
+        {
+          "title": "Companion planting in home gardens",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/planting-and-growing-guides/companion-planting-home-gardens"
+        }
+      ]
+    },
+    {
+      "a": "basil",
+      "b": "kale",
+      "relation": "good",
+      "why": "repels_pests",
+      "reason": "In a West Virginia garden trial, cabbage-family plants grown with basil had more cabbage worms and flea beetles, partly because cabbage white butterflies fed at the basil flowers, while a small Iowa trial saw less caterpillar damage. If you try it, pinch off basil flowers.",
+      "evidence": "mixed",
+      "sources": [
+        {
+          "title": "Yield, Pest Density, and Tomato Flavor Effects of Companion Planting in Garden-Scale Studies Incorporating Tomato, Basil, and Brussels Sprout (PhD dissertation, M. Bomford)",
+          "publisher": "West Virginia University",
+          "url": "https://orgprints.org/6614/1/6614.pdf"
+        },
+        {
+          "title": "Companion Planting: A Method for Sustainable Pest Control (research farm report RFR-A9099)",
+          "publisher": "Iowa State University research farm report (copy on SlideShare)",
+          "url": "https://www.slideshare.net/slideshow/companion-planting-a-method-for-sustainable-pest-control-iowa-state-university/15540064"
+        }
+      ]
+    },
+    {
+      "a": "marigold",
+      "b": "tomato",
+      "relation": "good",
+      "why": "soil",
+      "reason": "French marigolds can lower root-knot nematodes, but only when grown as a dense patch, about 7 inches apart, for a season (at least two months) in the soil where tomatoes will go next. A few marigolds dotted among tomatoes do not protect them, and signet marigolds can feed the nematodes.",
+      "evidence": "mixed",
+      "sources": [
+        {
+          "title": "Marigolds (Tagetes spp.) for Nematode Management (ENY-056)",
+          "publisher": "University of Florida IFAS Extension",
+          "url": "https://ask.ifas.ufl.edu/publication/NG045/pdf"
+        },
+        {
+          "title": "Biocontrol with Marigolds",
+          "publisher": "North Carolina Department of Agriculture and Consumer Services, Agronomic Services",
+          "url": "https://www.ncagr.gov/divisions/agronomic-services/biocontrol-marigolds"
+        }
+      ]
+    },
+    {
+      "a": "kale",
+      "b": "marigold",
+      "relation": "good",
+      "why": "repels_pests",
+      "reason": "A small Iowa trial saw less caterpillar damage on cabbage grown with marigolds, but studies on flea beetles mostly found no help, and in a lab test cabbage aphids were drawn to plants next to French marigolds. Do not count on marigolds to protect kale.",
+      "evidence": "mixed",
+      "sources": [
+        {
+          "title": "Companion planting in home gardens",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/planting-and-growing-guides/companion-planting-home-gardens"
+        },
+        {
+          "title": "The Application of Companion Planting for the Management of Garden Pests (research poster)",
+          "publisher": "University of Warwick and Royal Horticultural Society",
+          "url": "https://royensoc.co.uk/wp-content/uploads/2024/03/SF24-Samuel-Baillie-The-Application-of-Companion-Planting-for-the-Protection-of-Garden-Plants.pdf"
+        }
+      ]
+    },
+    {
+      "a": "marigold",
+      "b": "zucchini",
+      "relation": "good",
+      "why": "repels_pests",
+      "reason": "A one-season Iowa trial found less squash bug and cucumber beetle damage on zucchini grown with marigolds, but it used two small plots and no statistics. It is cheap to try, as long as you still check the leaves for pests and eggs.",
+      "evidence": "mixed",
+      "sources": [
+        {
+          "title": "Companion Planting: A Method for Sustainable Pest Control (research farm report RFR-A9099)",
+          "publisher": "Iowa State University research farm report (copy on SlideShare)",
+          "url": "https://www.slideshare.net/slideshow/companion-planting-a-method-for-sustainable-pest-control-iowa-state-university/15540064"
+        },
+        {
+          "title": "Companion planting in home gardens",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/planting-and-growing-guides/companion-planting-home-gardens"
+        }
+      ]
+    },
+    {
+      "a": "nasturtium",
+      "b": "zucchini",
+      "relation": "good",
+      "why": "repels_pests",
+      "reason": "A one-season Iowa trial found less squash bug damage, and later first attacks, on zucchini planted with nasturtiums, but that small trial is most of the evidence. Treat it as promising, not proven, and keep checking for squash bug eggs.",
+      "evidence": "mixed",
+      "sources": [
+        {
+          "title": "Companion Planting: A Method for Sustainable Pest Control (research farm report RFR-A9099)",
+          "publisher": "Iowa State University research farm report (copy on SlideShare)",
+          "url": "https://www.slideshare.net/slideshow/companion-planting-a-method-for-sustainable-pest-control-iowa-state-university/15540064"
+        },
+        {
+          "title": "Companion planting in home gardens",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/planting-and-growing-guides/companion-planting-home-gardens"
+        }
+      ]
+    },
+    {
+      "a": "broccoli",
+      "b": "nasturtium",
+      "relation": "good",
+      "why": "repels_pests",
+      "reason": "A small Iowa trial saw less cabbage worm damage on cabbage-family crops near nasturtiums, but a Minnesota trial with nasturtium, thyme and rosemary around cabbage found no lasting effect on cabbage caterpillars.",
+      "evidence": "mixed",
+      "sources": [
+        {
+          "title": "Companion Planting: A Method for Sustainable Pest Control (research farm report RFR-A9099)",
+          "publisher": "Iowa State University research farm report (copy on SlideShare)",
+          "url": "https://www.slideshare.net/slideshow/companion-planting-a-method-for-sustainable-pest-control-iowa-state-university/15540064"
+        },
+        {
+          "title": "Effect of a Hay Mulch and of a Companionate Planting on Cabbage Pest Populations (Cranshaw, 1984)",
+          "publisher": "The Great Lakes Entomologist",
+          "url": "https://scholar.valpo.edu/tgle/vol17/iss1/2"
+        }
+      ]
+    },
+    {
+      "a": "broccoli",
+      "b": "thyme",
+      "relation": "good",
+      "why": "repels_pests",
+      "reason": "A small one-season Iowa trial saw little or no caterpillar damage on broccoli planted with thyme, but a Minnesota trial found thyme around cabbage gave no lasting pest control. Other studies show aromatic plants confuse pests no better than any leafy neighbor.",
+      "evidence": "mixed",
+      "sources": [
+        {
+          "title": "Companion Planting: A Method for Sustainable Pest Control (research farm report RFR-A9099)",
+          "publisher": "Iowa State University research farm report (copy on SlideShare)",
+          "url": "https://www.slideshare.net/slideshow/companion-planting-a-method-for-sustainable-pest-control-iowa-state-university/15540064"
+        },
+        {
+          "title": "Effect of a Hay Mulch and of a Companionate Planting on Cabbage Pest Populations (Cranshaw, 1984)",
+          "publisher": "The Great Lakes Entomologist",
+          "url": "https://scholar.valpo.edu/tgle/vol17/iss1/2"
+        },
+        {
+          "title": "Companion Planting (Warwick Crop Centre research summary)",
+          "publisher": "University of Warwick",
+          "url": "https://warwick.ac.uk/fac/sci/lifesci/wcc/research/croppests/pests/companionplanting"
+        }
+      ]
+    },
+    {
+      "a": "kale",
+      "b": "rosemary",
+      "relation": "good",
+      "why": "repels_pests",
+      "reason": "Charts say rosemary's scent drives off cabbage moths, but a Minnesota trial found rosemary planted around cabbage did not reduce cabbage caterpillars. Studies also show aromatic plants confuse pests no better than other leafy neighbors.",
+      "evidence": "tradition",
+      "sources": [
+        {
+          "title": "Effect of a Hay Mulch and of a Companionate Planting on Cabbage Pest Populations (Cranshaw, 1984)",
+          "publisher": "The Great Lakes Entomologist",
+          "url": "https://scholar.valpo.edu/tgle/vol17/iss1/2"
+        },
+        {
+          "title": "Companion Planting (Warwick Crop Centre research summary)",
+          "publisher": "University of Warwick",
+          "url": "https://warwick.ac.uk/fac/sci/lifesci/wcc/research/croppests/pests/companionplanting"
+        }
+      ]
+    },
+    {
+      "a": "carrot",
+      "b": "onion",
+      "relation": "good",
+      "why": "repels_pests",
+      "reason": "In a field trial, growing carrots among onions cut carrot rust fly attacks, but only while the onions were young; the effect faded once the onions began to form bulbs. Row cover is the surer way to keep the fly off carrots.",
+      "evidence": "mixed",
+      "sources": [
+        {
+          "title": "Effect of mixed cropping on some insect pests of carrots and onions (Uvah and Coaker, 1984, abstract)",
+          "publisher": "Entomologia Experimentalis et Applicata, via FAO AGRIS",
+          "url": "https://agris.fao.org/search/en/records/65deb2ea0f3e94b9e5d08c14"
+        },
+        {
+          "title": "Carrot Rust Fly",
+          "publisher": "UC Statewide IPM Program",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/carrot-rust-fly/"
+        }
+      ]
+    },
+    {
+      "a": "carrot",
+      "b": "chives",
+      "relation": "good",
+      "why": "repels_pests",
+      "reason": "Charts say chives keep carrot rust fly away, but there is little evidence for chives; in a trial with onions, the protection faded once the onions began to bulb. Row cover is the reliable way to keep the fly off carrots.",
+      "evidence": "tradition",
+      "sources": [
+        {
+          "title": "Effect of mixed cropping on some insect pests of carrots and onions (Uvah and Coaker, 1984, abstract)",
+          "publisher": "Entomologia Experimentalis et Applicata, via FAO AGRIS",
+          "url": "https://agris.fao.org/search/en/records/65deb2ea0f3e94b9e5d08c14"
+        },
+        {
+          "title": "Companion Planting (Warwick Crop Centre research summary)",
+          "publisher": "University of Warwick",
+          "url": "https://warwick.ac.uk/fac/sci/lifesci/wcc/research/croppests/pests/companionplanting"
+        }
+      ]
+    },
+    {
+      "a": "garlic",
+      "b": "strawberry",
+      "relation": "good",
+      "why": "repels_pests",
+      "reason": "Trials in Brazil found rows of garlic between strawberries cut two-spotted spider mites by up to about half in the field, but greenhouse results were inconsistent and strawberry yields did not improve. The trials looked only at spider mites, not other strawberry pests.",
+      "evidence": "mixed",
+      "sources": [
+        {
+          "title": "Intercropping garlic plants reduces Tetranychus urticae in strawberry crop (Hata et al., 2016, abstract)",
+          "publisher": "Experimental and Applied Acarology, via PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27085718/"
+        },
+        {
+          "title": "Plant Acceptance for Oviposition of Tetranychus urticae on Strawberry Leaves Is Influenced by Aromatic Plants in Laboratory and Greenhouse Intercropping Experiments",
+          "publisher": "Agronomy (MDPI)",
+          "url": "https://mdpi.com/2073-4395/10/2/193"
+        }
+      ]
+    },
+    {
+      "a": "bush_bean",
+      "b": "cucumber",
+      "relation": "good",
+      "why": "soil",
+      "reason": "Beans keep almost all the nitrogen they fix, and garden beans fix less than most legumes, so a neighbor gets little of it in the same season. Leaving bean roots in the soil after harvest adds a bit for the next crop.",
+      "evidence": "mixed",
+      "sources": [
+        {
+          "title": "Nitrogen Fixation by Legumes (Guide A-129)",
+          "publisher": "New Mexico State University",
+          "url": "https://pubs.nmsu.edu/_a/A129/index.html"
+        },
+        {
+          "title": "Gardening with Companion Plants (EM128E)",
+          "publisher": "Washington State University Extension",
+          "url": "https://rex.libraries.wsu.edu/esploro/outputs/report/Gardening-with-companion-plants/99901076631401842"
+        },
+        {
+          "title": "Companion Planting",
+          "publisher": "Oregon State University Extension Service (Food Hero)",
+          "url": "https://extension.oregonstate.edu/imported-publication/companion-planting"
+        }
+      ]
+    },
+    {
+      "a": "bush_bean",
+      "b": "nasturtium",
+      "relation": "good",
+      "why": "trap_crop",
+      "reason": "Nasturtiums can host black bean aphids, so charts suggest them as a trap plant to pull aphids off beans, but no garden trials show this works yet. If you try it, check the nasturtiums often and remove badly infested stems before the aphids spread.",
+      "evidence": "tradition",
+      "sources": [
+        {
+          "title": "The Application of Companion Planting for the Management of Garden Pests (research poster)",
+          "publisher": "University of Warwick and Royal Horticultural Society",
+          "url": "https://royensoc.co.uk/wp-content/uploads/2024/03/SF24-Samuel-Baillie-The-Application-of-Companion-Planting-for-the-Protection-of-Garden-Plants.pdf"
+        },
+        {
+          "title": "Gardening with Companion Plants (EM128E)",
+          "publisher": "Washington State University Extension",
+          "url": "https://rex.libraries.wsu.edu/esploro/outputs/report/Gardening-with-companion-plants/99901076631401842"
+        }
+      ]
+    },
+    {
+      "a": "carrot",
+      "b": "tomato",
+      "relation": "good",
+      "why": "soil",
+      "reason": "This pairing comes from the title of a popular 1970s book that mixed folklore with gardening advice, not from garden trials. Carrots can grow beside tomatoes, but give them the sunny side, since big tomatoes shade small neighbors.",
+      "evidence": "tradition",
+      "sources": [
+        {
+          "title": "Yield, Pest Density, and Tomato Flavor Effects of Companion Planting in Garden-Scale Studies Incorporating Tomato, Basil, and Brussels Sprout (PhD dissertation, M. Bomford)",
+          "publisher": "West Virginia University",
+          "url": "https://orgprints.org/6614/1/6614.pdf"
+        },
+        {
+          "title": "Gardening with Companion Plants (EM128E)",
+          "publisher": "Washington State University Extension",
+          "url": "https://rex.libraries.wsu.edu/esploro/outputs/report/Gardening-with-companion-plants/99901076631401842"
+        }
+      ]
+    },
+    {
+      "a": "dill",
+      "b": "tomato",
+      "relation": "avoid",
+      "why": "growth",
+      "reason": "Charts say mature dill stunts tomatoes, but there is little or no research behind this. Dill flowers can feed helpful insects, so a plant or two nearby is fine as long as it does not shade the tomato.",
+      "evidence": "tradition",
+      "sources": [
+        {
+          "title": "Companion Planting",
+          "publisher": "Oregon State University Extension Service (Food Hero)",
+          "url": "https://extension.oregonstate.edu/imported-publication/companion-planting"
+        },
+        {
+          "title": "The Myth of Companion Plantings",
+          "publisher": "Washington State University, Puyallup Research and Extension Center",
+          "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/companion-plantings.pdf"
+        }
+      ]
+    },
+    {
+      "a": "carrot",
+      "b": "dill",
+      "relation": "avoid",
+      "why": "growth",
+      "reason": "Charts warn that dill stunts carrots, but there is little or no research behind this. The two are relatives that share pests such as carrot rust fly and parsleyworm caterpillars, so check both.",
+      "evidence": "tradition",
+      "sources": [
+        {
+          "title": "Companion Planting",
+          "publisher": "Oregon State University Extension Service (Food Hero)",
+          "url": "https://extension.oregonstate.edu/imported-publication/companion-planting"
+        },
+        {
+          "title": "Carrot Rust Fly",
+          "publisher": "UC Statewide IPM Program",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/carrot-rust-fly/"
+        },
+        {
+          "title": "Parsleyworm / Eastern Black Swallowtail",
+          "publisher": "NC State Extension",
+          "url": "https://content.ces.ncsu.edu/parsleyworm"
+        }
+      ]
+    },
+    {
+      "a": "broccoli",
+      "b": "tomato",
+      "relation": "avoid",
+      "why": "growth",
+      "reason": "Charts say tomatoes and cabbage-family crops harm each other, but in garden trials they shared beds about as well as either crop alone. The real risk is shade: a big tomato will smother broccoli planted beside it.",
+      "evidence": "tradition",
+      "sources": [
+        {
+          "title": "Yield, Pest Density, and Tomato Flavor Effects of Companion Planting in Garden-Scale Studies Incorporating Tomato, Basil, and Brussels Sprout (PhD dissertation, M. Bomford)",
+          "publisher": "West Virginia University",
+          "url": "https://orgprints.org/6614/1/6614.pdf"
+        }
+      ]
+    },
+    {
+      "a": "bush_bean",
+      "b": "onion",
+      "relation": "avoid",
+      "why": "growth",
+      "reason": "Many charts say onions stunt beans, but this comes from old companion lists with no scientific basis, and no known trials show harm. If you plant them side by side, just give each enough room and sun.",
+      "evidence": "tradition",
+      "sources": [
+        {
+          "title": "The Myth of Companion Plantings",
+          "publisher": "Washington State University, Puyallup Research and Extension Center",
+          "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/companion-plantings.pdf"
+        },
+        {
+          "title": "Gardening with Companion Plants (EM128E)",
+          "publisher": "Washington State University Extension",
+          "url": "https://rex.libraries.wsu.edu/esploro/outputs/report/Gardening-with-companion-plants/99901076631401842"
+        }
+      ]
+    },
+    {
+      "a": "bush_bean",
+      "b": "garlic",
+      "relation": "avoid",
+      "why": "growth",
+      "reason": "Charts often warn that garlic stunts beans, but the claim comes from folklore lists, not garden trials. Growing them near each other is a fair experiment as long as each gets enough room and sun.",
+      "evidence": "tradition",
+      "sources": [
+        {
+          "title": "The Myth of Companion Plantings",
+          "publisher": "Washington State University, Puyallup Research and Extension Center",
+          "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/companion-plantings.pdf"
+        },
+        {
+          "title": "Gardening with Companion Plants (EM128E)",
+          "publisher": "Washington State University Extension",
+          "url": "https://rex.libraries.wsu.edu/esploro/outputs/report/Gardening-with-companion-plants/99901076631401842"
+        }
+      ]
+    },
+    {
+      "a": "onion",
+      "b": "pole_bean",
+      "relation": "avoid",
+      "why": "growth",
+      "reason": "Charts list onions as bad neighbors for pole beans, but this is folklore with no known trials behind it. The bigger issue is shade, so set the bean trellis on the north side where it will not shade low onions.",
+      "evidence": "tradition",
+      "sources": [
+        {
+          "title": "The Myth of Companion Plantings",
+          "publisher": "Washington State University, Puyallup Research and Extension Center",
+          "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/companion-plantings.pdf"
+        },
+        {
+          "title": "Planning the Vegetable Garden (426-312)",
+          "publisher": "Virginia Cooperative Extension",
+          "url": "https://pubs.ext.vt.edu/426/426-312/426-312.html"
+        }
+      ]
+    },
+    {
+      "a": "garlic",
+      "b": "pole_bean",
+      "relation": "avoid",
+      "why": "growth",
+      "reason": "Charts warn that garlic stunts pole beans, but this comes from folklore, not trials. Just place the bean trellis where it will not shade the garlic.",
+      "evidence": "tradition",
+      "sources": [
+        {
+          "title": "The Myth of Companion Plantings",
+          "publisher": "Washington State University, Puyallup Research and Extension Center",
+          "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/companion-plantings.pdf"
+        },
+        {
+          "title": "Planning the Vegetable Garden (426-312)",
+          "publisher": "Virginia Cooperative Extension",
+          "url": "https://pubs.ext.vt.edu/426/426-312/426-312.html"
+        }
+      ]
+    },
+    {
+      "a": "onion",
+      "b": "pea",
+      "relation": "avoid",
+      "why": "growth",
+      "reason": "Many charts say peas and onions do not get along, but the claim traces to old companion lists with no scientific basis. Keep the pea trellis on the north side so it does not shade the onions.",
+      "evidence": "tradition",
+      "sources": [
+        {
+          "title": "The Myth of Companion Plantings",
+          "publisher": "Washington State University, Puyallup Research and Extension Center",
+          "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/companion-plantings.pdf"
+        },
+        {
+          "title": "Planning the Vegetable Garden (426-312)",
+          "publisher": "Virginia Cooperative Extension",
+          "url": "https://pubs.ext.vt.edu/426/426-312/426-312.html"
+        }
+      ]
+    },
+    {
+      "a": "garlic",
+      "b": "pea",
+      "relation": "avoid",
+      "why": "growth",
+      "reason": "Charts say garlic stunts peas, but no known trials show this. If they share a bed, put the pea trellis on the north side so it does not shade the garlic.",
+      "evidence": "tradition",
+      "sources": [
+        {
+          "title": "The Myth of Companion Plantings",
+          "publisher": "Washington State University, Puyallup Research and Extension Center",
+          "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/companion-plantings.pdf"
+        },
+        {
+          "title": "Planning the Vegetable Garden (426-312)",
+          "publisher": "Virginia Cooperative Extension",
+          "url": "https://pubs.ext.vt.edu/426/426-312/426-312.html"
+        }
+      ]
+    }
+  ]
+}

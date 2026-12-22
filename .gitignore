@@ -1,0 +1,21 @@
+# Python and uv
+__pycache__/
+*.py[oc]
+.venv
+.pytest_cache/
+
+# Secrets: none are needed today, but never commit them
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Your garden plan (private to this computer)
+data/garden.db
+*.db-journal
+
+# Raw downloads stay on this computer; the small tables built from them are kept
+data/raw/
+
+# OS / editor
+.DS_Store
+.claude/settings.local.json

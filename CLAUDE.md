@@ -1,0 +1,43 @@
+# Raised bed garden: instructions for Claude Code
+
+A planner for raised bed gardens, for first-time gardeners. It runs on the user's computer and
+saves to data/garden.db. Read README.md first.
+
+## Setup and running
+- Use `uv` for Python and dependencies. Never use pip, venv, conda or another environment tool.
+- Run: `uv run streamlit run app.py --server.port 8575 --server.headless true --server.address localhost`
+  (preview config: `.claude/launch.json`, name "garden-app"). Keep `--server.address` out of
+  `.streamlit/config.toml`, because Streamlit Cloud reads that file too.
+- Test in the preview with a throwaway database (`GARDEN_DB=/some/temp/file.db`), never with the
+  user's data/garden.db.
+- Keep `pyproject.toml` and `requirements.txt` in sync. Don't delete `requirements.txt`.
+- Tests: `uv run pytest`. After any change to data/plants or data/neighbors.json, run
+  `uv run python tools/check_data.py --all` too.
+- Nothing goes to GitHub or Streamlit Cloud until the user says so. Pushing is two steps, each with
+  the user's OK: `dev` first, then `main`. Commits use the GitHub no-reply email (set in this repo).
+- Online later: Streamlit Community Cloud wipes saved files on sleep and restart, so an online
+  version needs sign-in plus a hosted database. That's a decision for the user.
+
+## Plant advice
+- Plant files follow docs/PLANT_SCHEMA.md. Facts come from university extension services, at least
+  two sources from different publishers per plant, written in plain words, never copied sentences.
+  Cite only pages actually opened.
+- Pest and disease fixes are hands-on first. Organic options come only from data/organic.json:
+  the six products the user approved on 2026-12-22 (insecticidal soap, neem or horticultural oil, Bt,
+  kaolin clay, iron phosphate slug bait, potassium bicarbonate). Plant files point to them with
+  `problems[].organic` (set by `tools/link_organic.py`) and never name products. Pyrethrin, spinosad,
+  copper, sulfur, diatomaceous earth, homemade and synthetic sprays stay out, and swallowtail
+  caterpillars never get sprays. The checker enforces this.
+- Neighbor pairs carry an honest evidence label (research, practical, mixed, tradition).
+- Numbers that were estimates or disputed are listed in docs/DATA_REVIEW.md. Update it when you
+  change one.
+
+## Location data
+- Zones: PRISM ZIP code lists, kept unchanged (their terms forbid altering the data; credit PRISM
+  with URL and access date). Frost dates: NOAA normals (public domain). ZIP points: Census
+  Gazetteer (public domain). Downloading new copies needs the user's OK.
+- The ZIP code never leaves the computer: no online geocoding.
+
+## Style
+- Plain language for beginners. No emojis anywhere (UI, docs, captions). Monochrome Material icons
+  are fine.

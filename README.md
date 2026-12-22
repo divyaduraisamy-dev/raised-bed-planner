@@ -1,0 +1,66 @@
+# Raised bed garden
+
+A planner for raised bed gardens, written for first-time gardeners. It walks you through five
+steps:
+
+1. **Where you garden.** Your ZIP code gives your hardiness zone and your frost dates, and the app
+   explains the difference: the zone decides which perennials live through winter, and the frost
+   dates decide when to plant vegetables.
+2. **Your beds.** Each bed's size, soil depth, sun and which side faces north.
+3. **What to grow.** 28 plants (17 vegetables, 7 herbs, strawberries and 3 helper flowers), each
+   checked against your season, beds and zone.
+4. **Layout.** A suggested layout in 1 ft squares: tall plants on the north side, each plant's
+   squares together, good neighbors side by side, and plant families spread out. Tap a square to
+   see how it gets along with its neighbors, or pick a plant and tap squares to plant it.
+5. **Planting calendar.** When to start seeds, harden off, plant, sow and expect a harvest, worked
+   out from your frost dates.
+
+The **Plant guide** covers each plant stage by stage: what it needs, what to watch for, common
+problems with hands-on fixes, and when and how to harvest.
+
+Coming next: the season helper (a Today list, watering that follows the weather, and reminders of
+what to watch for as plants grow).
+
+## Run it
+
+In Terminal:
+
+```bash
+cd ~/Downloads/garden-app
+uv run streamlit run app.py --server.port 8575 --server.headless true --server.address localhost
+```
+
+Then open http://localhost:8575 in your browser. `--server.address localhost` keeps it to your
+computer. To stop it, press Ctrl+C in Terminal. uv installs Python and everything the app needs the
+first time you run it.
+
+Tests: `uv run pytest`
+
+## Your data
+
+- `data/garden.db`: your beds, plant list and layouts, on your computer only (not in git). Delete it
+  to start over.
+- Nothing is sent anywhere. The ZIP code lookup uses files stored with the app.
+
+## Where the information comes from
+
+- **Plants:** `data/plants/*.json`, one file per plant, written in plain words from university
+  extension services, with at least two sources each (listed in the app's plant guide). The format
+  and writing rules are in `docs/PLANT_SCHEMA.md`; check files with
+  `uv run python tools/check_data.py --all`. `docs/DATA_REVIEW.md` lists the numbers that were
+  estimates or where sources disagreed.
+- **Neighbors:** `data/neighbors.json`. Each pairing says why, and how much evidence is behind it:
+  shown in research, a practical reason, mixed evidence, or tradition that isn't proven.
+- **Pests and diseases:** hands-on fixes first. When that isn't enough, some problems list one of six
+  organic options (insecticidal soap, neem or horticultural oil, Bt, kaolin clay, iron phosphate slug
+  bait, potassium bicarbonate) with safety notes, from `data/organic.json`. Pyrethrin, spinosad,
+  copper, sulfur, diatomaceous earth and homemade sprays are left out on purpose.
+- **Zones:** 2023 USDA Plant Hardiness Zone Map ZIP code listings, PRISM Group, Oregon State
+  University, used unchanged (`data/location/prism/`).
+- **Frost dates:** NOAA U.S. Climate Normals 1991-2020, from the weather station nearest the ZIP
+  code (`data/location/frost_stations.csv`).
+- **ZIP code locations:** US Census Bureau 2025 Gazetteer (`data/location/zip_points.csv`).
+
+Credits and terms for the location data are in `data/location/NOTICE.md`. To rebuild those tables,
+run `uv run python tools/build_location_data.py` (it downloads about 56 MB into `data/raw/`, which
+stays out of git).

@@ -1,0 +1,187 @@
+{
+  "safety": [
+    "Read the whole label first. It tells you which plants and pests it is approved for, how much to use, and how many days to wait between spraying and picking.",
+    "Try it on a few leaves first and wait about three days. If the leaves spot, yellow or brown, don't spray the whole plant.",
+    "Spray at dusk or dawn, when bees aren't flying, and avoid spraying open flowers.",
+    "Never use a product on a crop that isn't listed on its label.",
+    "Organic sprays still harm helpful insects that they touch, so spray only the plants that have the problem.",
+    "Use these only after the hands-on fixes have not been enough."
+  ],
+  "safety_sources": [
+    {
+      "title": "Using Pesticides Safely in the Home and Garden",
+      "publisher": "University of Missouri Extension",
+      "url": "https://extension.missouri.edu/publications/mg14"
+    },
+    {
+      "title": "Pesticides: safe and effective use in the home and landscape",
+      "publisher": "UC Statewide IPM Program (University of California)",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticides-safe-and-effective-use-in-the-home-and-landscape"
+    },
+    {
+      "title": "Less toxic insecticides",
+      "publisher": "UC Statewide IPM Program (University of California)",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/less-toxic-insecticides/"
+    },
+    {
+      "title": "Low impact pesticides (pollinator-friendly gardens)",
+      "publisher": "Cornell Cooperative Extension of Monroe County",
+      "url": "https://monroe.cce.cornell.edu/master-gardeners/pollinator-friendly-gardens/low-impact-pesticides"
+    }
+  ],
+  "options": {
+    "insecticidal_soap": {
+      "name": "Insecticidal soap",
+      "for": "Soft-bodied pests such as aphids and spider mites, and the youngest squash bug nymphs (baby bugs).",
+      "how": "Spray until the pests and the undersides of leaves are wet, because it only works on what it touches. It leaves no lasting protection, so you may need to spray again.",
+      "caution": "It can spot or scorch the leaves of sensitive plants, so spray when it will dry slowly, like evening. It works poorly on older nymphs and adult squash bugs, and it harms helpful insects it hits.",
+      "sources": [
+        {
+          "title": "Less toxic insecticides",
+          "publisher": "UC Statewide IPM Program (University of California)",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/less-toxic-insecticides/"
+        },
+        {
+          "title": "Aphids",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/yard-and-garden-insects/aphids"
+        },
+        {
+          "title": "Squash Bug on Vegetables",
+          "publisher": "University of Maryland Extension",
+          "url": "https://extension.umd.edu/resource/squash-bug-vegetables"
+        },
+        {
+          "title": "Squash bug (Managing Pests in Gardens: Vegetables)",
+          "publisher": "UC Statewide IPM Program (University of California)",
+          "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/PESTS/squashbug.html"
+        }
+      ]
+    },
+    "horticultural_oil": {
+      "name": "Neem or horticultural oil",
+      "for": "The same soft-bodied pests as soap (aphids, spider mites, young squash bug nymphs). Neem oil can also ease mild to moderate powdery mildew.",
+      "how": "Cover both the pests and the plant well, since oils work mainly on contact. For mildew, start early, before it spreads across the plant.",
+      "caution": "Don't use oil on plants that are short of water or when it is over 90 F, or the leaves can burn. It is hard on helpful insects it touches.",
+      "sources": [
+        {
+          "title": "Less toxic insecticides",
+          "publisher": "UC Statewide IPM Program (University of California)",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/less-toxic-insecticides/"
+        },
+        {
+          "title": "Powdery mildew pest note",
+          "publisher": "UC Statewide IPM Program (University of California)",
+          "url": "https://ipm.ucanr.edu/m/pn7493-3.html"
+        },
+        {
+          "title": "Aphids",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/yard-and-garden-insects/aphids"
+        },
+        {
+          "title": "Squash Bug on Vegetables",
+          "publisher": "University of Maryland Extension",
+          "url": "https://extension.umd.edu/resource/squash-bug-vegetables"
+        }
+      ]
+    },
+    "bt": {
+      "name": "Bacillus thuringiensis (Bt, kurstaki type)",
+      "for": "Caterpillars only, such as cabbage worms, cabbage loopers and tomato hornworms.",
+      "how": "Spray the leaves the caterpillars eat, including the undersides, while the caterpillars are small. They must eat it to be affected, and it breaks down in sun and rain, so it may need repeating.",
+      "caution": "It also kills butterfly caterpillars, so keep it off dill, parsley and carrot tops where swallowtail caterpillars feed. It does not work on other kinds of pests, and it works poorly on big caterpillars.",
+      "sources": [
+        {
+          "title": "Bacillus Thuringiensis",
+          "publisher": "University of Connecticut Home and Garden Education Center",
+          "url": "https://homegarden.cahnr.uconn.edu/factsheets/bacillus-thuringiensis"
+        },
+        {
+          "title": "Bt biological insecticide: timing and target matter",
+          "publisher": "University of Missouri Extension",
+          "url": "https://extension.missouri.edu/news/bt-biological-insecticide-timing-and-target-matter"
+        },
+        {
+          "title": "Less toxic insecticides",
+          "publisher": "UC Statewide IPM Program (University of California)",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/less-toxic-insecticides/"
+        }
+      ]
+    },
+    "kaolin_clay": {
+      "name": "Kaolin clay",
+      "for": "Keeping cucumber beetles and flea beetles off plants. Evidence is stronger for cucumber beetles than for flea beetles.",
+      "how": "Mix with water and spray it on so the leaves dry with a white film that the beetles dislike. Start early in the season and spray again after rain.",
+      "caution": "It keeps beetles away but does not kill them, so it is no rescue once many beetles have arrived. Results on flea beetles have been mixed, and the film must be washed off what you pick.",
+      "sources": [
+        {
+          "title": "Particle films as a deterrent for insect pests",
+          "publisher": "Penn State Extension",
+          "url": "https://extension.psu.edu/particle-films-as-a-deterrent-for-insect-pests"
+        },
+        {
+          "title": "Managing tricky vegetable pests in 2020",
+          "publisher": "University of Minnesota Extension Fruit and Vegetable IPM",
+          "url": "https://blog-fruit-vegetable-ipm.extension.umn.edu/2020/06/managing-tricky-vegetable-pests-in-2020.html"
+        },
+        {
+          "title": "Flea Beetles on Vegetables",
+          "publisher": "University of Maryland Extension",
+          "url": "https://extension.umd.edu/resource/flea-beetles-vegetables"
+        },
+        {
+          "title": "Flea beetles",
+          "publisher": "University of Minnesota Extension",
+          "url": "https://extension.umn.edu/yard-and-garden-insects/flea-beetles"
+        }
+      ]
+    },
+    "iron_phosphate": {
+      "name": "Iron phosphate slug bait",
+      "for": "Slugs and snails.",
+      "how": "Scatter the granules on the soil near the plants, following the label rate, and try again if slugs keep coming. Pick slugs off by hand at night too, since bait alone rarely clears them all.",
+      "caution": "It is slow, taking about a week to kill. Keep it away from pets, since it is not risk-free. It is the choice for food gardens because metaldehyde baits are not allowed among vegetables and are more dangerous to dogs.",
+      "sources": [
+        {
+          "title": "Slugs",
+          "publisher": "Colorado State University Extension",
+          "url": "https://extension.colostate.edu/resource/slugs/"
+        },
+        {
+          "title": "Slug and Snail Control",
+          "publisher": "Cornell Integrated Pest Management (Cornell University)",
+          "url": "https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/slug-and-snail-control"
+        },
+        {
+          "title": "Slugs and Snails: Vegetables",
+          "publisher": "University of Maryland Extension",
+          "url": "https://extension.umd.edu/resource/slugs-and-snails-vegetables"
+        },
+        {
+          "title": "Less toxic insecticides",
+          "publisher": "UC Statewide IPM Program (University of California)",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/less-toxic-insecticides/"
+        }
+      ]
+    },
+    "potassium_bicarbonate": {
+      "name": "Potassium bicarbonate",
+      "for": "Powdery mildew, the white powder that coats leaves.",
+      "how": "Spray all leaf surfaces at the first sign of mildew, because it works on contact and is much less useful once the mildew is widespread. Use a product labeled for your plant and follow its mixing amounts.",
+      "caution": "It can injure plants that are already badly infected, so try a few leaves first.",
+      "sources": [
+        {
+          "title": "Powdery mildew pest note",
+          "publisher": "UC Statewide IPM Program (University of California)",
+          "url": "https://ipm.ucanr.edu/m/pn7493-3.html"
+        },
+        {
+          "title": "Biopesticides for Managing Diseases of Cucurbits Organically",
+          "publisher": "Cornell Vegetable Program (Cornell University)",
+          "url": "https://www.vegetables.cornell.edu/biopesticides-for-managing-diseases-of-cucurbits-organically"
+        }
+      ]
+    }
+  }
+}

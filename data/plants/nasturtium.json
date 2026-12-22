@@ -1,0 +1,204 @@
+{
+  "id": "nasturtium",
+  "name": "Nasturtium",
+  "plural": "Nasturtiums",
+  "short": "Nasturtium",
+  "kind": "flower",
+  "family_key": "nasturtium",
+  "summary": "A fast-growing flower with round leaves and bright blooms that taste peppery. Both flowers and leaves are edible, and it is often used to lure aphids away from vegetables.",
+  "beginner": {
+    "level": "easy",
+    "note": "Big seeds sprout easily and the plant likes plain soil."
+  },
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "warm",
+  "frost": "tender",
+  "sun": {
+    "min_hours": 6,
+    "part_shade_ok": true,
+    "note": "Blooms best in sun; some afternoon shade is fine in hot areas."
+  },
+  "size": {
+    "height_in": [
+      8,
+      12
+    ],
+    "trellis": "Climbing types can go up a small trellis; bush types stay compact.",
+    "sprawls": true
+  },
+  "spacing": {
+    "per_square": 1,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 12,
+    "note": "Extension and seed sources say 8 to 12 inches apart. One per square is easy; sprawling types spill over the edge."
+  },
+  "depth_in": {
+    "min": 8,
+    "best": 10
+  },
+  "water": {
+    "need": "low",
+    "note": "Water during dry spells, but it tolerates drought. Soggy rich soil gives leaves instead of flowers."
+  },
+  "feeding": {
+    "need": "light",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "No extra feeding is needed; rich soil or fertilizer gives leaves instead of flowers."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "direct_sow"
+    ],
+    "start_indoors": null,
+    "plant_out": null,
+    "direct_sow": {
+      "anchor": "safe_date",
+      "weeks": [
+        0,
+        4
+      ]
+    },
+    "fall": null,
+    "succession_days": null,
+    "soil_temp_f": {
+      "min": 55,
+      "best": [
+        60,
+        70
+      ]
+    },
+    "note": "Sow seeds 1/2 to 1 inch deep in place; they dislike being moved. Soaking seeds overnight helps them sprout."
+  },
+  "days_to_harvest": {
+    "from": "sowing",
+    "days": [
+      35,
+      55
+    ]
+  },
+  "harvest_weeks": 12,
+  "stages": [
+    {
+      "key": "sprout",
+      "name": "Sprouting",
+      "day": 0,
+      "what_happens": "Seeds sprout in 1 to 2 weeks.",
+      "care": [
+        "Keep soil moist."
+      ],
+      "watch_for": [
+        "Slugs eating seedlings."
+      ]
+    },
+    {
+      "key": "growing",
+      "name": "Growing",
+      "day": 21,
+      "what_happens": "Round leaves spread fast.",
+      "care": [
+        "Skip fertilizer."
+      ],
+      "watch_for": [
+        "Aphid clusters on stems and leaves."
+      ]
+    },
+    {
+      "key": "flowering",
+      "name": "Flowering",
+      "day": 45,
+      "what_happens": "Orange, yellow and red flowers appear.",
+      "care": [
+        "Pick flowers often."
+      ],
+      "watch_for": [
+        "Caterpillars on leaves."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Aphids",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "flowering"
+      ],
+      "look_for": "Dense clusters of black or green bugs on stems and under leaves.",
+      "gentle_fix": "Knock them off with water, or cut and discard heavily infested stems so they do not move to nearby vegetables.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Cabbage worms and caterpillars",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "flowering"
+      ],
+      "look_for": "Green caterpillars chewing ragged holes in leaves.",
+      "gentle_fix": "Pick them off by hand.",
+      "organic": [
+        "bt"
+      ]
+    },
+    {
+      "name": "Slugs",
+      "type": "pest",
+      "stages": [
+        "sprout",
+        "growing"
+      ],
+      "look_for": "Ragged holes in leaves with slime trails.",
+      "gentle_fix": "Check at dusk with a flashlight and remove by hand.",
+      "organic": [
+        "iron_phosphate"
+      ]
+    },
+    {
+      "name": "Few flowers, lots of leaves",
+      "type": "disorder",
+      "stages": [
+        "growing",
+        "flowering"
+      ],
+      "look_for": "A big leafy plant with few blooms, usually in rich soil.",
+      "gentle_fix": "Stop feeding and water less, and give it more sun."
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Flowers are fully open.",
+      "Young leaves are tender and peppery."
+    ],
+    "how": "Snip flowers and leaves at the stem in the morning. Look under leaves for eggs or bugs and rinse before eating.",
+    "often": "Pick weekly; picking encourages more blooms.",
+    "keep": "Use fresh; they do not dry well. Stressed plants taste stronger."
+  },
+  "tips": [
+    "Let aphids gather on nasturtiums, but remove infested stems before they spread.",
+    "It self-seeds, so pull extra seedlings you do not want.",
+    "Use only unsprayed flowers for eating, and eat small amounts at first."
+  ],
+  "sources": [
+    {
+      "title": "Nasturtium",
+      "publisher": "University of Maryland Extension",
+      "url": "https://extension.umd.edu/resource/nasturtium"
+    },
+    {
+      "title": "How to Grow, Harvest and Eat 12 Tasty Edible Annual Flowers in Colorado",
+      "publisher": "Colorado State University Extension",
+      "url": "https://extension.colostate.edu/resource/how-to-grow-harvest-and-eat-12-tasty-edible-annual-flowers-in-colorado/"
+    }
+  ]
+}

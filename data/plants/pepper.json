@@ -1,0 +1,246 @@
+{
+  "id": "pepper",
+  "name": "Pepper (sweet and hot)",
+  "plural": "Peppers",
+  "short": "Pepper",
+  "kind": "vegetable",
+  "family_key": "nightshade",
+  "summary": "Compact plants that give a steady supply of sweet bell peppers or hot peppers like jalapenos. They love the warmth of a raised bed and need very little pruning or tying.",
+  "beginner": {
+    "level": "moderate",
+    "note": "Easy once the weather is warm, but slow to start and unhappy in cold soil or uneven watering."
+  },
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "warm",
+  "frost": "tender",
+  "sun": {
+    "min_hours": 6,
+    "part_shade_ok": false,
+    "note": "Eight hours is better, but leaf cover protects fruit from sunburn."
+  },
+  "size": {
+    "height_in": [
+      18,
+      36
+    ],
+    "trellis": "Usually none; a short stake helps heavy plants.",
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 1,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 18,
+    "note": "Extension guides say 12 to 18 inches apart; one per square suits both and leaves room for airflow."
+  },
+  "depth_in": {
+    "min": 10,
+    "best": 12
+  },
+  "water": {
+    "need": "medium",
+    "note": "Keep the soil evenly moist, about 1 inch a week, especially while fruit forms. Raised beds dry quickly, so mulch and check often."
+  },
+  "feeding": {
+    "need": "medium",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix a handful or two of compost into the square."
+      },
+      {
+        "stage": "flowering",
+        "what": "About 4 weeks after planting, scatter a little compost around the plant and water it in."
+      },
+      {
+        "stage": "harvest",
+        "what": "Repeat the compost about 4 weeks later. Too much feeding gives big leaves and few peppers."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "transplant"
+    ],
+    "start_indoors": {
+      "weeks_before_last_frost": [
+        10,
+        8
+      ]
+    },
+    "plant_out": {
+      "anchor": "safe_date",
+      "weeks": [
+        0,
+        3
+      ]
+    },
+    "direct_sow": null,
+    "fall": null,
+    "succession_days": null,
+    "soil_temp_f": {
+      "min": 60,
+      "best": [
+        70,
+        85
+      ]
+    },
+    "note": "Peppers sprout and grow slowly, so most beginners buy seedlings. Pick stocky, dark green plants without flowers, and harden off (get seedlings used to outdoor sun and wind) first."
+  },
+  "days_to_harvest": {
+    "from": "transplant",
+    "days": [
+      65,
+      90
+    ]
+  },
+  "harvest_weeks": 8,
+  "stages": [
+    {
+      "key": "settling",
+      "name": "Settling in",
+      "day": 0,
+      "what_happens": "The seedling grows new roots and barely seems to grow above ground.",
+      "care": [
+        "Water gently and keep the soil warm.",
+        "Cover on cold nights."
+      ],
+      "watch_for": [
+        "Wilting in hot sun in the first days."
+      ]
+    },
+    {
+      "key": "growing",
+      "name": "Growing",
+      "day": 21,
+      "what_happens": "The plant gets bushy with many branches.",
+      "care": [
+        "Mulch the soil.",
+        "Add a short stake if branches droop."
+      ],
+      "watch_for": [
+        "Aphids on new leaves.",
+        "Yellowing leaves from soggy soil."
+      ]
+    },
+    {
+      "key": "flowering",
+      "name": "Flowering",
+      "day": 42,
+      "what_happens": "White flowers open and tiny peppers begin to form.",
+      "care": [
+        "Keep watering even.",
+        "Skip extra fertilizer."
+      ],
+      "watch_for": [
+        "Flowers dropping in heat above 90 F or nights below 55 F."
+      ]
+    },
+    {
+      "key": "harvest",
+      "name": "Harvest",
+      "day": 70,
+      "what_happens": "Peppers reach full size and then change color if left on the plant.",
+      "care": [
+        "Pick often to keep the plant making more.",
+        "Pick everything before a frost."
+      ],
+      "watch_for": [
+        "White papery patches on fruit from sunburn."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Aphids",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "flowering"
+      ],
+      "look_for": "Clusters of tiny soft green or black bugs on new growth and leaf undersides, with curled leaves.",
+      "gentle_fix": "Knock them off with a strong spray of water. Repeat every few days; helpful insects like ladybugs usually take over later.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Blossom end rot",
+      "type": "disorder",
+      "stages": [
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "A dark, dry, sunken spot on the bottom of the fruit.",
+      "gentle_fix": "Keep watering steady and mulch. Remove affected peppers and the plant will recover."
+    },
+    {
+      "name": "Sunscald",
+      "type": "disorder",
+      "stages": [
+        "harvest"
+      ],
+      "look_for": "Pale, papery, bleached patches on the side of the fruit facing the sun.",
+      "gentle_fix": "Keep the plant leafy and evenly watered so leaves shade the fruit. A bit of shade cloth in a heat wave also helps."
+    },
+    {
+      "name": "Blossom drop",
+      "type": "disorder",
+      "stages": [
+        "flowering"
+      ],
+      "look_for": "Flowers fall off without making fruit.",
+      "gentle_fix": "This happens in heat above 90 F, cold nights or uneven water. Keep watering steady and wait for the weather to settle."
+    },
+    {
+      "name": "Hornworm",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "Large green caterpillars chewing leaves and fruit.",
+      "gentle_fix": "Pick them off by hand and drop them in a bucket of water.",
+      "organic": [
+        "bt"
+      ]
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "The pepper is full size, firm and glossy.",
+      "Sweet peppers can be picked green or left to turn red, yellow or orange.",
+      "Jalapenos are ready when firm; they turn black or red with age."
+    ],
+    "how": "Cut the stem with scissors or pruners rather than pulling, which can snap branches. Wear gloves for hot peppers and do not touch your eyes.",
+    "often": "Check twice a week.",
+    "keep": "Peppers keep 1 to 2 weeks in the fridge, loosely bagged."
+  },
+  "tips": [
+    "Wait until nights stay above 55 F before planting out.",
+    "Pinch off the first flowers on a small seedling so it grows bigger first.",
+    "Hot and sweet peppers cross-pollinate but this only changes seeds you save, not the fruit this year."
+  ],
+  "sources": [
+    {
+      "title": "Pepper",
+      "publisher": "Clemson Home and Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/pepper/"
+    },
+    {
+      "title": "How to Grow Peppers in Your Garden",
+      "publisher": "Utah State University Extension",
+      "url": "https://extension.usu.edu/yardandgarden/research/peppers-in-the-garden"
+    },
+    {
+      "title": "Vegetable Planting Calendar, page 2 (G6201)",
+      "publisher": "University of Missouri Extension",
+      "url": "https://extension.missouri.edu/publications/g6201/2"
+    }
+  ]
+}

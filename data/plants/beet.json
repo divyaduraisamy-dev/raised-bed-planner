@@ -1,0 +1,237 @@
+{
+  "id": "beet",
+  "name": "Beet",
+  "plural": "Beets",
+  "short": "Beet",
+  "kind": "vegetable",
+  "family_key": "beet",
+  "summary": "Beets give you two crops in one: sweet roots and tender, edible greens. They grow well in cool weather and are easy to sow straight into the bed.",
+  "beginner": {
+    "level": "easy",
+    "note": "Easy to grow if you thin them, since each beet seed is really a small cluster that sprouts several seedlings."
+  },
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "cool",
+  "frost": "half_hardy",
+  "sun": {
+    "min_hours": 6,
+    "part_shade_ok": true,
+    "note": "Part shade slows them a bit but they still make good greens."
+  },
+  "size": {
+    "height_in": [
+      10,
+      18
+    ],
+    "trellis": null,
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 9,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 4,
+    "note": "Sources say thin to 2 to 3 inches, and 3 to 4 inches gives bigger roots. Nine per square is 4 inches apart."
+  },
+  "depth_in": {
+    "min": 8,
+    "best": 12
+  },
+  "water": {
+    "need": "medium",
+    "note": "Keep the soil evenly damp and water deeply during dry spells. Raised beds dry quickly, so check often. Uneven watering gives tough, ringed roots."
+  },
+  "feeding": {
+    "need": "medium",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix a couple of handfuls of compost into each square before sowing."
+      },
+      {
+        "stage": "roots",
+        "what": "If the leaves look pale, scatter a little compost around the plants and water it in."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "direct_sow"
+    ],
+    "start_indoors": null,
+    "plant_out": null,
+    "direct_sow": {
+      "anchor": "last_frost",
+      "weeks": [
+        -4,
+        6
+      ]
+    },
+    "fall": {
+      "anchor": "first_frost",
+      "weeks": [
+        -10,
+        -6
+      ],
+      "method": "direct_sow",
+      "note": "Sow in late summer so roots finish before hard freezes. Keep seeds well watered in hot soil."
+    },
+    "succession_days": 21,
+    "soil_temp_f": {
+      "min": 45,
+      "best": [
+        55,
+        75
+      ]
+    },
+    "note": "Sow seeds half an inch deep. Soaking them in warm water overnight helps them sprout in cool soil. Sow a few weeks before the last frost and keep sowing every few weeks until early summer."
+  },
+  "days_to_harvest": {
+    "from": "sowing",
+    "days": [
+      50,
+      70
+    ]
+  },
+  "harvest_weeks": 5,
+  "stages": [
+    {
+      "key": "sprouting",
+      "name": "Sprouting",
+      "day": 0,
+      "what_happens": "Seeds sprout in 10 to 15 days, and several seedlings may come from each seed.",
+      "care": [
+        "Keep the soil damp.",
+        "Mark the row."
+      ],
+      "watch_for": [
+        "Seedlings that fall over and rot (damping-off) in cold wet soil."
+      ]
+    },
+    {
+      "key": "thinning",
+      "name": "Thinning",
+      "day": 21,
+      "what_happens": "Red-stemmed leaves grow and the roots start to swell.",
+      "care": [
+        "Thin to 4 inches by snipping extras at the soil line.",
+        "Eat the thinnings as baby greens."
+      ],
+      "watch_for": [
+        "Leaf tunnels from leafminers.",
+        "Crowding that gives small roots."
+      ]
+    },
+    {
+      "key": "roots",
+      "name": "Root growth",
+      "day": 40,
+      "what_happens": "Roots round out, with the shoulders showing at the soil surface.",
+      "care": [
+        "Water evenly.",
+        "Pull weeds by hand, because beets compete poorly."
+      ],
+      "watch_for": [
+        "Brown spots on leaves.",
+        "Leafminer damage."
+      ]
+    },
+    {
+      "key": "harvest",
+      "name": "Harvest",
+      "day": 55,
+      "what_happens": "Roots are 1 to 3 inches across and ready to pull.",
+      "care": [
+        "Pick the biggest first.",
+        "Cut a few leaves from each plant for cooking."
+      ],
+      "watch_for": [
+        "Roots that get woody if left too large."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Leafminers",
+      "type": "pest",
+      "stages": [
+        "thinning",
+        "roots"
+      ],
+      "look_for": "Pale squiggly trails or blotches inside the leaves, caused by tiny fly larvae.",
+      "gentle_fix": "Pinch off and bin affected leaves, and cover the bed with row cover early in the season."
+    },
+    {
+      "name": "Cercospora leaf spot",
+      "type": "disease",
+      "stages": [
+        "roots",
+        "harvest"
+      ],
+      "look_for": "Small round spots with gray centers and dark edges on leaves.",
+      "gentle_fix": "Water the soil and not the leaves, space plants for airflow, remove spotted leaves, and rotate beets to a new spot each year."
+    },
+    {
+      "name": "Poor sprouting or damping-off",
+      "type": "disease",
+      "stages": [
+        "sprouting"
+      ],
+      "look_for": "Seedlings that thin out or collapse at the soil line.",
+      "gentle_fix": "Wait for soil to warm a little in cold wet spring weather, avoid overwatering, and sow fresh seed."
+    },
+    {
+      "name": "Black spots inside roots",
+      "type": "disorder",
+      "stages": [
+        "roots",
+        "harvest"
+      ],
+      "look_for": "Dark spots or hard patches in the root flesh, usually from too little boron in the soil.",
+      "gentle_fix": "Mix in good compost every year and ask your local extension office about a soil test if it keeps happening."
+    },
+    {
+      "name": "Flea beetles",
+      "type": "pest",
+      "stages": [
+        "sprouting",
+        "thinning"
+      ],
+      "look_for": "Tiny shot holes in young leaves.",
+      "gentle_fix": "Use row cover and keep seedlings evenly watered so they outgrow the damage.",
+      "organic": [
+        "kaolin_clay"
+      ]
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Roots are 1 to 3 inches across.",
+      "The tops of the roots show above the soil.",
+      "Smaller roots taste sweetest."
+    ],
+    "how": "Loosen the soil with a fork, pull by the base of the leaves, and twist off the tops an inch above the root.",
+    "often": "Check every few days from about 7 weeks after sowing, since large beets turn woody.",
+    "keep": "Leave a little stem on and bag in the fridge, where roots keep several weeks. Eat the greens within a few days."
+  },
+  "tips": [
+    "Each seed gives several seedlings, so thinning is a must.",
+    "Eat the thinnings and extra leaves as greens.",
+    "Sow a few weeks apart for steady harvests."
+  ],
+  "sources": [
+    {
+      "title": "Growing Beets in the Home Garden",
+      "publisher": "University of Maryland Extension",
+      "url": "https://extension.umd.edu/resource/growing-beets-home-garden"
+    },
+    {
+      "title": "Carrot, Beet, Radish and Parsnip (HGIC)",
+      "publisher": "Clemson Home and Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/carrot/"
+    }
+  ]
+}

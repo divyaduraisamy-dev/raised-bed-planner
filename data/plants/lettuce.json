@@ -1,0 +1,229 @@
+{
+  "id": "lettuce",
+  "name": "Lettuce",
+  "plural": "Lettuce plants",
+  "short": "Lettuce",
+  "kind": "vegetable",
+  "family_key": "daisy",
+  "summary": "Leaf and loose-head lettuce grow fast in cool weather and you can pick it a few leaves at a time. It is one of the quickest salad crops for a first garden.",
+  "beginner": {
+    "level": "easy",
+    "note": "Easy in cool spring and fall weather, but it turns bitter when summer heat arrives."
+  },
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "cool",
+  "frost": "half_hardy",
+  "sun": {
+    "min_hours": 4,
+    "part_shade_ok": true,
+    "note": "Full sun is best in spring and fall. Afternoon shade helps in warm weather."
+  },
+  "size": {
+    "height_in": [
+      6,
+      12
+    ],
+    "trellis": null,
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 4,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 6,
+    "note": "Sources range from 4 to 10 inches for leaf types. Use closer spacing for baby leaves and wider spacing for loose heads."
+  },
+  "depth_in": {
+    "min": 6,
+    "best": 8
+  },
+  "water": {
+    "need": "medium",
+    "note": "Give small, regular drinks and never let the bed dry out. Raised beds dry fast in warm weather, so check often. Dry soil can push lettuce to bolt (go to seed) and taste bitter."
+  },
+  "feeding": {
+    "need": "medium",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix a couple of handfuls of compost into each square before you sow."
+      },
+      {
+        "stage": "growing",
+        "what": "If leaves look pale, scatter a thin layer of compost around the plants and water it in."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "direct_sow",
+      "transplant"
+    ],
+    "start_indoors": {
+      "weeks_before_last_frost": [
+        6,
+        4
+      ]
+    },
+    "plant_out": {
+      "anchor": "last_frost",
+      "weeks": [
+        -4,
+        0
+      ]
+    },
+    "direct_sow": {
+      "anchor": "last_frost",
+      "weeks": [
+        -4,
+        0
+      ]
+    },
+    "fall": {
+      "anchor": "first_frost",
+      "weeks": [
+        -10,
+        -6
+      ],
+      "method": "direct_sow",
+      "note": "Sow in late summer when the weather starts to cool. Shade the seeds with a cloth if the soil is still hot."
+    },
+    "succession_days": 14,
+    "soil_temp_f": {
+      "min": 40,
+      "best": [
+        60,
+        75
+      ]
+    },
+    "note": "Sow seeds as soon as the soil can be worked. Press them in and barely cover them, since they sprout best with a little light. Raised beds warm up sooner, so you can often start early."
+  },
+  "days_to_harvest": {
+    "from": "sowing",
+    "days": [
+      45,
+      70
+    ]
+  },
+  "harvest_weeks": 4,
+  "stages": [
+    {
+      "key": "sprouting",
+      "name": "Sprouting",
+      "day": 0,
+      "what_happens": "Seeds sprout in about a week and tiny seedlings appear.",
+      "care": [
+        "Keep the top of the soil damp.",
+        "Thin crowded seedlings to the spacing above."
+      ],
+      "watch_for": [
+        "Slugs nibbling the seedlings."
+      ]
+    },
+    {
+      "key": "growing",
+      "name": "Growing leaves",
+      "day": 21,
+      "what_happens": "The plant makes a rosette (a ring of leaves) that grows bigger each week.",
+      "care": [
+        "Water the soil in the morning.",
+        "Mulch lightly to keep the soil cool."
+      ],
+      "watch_for": [
+        "Aphids on the underside of leaves.",
+        "Slugs and snails after rain."
+      ]
+    },
+    {
+      "key": "harvest",
+      "name": "Harvest",
+      "day": 45,
+      "what_happens": "Leaves are big enough to pick, and loose heads begin to fill out.",
+      "care": [
+        "Pick often to keep plants producing.",
+        "Sow a new batch every two weeks."
+      ],
+      "watch_for": [
+        "A tall center stalk, the sign of bolting."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Bolting",
+      "type": "disorder",
+      "stages": [
+        "growing",
+        "harvest"
+      ],
+      "look_for": "Bolting means the plant sends up a tall stalk to make seed. It happens in heat and long days, and the leaves turn bitter.",
+      "gentle_fix": "Pick the whole plant as soon as you see the stalk start. Plant slow-bolting varieties, give afternoon shade, keep the soil evenly moist, and finish spring planting before hot weather."
+    },
+    {
+      "name": "Slugs and snails",
+      "type": "pest",
+      "stages": [
+        "sprouting",
+        "growing"
+      ],
+      "look_for": "Ragged holes in leaves and shiny slime trails, mostly after rain or watering.",
+      "gentle_fix": "Go out at dusk and pick them off by hand. Water in the morning so the bed is drier at night, and use row cover on young plants.",
+      "organic": [
+        "iron_phosphate"
+      ]
+    },
+    {
+      "name": "Aphids",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "harvest"
+      ],
+      "look_for": "Clusters of tiny soft insects on the undersides of leaves, with curled or sticky leaves.",
+      "gentle_fix": "Knock them off with a strong spray of water. Wash leaves well before eating. Sweet alyssum nearby can draw insects that eat aphids.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Rot and gray mold",
+      "type": "disease",
+      "stages": [
+        "growing",
+        "harvest"
+      ],
+      "look_for": "Slimy brown patches or fuzzy gray mold on lower leaves, or a plant that wilts and collapses at the base.",
+      "gentle_fix": "Remove sick plants. Space plants for airflow, water the soil rather than the leaves, and do not overwater. Rotate lettuce to a new spot each year."
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Leaf types are ready when the plants are 5 to 6 inches tall.",
+      "Loose heads are ready when the leaves cup inward and feel fairly full."
+    ],
+    "how": "For cut-and-come-again, snip outer leaves, or cut the whole plant about an inch above the soil and let it regrow. Pick when the leaves are dry.",
+    "often": "Check every couple of days once plants are big enough.",
+    "keep": "Do not wash until you use it. Bag it dry in the fridge crisper and it keeps one to three weeks."
+  },
+  "tips": [
+    "Sow a small batch every two weeks instead of one big one.",
+    "Tall plants such as peas or tomatoes can shade lettuce in late spring.",
+    "Choose heat-tolerant or slow-bolting varieties for late plantings."
+  ],
+  "sources": [
+    {
+      "title": "Growing Lettuce in the Home Garden",
+      "publisher": "University of Maryland Extension",
+      "url": "https://extension.umd.edu/resource/growing-lettuce-home-garden"
+    },
+    {
+      "title": "Lettuce (HGIC 1312)",
+      "publisher": "Clemson Home and Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/lettuce/"
+    }
+  ]
+}

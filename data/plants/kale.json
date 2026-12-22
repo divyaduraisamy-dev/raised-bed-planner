@@ -1,0 +1,228 @@
+{
+  "id": "kale",
+  "name": "Kale",
+  "plural": "Kale plants",
+  "short": "Kale",
+  "kind": "vegetable",
+  "family_key": "cabbage",
+  "summary": "Kale is a tough leafy green that handles cold well and keeps giving leaves for months. Frost makes the leaves taste sweeter.",
+  "beginner": {
+    "level": "easy",
+    "note": "Forgiving and long-lasting. The main trouble is cabbage worms and aphids, which you can pick off."
+  },
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "cool",
+  "frost": "hardy",
+  "sun": {
+    "min_hours": 6,
+    "part_shade_ok": true,
+    "note": "Full sun is best. Some shade is fine, especially in warm weather."
+  },
+  "size": {
+    "height_in": [
+      18,
+      30
+    ],
+    "trellis": null,
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 1,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 15,
+    "note": "Sources say 12 to 18 inches apart."
+  },
+  "depth_in": {
+    "min": 10,
+    "best": 18
+  },
+  "water": {
+    "need": "medium",
+    "note": "Aim for about an inch of water a week, evenly. Uneven watering makes leaves tough and bitter. Mulch helps a raised bed hold moisture."
+  },
+  "feeding": {
+    "need": "medium",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix compost into the bed before planting."
+      },
+      {
+        "stage": "growing",
+        "what": "A month after planting, scatter compost around each plant and water it in."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "transplant",
+      "direct_sow"
+    ],
+    "start_indoors": {
+      "weeks_before_last_frost": [
+        8,
+        6
+      ]
+    },
+    "plant_out": {
+      "anchor": "last_frost",
+      "weeks": [
+        -4,
+        0
+      ]
+    },
+    "direct_sow": {
+      "anchor": "last_frost",
+      "weeks": [
+        -4,
+        0
+      ]
+    },
+    "fall": {
+      "anchor": "first_frost",
+      "weeks": [
+        -10,
+        -6
+      ],
+      "method": "direct_sow",
+      "note": "Fall kale is often the best crop. It keeps growing after light frosts."
+    },
+    "succession_days": null,
+    "soil_temp_f": null,
+    "note": "Harden off transplants (get seedlings used to outdoor sun and wind) over a week. Raised beds warm up early, so spring planting can start on the early side."
+  },
+  "days_to_harvest": {
+    "from": "sowing",
+    "days": [
+      55,
+      70
+    ]
+  },
+  "harvest_weeks": 16,
+  "stages": [
+    {
+      "key": "settling",
+      "name": "Settling in",
+      "day": 0,
+      "what_happens": "Seedlings or transplants root in and start to grow.",
+      "care": [
+        "Water often while roots are small.",
+        "Cover with row cover (light cloth) to keep pests off."
+      ],
+      "watch_for": [
+        "Flea beetle holes.",
+        "Cabbage moth butterflies."
+      ]
+    },
+    {
+      "key": "growing",
+      "name": "Growing leaves",
+      "day": 21,
+      "what_happens": "The plant grows a thick stem and many leaves.",
+      "care": [
+        "Mulch around the plants.",
+        "Feed once with compost."
+      ],
+      "watch_for": [
+        "Green caterpillars.",
+        "Aphids under leaves."
+      ]
+    },
+    {
+      "key": "harvest",
+      "name": "Harvest",
+      "day": 55,
+      "what_happens": "Lower leaves are big enough to pick, and the plant keeps making new ones.",
+      "care": [
+        "Pick from the bottom up.",
+        "Leave at least a handful of leaves at the top."
+      ],
+      "watch_for": [
+        "Yellow old leaves that need removing."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Cabbage worms and loopers",
+      "type": "pest",
+      "stages": [
+        "settling",
+        "growing",
+        "harvest"
+      ],
+      "look_for": "Green caterpillars on leaves, ragged holes and dark droppings. White or yellow moths flutter around the plants.",
+      "gentle_fix": "Pick the caterpillars off by hand every few days. Keep row cover on from planting so moths cannot lay eggs.",
+      "organic": [
+        "bt"
+      ]
+    },
+    {
+      "name": "Aphids",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "harvest"
+      ],
+      "look_for": "Clusters of small gray-green insects under leaves, with curling and sticky leaves.",
+      "gentle_fix": "Knock them off with a hard spray of water. Remove badly covered leaves.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Flea beetles",
+      "type": "pest",
+      "stages": [
+        "settling",
+        "growing"
+      ],
+      "look_for": "Many tiny round holes in young leaves, like shot holes. Small black beetles hop when you touch the plant.",
+      "gentle_fix": "Cover young plants with row cover. Healthy, well-watered plants outgrow the damage.",
+      "organic": [
+        "kaolin_clay"
+      ]
+    },
+    {
+      "name": "Tough, bitter leaves",
+      "type": "disorder",
+      "stages": [
+        "growing",
+        "harvest"
+      ],
+      "look_for": "Leaves that are stiff and bitter, often in hot weather or when watering is uneven.",
+      "gentle_fix": "Water evenly and mulch. Grow kale in spring and fall, and pick leaves while they are young."
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Lowest leaves are 5 to 8 inches long and a deep color.",
+      "Leaves feel firm, not limp."
+    ],
+    "how": "Pick the older outer leaves first, snapping or cutting them near the stem. Leave the growing tip and young leaves.",
+    "often": "Every week or so once plants are established.",
+    "keep": "Fridge, unwashed, for two to three weeks in a bag. Many gardeners leave kale in the bed through winter."
+  },
+  "tips": [
+    "A light frost makes kale sweeter, so keep picking into fall.",
+    "Row cover from day one stops most caterpillars.",
+    "Never strip the top of the plant."
+  ],
+  "sources": [
+    {
+      "title": "How to Grow Kale in Your Garden",
+      "publisher": "Utah State University Extension",
+      "url": "https://extension.usu.edu/yardandgarden/research/kale-in-the-garden.php"
+    },
+    {
+      "title": "Kale and Collards",
+      "publisher": "UC Master Gardener Program of Sonoma County",
+      "url": "https://ucanr.edu/site/mg-sonoma/kale-and-collards"
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "id": "pole_bean",
+  "name": "Pole bean (snap bean)",
+  "plural": "Pole beans",
+  "short": "Pole bean",
+  "kind": "vegetable",
+  "family_key": "legume",
+  "summary": "Climbing beans that grow up a trellis, so they give a lot of beans from very little bed space and keep producing for weeks.",
+  "beginner": {
+    "level": "easy",
+    "note": "Easy from seed; the only extra job is building a sturdy trellis."
+  },
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "warm",
+  "frost": "tender",
+  "sun": {
+    "min_hours": 6,
+    "part_shade_ok": false,
+    "note": "Put the trellis on the north side so it does not shade other plants."
+  },
+  "size": {
+    "height_in": [
+      72,
+      96
+    ],
+    "trellis": "Needs a sturdy trellis or teepee at least 6 to 8 feet tall.",
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 8,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 4,
+    "note": "Square foot charts give 8 per square along a trellis. Extension guides use 5 to 6 seeds around each pole of a teepee."
+  },
+  "depth_in": {
+    "min": 10,
+    "best": 12
+  },
+  "water": {
+    "need": "medium",
+    "note": "Soak the soil about 6 inches deep when it dries. Raised beds dry quickly, and water matters most while pods form."
+  },
+  "feeding": {
+    "need": "light",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix a handful of compost into the square; beans make much of their own nitrogen."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "direct_sow"
+    ],
+    "start_indoors": null,
+    "plant_out": null,
+    "direct_sow": {
+      "anchor": "safe_date",
+      "weeks": [
+        0,
+        8
+      ]
+    },
+    "fall": null,
+    "succession_days": null,
+    "soil_temp_f": {
+      "min": 60,
+      "best": [
+        70,
+        85
+      ]
+    },
+    "note": "Set the trellis first, then sow seeds 1 inch deep along its base. Pole beans take longer than bush beans, so plant by midsummer."
+  },
+  "days_to_harvest": {
+    "from": "sowing",
+    "days": [
+      60,
+      75
+    ]
+  },
+  "harvest_weeks": 8,
+  "stages": [
+    {
+      "key": "sprout",
+      "name": "Sprouting",
+      "day": 0,
+      "what_happens": "Seedlings push up in about a week.",
+      "care": [
+        "Keep the soil lightly moist."
+      ],
+      "watch_for": [
+        "Seeds rotting in cold wet soil."
+      ]
+    },
+    {
+      "key": "climbing",
+      "name": "Climbing",
+      "day": 21,
+      "what_happens": "Vines twine up the trellis on their own, always turning the same way.",
+      "care": [
+        "Gently guide stray vines onto the trellis.",
+        "Mulch the soil."
+      ],
+      "watch_for": [
+        "Beetles chewing lacy holes in leaves.",
+        "Aphids."
+      ]
+    },
+    {
+      "key": "flowering",
+      "name": "Flowering",
+      "day": 45,
+      "what_happens": "Flowers open and small pods form.",
+      "care": [
+        "Water deeply."
+      ],
+      "watch_for": [
+        "Flowers dropping in heat above 90 F."
+      ]
+    },
+    {
+      "key": "harvest",
+      "name": "Harvest",
+      "day": 62,
+      "what_happens": "Pods ripen steadily for weeks.",
+      "care": [
+        "Pick every few days."
+      ],
+      "watch_for": [
+        "Tough, bulging pods left too long."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Mexican bean beetle",
+      "type": "pest",
+      "stages": [
+        "climbing",
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "Coppery beetles with black spots, yellow spiny larvae and lacy skeletonized leaves.",
+      "gentle_fix": "Pick off beetles, larvae and yellow egg clusters by hand. Clear old vines after harvest."
+    },
+    {
+      "name": "Aphids",
+      "type": "pest",
+      "stages": [
+        "climbing",
+        "flowering"
+      ],
+      "look_for": "Clusters of tiny soft bugs under leaves, with stunted growth.",
+      "gentle_fix": "Knock them off with a strong spray of water.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Spider mites",
+      "type": "pest",
+      "stages": [
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "Tiny pale speckles and fine webs under leaves in hot dry weather.",
+      "gentle_fix": "Spray leaf undersides with a strong stream of water every few days.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Rust and gray mold",
+      "type": "disease",
+      "stages": [
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "Rusty orange spots on leaves, or fuzzy gray mold on wet pods.",
+      "gentle_fix": "The trellis helps airflow. Water the soil in the morning, do not touch wet plants, remove sick leaves, and rotate beans to a new bed each year."
+    },
+    {
+      "name": "Blossom drop",
+      "type": "disorder",
+      "stages": [
+        "flowering"
+      ],
+      "look_for": "Flowers fall without making pods.",
+      "gentle_fix": "This happens in heat above 90 F. Water deeply, and pods usually set again when days cool."
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Pods are firm, slim and snap cleanly in half.",
+      "You cannot yet see big seeds bulging through the pod."
+    ],
+    "how": "Hold the stem with one hand and pull the pod with the other so you do not tug the vine off the trellis.",
+    "often": "Check every few days; high pods are easy to miss.",
+    "keep": "Eat soon; they keep a few days in the fridge, or blanch and freeze them."
+  },
+  "tips": [
+    "Build the trellis before sowing, since roots are easily hurt later.",
+    "Picking often keeps the vines producing.",
+    "Pick when plants are dry to avoid spreading disease."
+  ],
+  "sources": [
+    {
+      "title": "Bush and Pole-Type Snap Beans",
+      "publisher": "Clemson Home and Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/bush-pole-type-snap-beans/"
+    },
+    {
+      "title": "Bean and Southern Pea Insect Pests",
+      "publisher": "Clemson Home and Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/bean-southern-pea-insect-pests/"
+    },
+    {
+      "title": "Vegetable Planting Calendar, page 2 (G6201)",
+      "publisher": "University of Missouri Extension",
+      "url": "https://extension.missouri.edu/publications/g6201/2"
+    }
+  ]
+}

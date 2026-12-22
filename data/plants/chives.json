@@ -1,0 +1,226 @@
+{
+  "id": "chives",
+  "name": "Chives",
+  "plural": "Chives",
+  "short": "Chives",
+  "kind": "herb",
+  "family_key": "onion",
+  "summary": "Chives are a mild, onion-flavored herb that grows in a grassy clump and comes back every year. Snip the leaves for eggs, potatoes and salads, and eat the purple flowers too.",
+  "beginner": {
+    "level": "easy",
+    "note": "One of the easiest herbs: it needs little care and returns on its own each spring."
+  },
+  "life_cycle": "perennial",
+  "hardy_zones": [
+    4,
+    8
+  ],
+  "season": "cool",
+  "frost": "hardy",
+  "sun": {
+    "min_hours": 6,
+    "part_shade_ok": true,
+    "note": "Full sun is best, but chives handle light shade."
+  },
+  "size": {
+    "height_in": [
+      10,
+      18
+    ],
+    "trellis": null,
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 4,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 6,
+    "note": "Sources range from 6 to 12 inches. Four per square makes a full clump fast, and you can divide it later."
+  },
+  "depth_in": {
+    "min": 6,
+    "best": 8
+  },
+  "water": {
+    "need": "medium",
+    "note": "Keep the soil evenly damp, especially in the first season. Raised beds dry out fast in summer, so water when the top inch is dry."
+  },
+  "feeding": {
+    "need": "light",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix a handful of compost into the square."
+      },
+      {
+        "stage": "growing",
+        "what": "Each spring, scatter a thin layer of compost around the clump and water it in."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "plants",
+      "direct_sow"
+    ],
+    "start_indoors": {
+      "weeks_before_last_frost": [
+        10,
+        8
+      ]
+    },
+    "plant_out": {
+      "anchor": "last_frost",
+      "weeks": [
+        -4,
+        2
+      ]
+    },
+    "direct_sow": {
+      "anchor": "last_frost",
+      "weeks": [
+        -4,
+        0
+      ]
+    },
+    "fall": null,
+    "succession_days": null,
+    "soil_temp_f": {
+      "min": 40,
+      "best": [
+        60,
+        70
+      ]
+    },
+    "note": "Nursery plants or a division from a friend get you cutting fastest. Seeds are slow and need steady dampness. Plant as early as the soil can be worked."
+  },
+  "days_to_harvest": {
+    "from": "transplant",
+    "days": [
+      30,
+      60
+    ]
+  },
+  "harvest_weeks": 24,
+  "stages": [
+    {
+      "key": "settling",
+      "name": "Settling in",
+      "day": 0,
+      "what_happens": "The plant roots in and sends up new green blades.",
+      "care": [
+        "Water well after planting.",
+        "Weed by hand around the clump."
+      ],
+      "watch_for": [
+        "Wilting in hot or dry weather."
+      ]
+    },
+    {
+      "key": "growing",
+      "name": "Growing",
+      "day": 21,
+      "what_happens": "The clump thickens with more spears.",
+      "care": [
+        "Start cutting when blades are about 6 inches tall.",
+        "Cut the outside blades 1 to 2 inches above the soil."
+      ],
+      "watch_for": [
+        "Yellow tips from dry soil.",
+        "Aphids on young leaves."
+      ]
+    },
+    {
+      "key": "flowering",
+      "name": "Flowering",
+      "day": 60,
+      "what_happens": "Round purple flowers appear in late spring or early summer.",
+      "care": [
+        "Enjoy the flowers on salads.",
+        "Cut the clump back hard after flowering for fresh leaves."
+      ],
+      "watch_for": [
+        "Seedlings popping up everywhere if flowers are left to drop seeds."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Aphids",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "flowering"
+      ],
+      "look_for": "Small soft insects in groups on leaves, sometimes with sticky or curled blades.",
+      "gentle_fix": "Knock them off with a strong spray of water and wash leaves before eating.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Onion maggot and leafminer",
+      "type": "pest",
+      "stages": [
+        "settling",
+        "growing"
+      ],
+      "look_for": "Yellowing blades or rows of white dots and tunnels in the leaves.",
+      "gentle_fix": "Cover young plants with row cover (light fabric) in spring and remove damaged blades."
+    },
+    {
+      "name": "Rust",
+      "type": "disease",
+      "stages": [
+        "growing",
+        "flowering"
+      ],
+      "look_for": "Orange or rust-colored powdery spots on the leaves.",
+      "gentle_fix": "Cut off spotted leaves, water the soil rather than the leaves, and thin crowded clumps for better airflow."
+    },
+    {
+      "name": "Overcrowded clump",
+      "type": "disorder",
+      "stages": [
+        "any"
+      ],
+      "look_for": "A thick clump with thin, weak blades and fewer leaves each year.",
+      "gentle_fix": "Divide the clump every three years in spring and replant the pieces."
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Blades are at least 6 inches tall.",
+      "Leaves are green and firm.",
+      "Flowers are open and fully colored."
+    ],
+    "how": "Snip outer blades with scissors 1 to 2 inches above the soil. Leave the center growing.",
+    "often": "Cut every week or two during the growing season, and take no more than a third at once.",
+    "keep": "Use fresh, or snip and freeze the pieces. Drying loses much of the flavor."
+  },
+  "tips": [
+    "Each spring, cut the old growth back to the ground and add a thin layer of compost. In cold zones, mulch for winter.",
+    "Divide the clump every three years.",
+    "Cut the flowers before seeds drop to stop it spreading."
+  ],
+  "sources": [
+    {
+      "title": "Chives",
+      "publisher": "University of Maryland Extension",
+      "url": "https://extension.umd.edu/resource/chives"
+    },
+    {
+      "title": "How to Grow Fall Herbs in South Carolina",
+      "publisher": "Clemson Home and Garden Information Center",
+      "url": "https://hgic.clemson.edu/how-to-grow-fall-herbs-in-south-carolina/"
+    },
+    {
+      "title": "Easy Herbs Growing Tips",
+      "publisher": "UMass Extension",
+      "url": "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/easy-herbs-growing-tips"
+    }
+  ]
+}

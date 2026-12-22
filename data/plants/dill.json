@@ -1,0 +1,227 @@
+{
+  "id": "dill",
+  "name": "Dill",
+  "plural": "Dill plants",
+  "short": "Dill",
+  "kind": "herb",
+  "family_key": "carrot",
+  "summary": "Dill is a tall, feathery herb for pickles, fish and salads. Its flowers draw hoverflies and small wasps that help control aphids, and black swallowtail caterpillars feed on it.",
+  "beginner": {
+    "level": "easy",
+    "note": "Easy from seed in the bed, but it does not like being moved and goes to seed in heat."
+  },
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "cool",
+  "frost": "half_hardy",
+  "sun": {
+    "min_hours": 6,
+    "part_shade_ok": false,
+    "note": "Full sun."
+  },
+  "size": {
+    "height_in": [
+      18,
+      48
+    ],
+    "trellis": "Tall types may need a stake because the hollow stems snap in wind.",
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 4,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 6,
+    "note": "Sources say thin to 3 to 6 inches apart."
+  },
+  "depth_in": {
+    "min": 12,
+    "best": 18
+  },
+  "water": {
+    "need": "medium",
+    "note": "Keep soil damp but well drained. Hot weather and dry spells make it bolt (flower and go to seed). Raised beds dry quickly in summer."
+  },
+  "feeding": {
+    "need": "light",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Average soil with a little compost is enough."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "direct_sow"
+    ],
+    "start_indoors": null,
+    "plant_out": null,
+    "direct_sow": {
+      "anchor": "last_frost",
+      "weeks": [
+        -2,
+        2
+      ]
+    },
+    "fall": {
+      "anchor": "first_frost",
+      "weeks": [
+        -10,
+        -8
+      ],
+      "method": "direct_sow",
+      "note": "Late summer sowings give a fall crop of leaves."
+    },
+    "succession_days": 14,
+    "soil_temp_f": {
+      "min": 45,
+      "best": [
+        60,
+        70
+      ]
+    },
+    "note": "Sow seeds about a quarter inch deep right where they will grow. Seedlings dislike moving. Seeds sprout in 10 to 14 days."
+  },
+  "days_to_harvest": {
+    "from": "sowing",
+    "days": [
+      40,
+      60
+    ]
+  },
+  "harvest_weeks": 6,
+  "stages": [
+    {
+      "key": "sprouting",
+      "name": "Sprouting",
+      "day": 0,
+      "what_happens": "Seeds sprout in one to two weeks.",
+      "care": [
+        "Keep soil damp.",
+        "Thin to the spacing above."
+      ],
+      "watch_for": [
+        "Weeds crowding seedlings."
+      ]
+    },
+    {
+      "key": "growing",
+      "name": "Feathery growth",
+      "day": 28,
+      "what_happens": "Feathery leaves grow on tall stems.",
+      "care": [
+        "Weed gently.",
+        "Stake tall plants if windy."
+      ],
+      "watch_for": [
+        "Aphids.",
+        "Striped caterpillars."
+      ]
+    },
+    {
+      "key": "harvest",
+      "name": "Leaf harvest",
+      "day": 40,
+      "what_happens": "Leaves are ready to snip until a flower stalk forms.",
+      "care": [
+        "Cut often to delay flowering.",
+        "Sow another batch."
+      ],
+      "watch_for": [
+        "Flower stalk starting."
+      ]
+    },
+    {
+      "key": "flowering",
+      "name": "Flowers and seed",
+      "day": 70,
+      "what_happens": "Yellow umbrella-shaped flowers appear, bring in helpful insects, and form seeds.",
+      "care": [
+        "Let a few plants flower.",
+        "Cut seed heads when brown."
+      ],
+      "watch_for": [
+        "Seeds falling and sprouting everywhere."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Bolting",
+      "type": "disorder",
+      "stages": [
+        "harvest",
+        "flowering"
+      ],
+      "look_for": "A flower stalk rises and leaves become sparse, mostly in hot weather or dry soil.",
+      "gentle_fix": "Sow every two weeks in cool weather, cut leaves often and keep soil damp. Let one patch flower for insects and seed."
+    },
+    {
+      "name": "Swallowtail caterpillars",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "harvest"
+      ],
+      "look_for": "Green caterpillars with black bands and yellow dots that eat leaves, often in groups. They turn into black swallowtail butterflies.",
+      "gentle_fix": "Plant extra so there is enough for you and them, or move them by hand to another dill plant."
+    },
+    {
+      "name": "Aphids",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "harvest"
+      ],
+      "look_for": "Small soft insects clustered on stems and flowers.",
+      "gentle_fix": "Knock them off with a strong spray of water. Hoverflies drawn to dill flowers eat them.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Powdery mildew",
+      "type": "disease",
+      "stages": [
+        "growing",
+        "flowering"
+      ],
+      "look_for": "A white powder on leaves, mostly in humid weather.",
+      "gentle_fix": "Thin plants for airflow, water the soil only, and remove badly coated leaves.",
+      "organic": [
+        "potassium_bicarbonate",
+        "horticultural_oil"
+      ]
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Plants are a few inches tall with plenty of feathery leaves.",
+      "For seed, heads turn brown."
+    ],
+    "how": "Snip leaves with scissors before flowers open. For seed, cut flower heads and dry them in a paper bag.",
+    "often": "Every week or so.",
+    "keep": "Fresh leaves keep about a week in a bag in the fridge. Freeze in water, or store dry seed in a jar."
+  },
+  "tips": [
+    "Plant dill near leafy greens and brassicas to bring in helpful insects.",
+    "Leave a few plants for butterflies.",
+    "Sow where it will stay."
+  ],
+  "sources": [
+    {
+      "title": "Herb Garden Plants: Dill",
+      "publisher": "Penn State Extension",
+      "url": "https://extension.psu.edu/herb-garden-plants-dill"
+    },
+    {
+      "title": "Dill",
+      "publisher": "University of Wisconsin-Madison Extension Horticulture",
+      "url": "https://hort.extension.wisc.edu/articles/dill"
+    }
+  ]
+}

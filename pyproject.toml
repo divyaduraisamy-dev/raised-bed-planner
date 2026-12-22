@@ -1,0 +1,23 @@
+# This file tells uv what the app needs. Keep it in sync with requirements.txt.
+
+[project]
+name = "garden-app"
+version = "0.1.0"
+description = "A raised bed garden planner and season helper for beginning gardeners"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.5.5",
+    "streamlit>=1.69.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

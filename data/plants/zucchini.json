@@ -1,0 +1,254 @@
+{
+  "id": "zucchini",
+  "name": "Zucchini (summer squash)",
+  "plural": "Zucchini plants",
+  "short": "Zucchini",
+  "kind": "vegetable",
+  "family_key": "squash",
+  "summary": "A very productive bush-like plant that gives more squash than most families can eat. It is big, so give each plant at least four squares.",
+  "beginner": {
+    "level": "easy",
+    "note": "Grows fast and yields a lot, but needs space and pest watching."
+  },
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "warm",
+  "frost": "tender",
+  "sun": {
+    "min_hours": 6,
+    "part_shade_ok": false,
+    "note": "Needs full sun."
+  },
+  "size": {
+    "height_in": [
+      18,
+      30
+    ],
+    "trellis": null,
+    "sprawls": true
+  },
+  "spacing": {
+    "per_square": 1,
+    "footprint": [
+      2,
+      2
+    ],
+    "inches_apart": 24,
+    "note": "Extension guides give 15 to 24 inches for single plants and up to 48 inches for hills. One plant fills a 2 by 2 foot area; put it at the bed edge."
+  },
+  "depth_in": {
+    "min": 12,
+    "best": 18
+  },
+  "water": {
+    "need": "high",
+    "note": "Give about 1 to 2 inches a week at the base of the plant, soaking deep. Raised beds dry out fast in summer, so mulch."
+  },
+  "feeding": {
+    "need": "heavy",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix several handfuls of compost into the soil before planting."
+      },
+      {
+        "stage": "flowering",
+        "what": "When vines start to spread, scatter compost around the plant and water it in. Avoid too much nitrogen, which grows leaves at the expense of fruit."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "direct_sow",
+      "transplant"
+    ],
+    "start_indoors": {
+      "weeks_before_last_frost": [
+        3,
+        2
+      ]
+    },
+    "plant_out": {
+      "anchor": "safe_date",
+      "weeks": [
+        0,
+        2
+      ]
+    },
+    "direct_sow": {
+      "anchor": "safe_date",
+      "weeks": [
+        0,
+        4
+      ]
+    },
+    "fall": null,
+    "succession_days": 21,
+    "soil_temp_f": {
+      "min": 60,
+      "best": [
+        65,
+        85
+      ]
+    },
+    "note": "Sow 2 seeds 1/2 to 1 inch deep and thin to the stronger one. Planting early and again 3 weeks later helps if borers hit."
+  },
+  "days_to_harvest": {
+    "from": "sowing",
+    "days": [
+      45,
+      65
+    ]
+  },
+  "harvest_weeks": 8,
+  "stages": [
+    {
+      "key": "sprout",
+      "name": "Sprouting",
+      "day": 0,
+      "what_happens": "Big seed leaves push up within a week.",
+      "care": [
+        "Keep soil moist.",
+        "Thin to one plant per spot."
+      ],
+      "watch_for": [
+        "Cucumber beetles chewing seedlings."
+      ]
+    },
+    {
+      "key": "growing",
+      "name": "Growing",
+      "day": 21,
+      "what_happens": "The plant gets big leaves and spreads wide.",
+      "care": [
+        "Mulch the soil.",
+        "Keep it from crowding neighbors."
+      ],
+      "watch_for": [
+        "Squash bug eggs under leaves.",
+        "Sudden wilting from a stem borer."
+      ]
+    },
+    {
+      "key": "flowering",
+      "name": "Flowering",
+      "day": 35,
+      "what_happens": "Male flowers come first, then female flowers with a tiny squash behind the bloom.",
+      "care": [
+        "Let bees visit.",
+        "Water at the base."
+      ],
+      "watch_for": [
+        "Tiny fruit shriveling from poor pollination."
+      ]
+    },
+    {
+      "key": "harvest",
+      "name": "Harvest",
+      "day": 50,
+      "what_happens": "Squash grow from flower to picking size in just days.",
+      "care": [
+        "Pick every day or two.",
+        "Remove oversized fruit."
+      ],
+      "watch_for": [
+        "White powdery mildew in late summer."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Squash vine borer",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "A plant that suddenly wilts, with sawdust-like droppings at holes in the stem near the base.",
+      "gentle_fix": "Split the stem lengthwise and remove the white grub, then cover the stem with soil and water well. Plant early and sow again 3 weeks later."
+    },
+    {
+      "name": "Squash bugs",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "Flat brownish-gray bugs and clusters of bronze eggs under leaves; leaves wilt and turn brittle.",
+      "gentle_fix": "Lay a board by the plant, flip it each morning and destroy the bugs. Scrape off eggs and clear old vines in fall.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Powdery mildew",
+      "type": "disease",
+      "stages": [
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "White powder on leaves, common in late summer.",
+      "gentle_fix": "Give plants room for airflow, water the soil in the morning, remove badly coated leaves, and choose resistant varieties.",
+      "organic": [
+        "potassium_bicarbonate",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Poor pollination",
+      "type": "disorder",
+      "stages": [
+        "flowering"
+      ],
+      "look_for": "Tiny fruit that shrivel, or small misshapen squash.",
+      "gentle_fix": "Dab pollen from a male flower onto the center of a female flower in the morning. Grow flowers nearby to attract bees."
+    },
+    {
+      "name": "Cucumber beetles",
+      "type": "pest",
+      "stages": [
+        "sprout",
+        "growing"
+      ],
+      "look_for": "Yellow beetles with spots or stripes chewing seedlings and flowers.",
+      "gentle_fix": "Cover seedlings with row cover and remove it once flowers open. Pick beetles off by hand.",
+      "organic": [
+        "kaolin_clay"
+      ]
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Zucchini is 6 to 8 inches long with shiny, tender skin.",
+      "Round and patty pan types are 3 to 4 inches across."
+    ],
+    "how": "Cut the stem with a knife just above the fruit. Wear sleeves, since the leaves are prickly.",
+    "often": "Check every day or two; giant squash slow new ones.",
+    "keep": "Keep in a plastic bag in the fridge for up to a week."
+  },
+  "tips": [
+    "One or two plants is plenty for a beginner.",
+    "Put the plant on the edge of the bed so it can spill over the side.",
+    "Male blossoms are edible and plentiful; leave some for pollination."
+  ],
+  "sources": [
+    {
+      "title": "Summer Squash",
+      "publisher": "Clemson Home and Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/summer-squash/"
+    },
+    {
+      "title": "How to Grow Summer and Winter Squash in Your Garden",
+      "publisher": "Utah State University Extension",
+      "url": "https://extension.usu.edu/yardandgarden/research/summer-and-winter-squash-in-the-garden"
+    },
+    {
+      "title": "Summer Squash",
+      "publisher": "University of Illinois Extension",
+      "url": "https://extension.illinois.edu/gardening/summer-squash"
+    }
+  ]
+}

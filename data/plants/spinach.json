@@ -1,0 +1,227 @@
+{
+  "id": "spinach",
+  "name": "Spinach",
+  "plural": "Spinach plants",
+  "short": "Spinach",
+  "kind": "vegetable",
+  "family_key": "beet",
+  "summary": "Spinach is a fast, cold-loving leafy green you can sow very early in spring and again in fall. It is gone by midsummer, so treat it as a short-season crop.",
+  "beginner": {
+    "level": "moderate",
+    "note": "Easy to sprout in cold soil, but it bolts (goes to seed) quickly once days get long and warm."
+  },
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "cool",
+  "frost": "hardy",
+  "sun": {
+    "min_hours": 5,
+    "part_shade_ok": true,
+    "note": "Full sun in cool weather. Light shade in late spring helps it last longer."
+  },
+  "size": {
+    "height_in": [
+      6,
+      12
+    ],
+    "trellis": null,
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 9,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 4,
+    "note": "Sources say 3 to 6 inches apart after thinning. Crowded plants bolt sooner."
+  },
+  "depth_in": {
+    "min": 6,
+    "best": 12
+  },
+  "water": {
+    "need": "medium",
+    "note": "Keep the soil steadily damp, about an inch of water a week. Water the soil, not the leaves. Raised beds dry out fast, and dry spells make spinach bolt."
+  },
+  "feeding": {
+    "need": "medium",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Work rich compost into the bed before you sow."
+      },
+      {
+        "stage": "growing",
+        "what": "About a month in, scatter a little compost beside the plants and water it in."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "direct_sow"
+    ],
+    "start_indoors": null,
+    "plant_out": null,
+    "direct_sow": {
+      "anchor": "last_frost",
+      "weeks": [
+        -6,
+        -2
+      ]
+    },
+    "fall": {
+      "anchor": "first_frost",
+      "weeks": [
+        -8,
+        -6
+      ],
+      "method": "direct_sow",
+      "note": "Fall spinach often tastes sweeter. Sow when the heat of late summer has passed."
+    },
+    "succession_days": 14,
+    "soil_temp_f": {
+      "min": 40,
+      "best": [
+        55,
+        65
+      ]
+    },
+    "note": "Sow seeds half an inch deep. Seeds sprout poorly when soil is above 80 F. Sources differ on how early to sow, from 2 to 8 weeks before the last frost, so start at the later end if you are unsure."
+  },
+  "days_to_harvest": {
+    "from": "sowing",
+    "days": [
+      40,
+      50
+    ]
+  },
+  "harvest_weeks": 4,
+  "stages": [
+    {
+      "key": "sprouting",
+      "name": "Sprouting",
+      "day": 0,
+      "what_happens": "Seeds sprout in one to two weeks in cool soil.",
+      "care": [
+        "Keep the soil damp.",
+        "Thin seedlings to 4 inches apart when they are about 2 inches tall."
+      ],
+      "watch_for": [
+        "Birds or slugs eating seedlings."
+      ]
+    },
+    {
+      "key": "growing",
+      "name": "Growing leaves",
+      "day": 21,
+      "what_happens": "A rosette of leaves builds up and gets bigger.",
+      "care": [
+        "Mulch lightly to keep roots cool and damp.",
+        "Pull weeds early because spinach loses to them."
+      ],
+      "watch_for": [
+        "Winding tunnels in leaves.",
+        "Aphids."
+      ]
+    },
+    {
+      "key": "harvest",
+      "name": "Harvest",
+      "day": 40,
+      "what_happens": "Leaves reach a good size. Warm weather soon sends up a flower stalk.",
+      "care": [
+        "Pick outer leaves often.",
+        "Shade the bed on hot days."
+      ],
+      "watch_for": [
+        "A stalk rising from the center, meaning bolting."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Bolting",
+      "type": "disorder",
+      "stages": [
+        "growing",
+        "harvest"
+      ],
+      "look_for": "A flower stalk shoots up from the center and the leaves turn bitter. Heat near 80 F, long days and dry soil cause it.",
+      "gentle_fix": "Pick all leaves when you see the stalk starting. Sow early, use slow-bolting varieties, mulch, keep soil evenly damp and shade the bed in warm weather."
+    },
+    {
+      "name": "Leaf miners",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "harvest"
+      ],
+      "look_for": "Pale winding tunnels or blotches inside leaves, and tiny white eggs under leaves.",
+      "gentle_fix": "Pick off and throw away affected leaves, and squish eggs. Cover the bed with row cover (light cloth that lets in air and water) after sowing. Pull weeds near the bed."
+    },
+    {
+      "name": "Aphids",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "harvest"
+      ],
+      "look_for": "Clusters of small soft insects under leaves, with curled leaves.",
+      "gentle_fix": "Knock them off with a strong spray of water and wash leaves before eating.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Slugs",
+      "type": "pest",
+      "stages": [
+        "sprouting",
+        "growing"
+      ],
+      "look_for": "Holes in leaves and slime trails, mostly after rain.",
+      "gentle_fix": "Pick them off at dusk and water in the morning so the bed is drier at night.",
+      "organic": [
+        "iron_phosphate"
+      ]
+    },
+    {
+      "name": "Leaf spot and mildew",
+      "type": "disease",
+      "stages": [
+        "growing",
+        "harvest"
+      ],
+      "look_for": "Spots or a fuzzy coating on leaves in damp weather.",
+      "gentle_fix": "Remove sick leaves, space plants for airflow, water the soil only, and plant spinach in a new spot each year."
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Leaves are as big as you like to eat, usually 3 to 6 inches long.",
+      "Pick before a flower stalk forms."
+    ],
+    "how": "Snip outer leaves near the base and leave the center to keep growing. Or cut the whole plant 2 inches above the soil.",
+    "often": "Every few days while plants are growing well.",
+    "keep": "Keep unwashed leaves in the fridge for one to two weeks, or blanch (dip briefly in boiling water) and freeze."
+  },
+  "tips": [
+    "Sow every two weeks in spring for a steady supply.",
+    "Loosen the soil deep, since spinach has a long root.",
+    "Do not wait for midsummer. Plant again in late summer for fall."
+  ],
+  "sources": [
+    {
+      "title": "How to Grow Spinach in Your Garden",
+      "publisher": "Utah State University Extension",
+      "url": "https://extension.usu.edu/yardandgarden/research/spinach-in-the-garden"
+    },
+    {
+      "title": "Growing Spinach: A Cool-Season Vegetable",
+      "publisher": "Penn State Extension",
+      "url": "https://extension.psu.edu/growing-spinach-a-cool-season-vegetable"
+    }
+  ]
+}

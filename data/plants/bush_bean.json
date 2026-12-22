@@ -1,0 +1,239 @@
+{
+  "id": "bush_bean",
+  "name": "Bush bean (snap bean)",
+  "plural": "Bush beans",
+  "short": "Bush bean",
+  "kind": "vegetable",
+  "family_key": "legume",
+  "summary": "Compact bean plants that need no support and give a big crop over a few weeks. They are one of the easiest vegetables to grow from seed.",
+  "beginner": {
+    "level": "easy",
+    "note": "Seeds sprout reliably in warm soil and the plants need almost no care."
+  },
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "warm",
+  "frost": "tender",
+  "sun": {
+    "min_hours": 6,
+    "part_shade_ok": false,
+    "note": "Full sun gives the best crop."
+  },
+  "size": {
+    "height_in": [
+      14,
+      24
+    ],
+    "trellis": null,
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 9,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 4,
+    "note": "Extension guides say 2 to 4 inches apart in rows; 9 per square is about 4 inches apart each way."
+  },
+  "depth_in": {
+    "min": 8,
+    "best": 12
+  },
+  "water": {
+    "need": "medium",
+    "note": "Soak the soil about 6 inches deep when it dries, not a light sprinkle. Raised beds dry out faster, and water matters most when pods form."
+  },
+  "feeding": {
+    "need": "light",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix a handful of compost into the square. Beans make much of their own nitrogen, so skip strong fertilizer."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "direct_sow"
+    ],
+    "start_indoors": null,
+    "plant_out": null,
+    "direct_sow": {
+      "anchor": "safe_date",
+      "weeks": [
+        0,
+        10
+      ]
+    },
+    "fall": {
+      "anchor": "first_frost",
+      "weeks": [
+        -10,
+        -8
+      ],
+      "method": "direct_sow",
+      "note": "Sow about 8 to 10 weeks before the first frost for a late crop."
+    },
+    "succession_days": 14,
+    "soil_temp_f": {
+      "min": 60,
+      "best": [
+        70,
+        85
+      ]
+    },
+    "note": "Plant seeds 1 inch deep. Sow a new square every 2 weeks for a steady supply."
+  },
+  "days_to_harvest": {
+    "from": "sowing",
+    "days": [
+      50,
+      65
+    ]
+  },
+  "harvest_weeks": 3,
+  "stages": [
+    {
+      "key": "sprout",
+      "name": "Sprouting",
+      "day": 0,
+      "what_happens": "Seedlings push up in about a week.",
+      "care": [
+        "Keep the soil lightly moist."
+      ],
+      "watch_for": [
+        "Seeds rotting in cold wet soil."
+      ]
+    },
+    {
+      "key": "growing",
+      "name": "Growing",
+      "day": 14,
+      "what_happens": "Leaves fill out and plants get bushy.",
+      "care": [
+        "Weed by hand.",
+        "Mulch lightly."
+      ],
+      "watch_for": [
+        "Lacy leaves from beetles.",
+        "Aphids."
+      ]
+    },
+    {
+      "key": "flowering",
+      "name": "Flowering",
+      "day": 35,
+      "what_happens": "White or pink flowers open and small pods form.",
+      "care": [
+        "Water deeply."
+      ],
+      "watch_for": [
+        "Flowers dropping in heat above 90 F."
+      ]
+    },
+    {
+      "key": "harvest",
+      "name": "Harvest",
+      "day": 55,
+      "what_happens": "Pods grow plump over a few weeks.",
+      "care": [
+        "Pick every other day."
+      ],
+      "watch_for": [
+        "Pods going tough and bulging."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Mexican bean beetle",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "Coppery beetles with black spots, yellow spiny larvae and lacy skeletonized leaves.",
+      "gentle_fix": "Pick off beetles, larvae and yellow egg clusters by hand. Clear old plants after harvest."
+    },
+    {
+      "name": "Aphids",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "flowering"
+      ],
+      "look_for": "Clusters of tiny soft green bugs under leaves, with stunted growth.",
+      "gentle_fix": "Knock them off with a strong spray of water; natural predators usually take over when it warms up.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Spider mites",
+      "type": "pest",
+      "stages": [
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "Tiny pale speckles and fine webs under leaves in hot dry weather.",
+      "gentle_fix": "Spray leaf undersides with a strong stream of water every few days.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Rust and gray mold",
+      "type": "disease",
+      "stages": [
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "Rusty orange spots on leaves, or fuzzy gray mold on wet pods.",
+      "gentle_fix": "Space plants for airflow, water the soil in the morning, and do not touch plants when wet. Remove sick leaves and rotate beans to a new bed each year."
+    },
+    {
+      "name": "Blossom drop",
+      "type": "disorder",
+      "stages": [
+        "flowering"
+      ],
+      "look_for": "Flowers fall without making pods.",
+      "gentle_fix": "This happens in heat above 90 F. Water deeply, and pods usually set again when days cool."
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Pods are firm, slim and snap cleanly in half.",
+      "You cannot yet see big seeds bulging through the pod."
+    ],
+    "how": "Hold the stem with one hand and pull the pod with the other so you do not tug the plant out.",
+    "often": "Check every day or two once pods appear.",
+    "keep": "Eat soon; they keep a few days in the fridge, or blanch and freeze them."
+  },
+  "tips": [
+    "Pick regularly to keep plants making more.",
+    "Touching wet plants spreads disease, so pick when leaves are dry.",
+    "Sow a new square every two weeks for a longer harvest."
+  ],
+  "sources": [
+    {
+      "title": "Bush and Pole-Type Snap Beans",
+      "publisher": "Clemson Home and Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/bush-pole-type-snap-beans/"
+    },
+    {
+      "title": "Bean and Southern Pea Insect Pests",
+      "publisher": "Clemson Home and Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/bean-southern-pea-insect-pests/"
+    },
+    {
+      "title": "Vegetable Planting Calendar, page 2 (G6201)",
+      "publisher": "University of Missouri Extension",
+      "url": "https://extension.missouri.edu/publications/g6201/2"
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "id": "tomato",
+  "name": "Tomato",
+  "plural": "Tomatoes",
+  "short": "Tomato",
+  "kind": "vegetable",
+  "family_key": "nightshade",
+  "summary": "The classic home garden fruit, grown on a stake or in a cage so it climbs instead of sprawling. Cherry types are the most forgiving for a first garden because they ripen early and keep producing.",
+  "beginner": {
+    "level": "moderate",
+    "note": "Easy to grow but needs steady watering and some tying up; cherry types forgive mistakes best."
+  },
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "warm",
+  "frost": "tender",
+  "sun": {
+    "min_hours": 8,
+    "part_shade_ok": false,
+    "note": "Less sun means fewer and slower fruit."
+  },
+  "size": {
+    "height_in": [
+      48,
+      72
+    ],
+    "trellis": "Needs a sturdy 6 foot stake or a tall wire cage set in at planting time.",
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 1,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 18,
+    "note": "Staked plants can sit 18 to 24 inches apart; unsupported plants need 24 to 36 inches, so stake or cage them in a bed."
+  },
+  "depth_in": {
+    "min": 12,
+    "best": 18
+  },
+  "water": {
+    "need": "high",
+    "note": "Give about 1 to 2 inches of water a week, soaking deeply rather than sprinkling. Raised beds dry out fast in summer, so check the soil every couple of days and mulch."
+  },
+  "feeding": {
+    "need": "heavy",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix a few handfuls of compost into the square before planting."
+      },
+      {
+        "stage": "flowering",
+        "what": "When the first fruits are about one third grown, scatter compost around the plant and water it in. Too much nitrogen gives leaves but few tomatoes."
+      },
+      {
+        "stage": "harvest",
+        "what": "Add another light scattering of compost once the first tomatoes ripen."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "transplant"
+    ],
+    "start_indoors": {
+      "weeks_before_last_frost": [
+        8,
+        6
+      ]
+    },
+    "plant_out": {
+      "anchor": "safe_date",
+      "weeks": [
+        0,
+        2
+      ]
+    },
+    "direct_sow": null,
+    "fall": null,
+    "succession_days": null,
+    "soil_temp_f": {
+      "min": 60,
+      "best": [
+        65,
+        85
+      ]
+    },
+    "note": "Buying nursery seedlings is easiest. Harden off (get seedlings used to outdoor sun and wind) over a week, then bury the stem up to the first leaves."
+  },
+  "days_to_harvest": {
+    "from": "transplant",
+    "days": [
+      55,
+      85
+    ]
+  },
+  "harvest_weeks": 10,
+  "stages": [
+    {
+      "key": "settling",
+      "name": "Settling in",
+      "day": 0,
+      "what_happens": "The seedling recovers from the move and grows new roots.",
+      "care": [
+        "Set the stake or cage now so you do not hurt roots later.",
+        "Water deeply after planting."
+      ],
+      "watch_for": [
+        "Cold nights below 50 F; cover with an upside down bucket."
+      ]
+    },
+    {
+      "key": "growing",
+      "name": "Growing",
+      "day": 14,
+      "what_happens": "The plant grows fast and gets tall and leafy.",
+      "care": [
+        "Tie the main stem loosely to the stake every foot or so.",
+        "Mulch the soil to hold moisture."
+      ],
+      "watch_for": [
+        "Hornworms eating leaves.",
+        "Yellow spotted lower leaves."
+      ]
+    },
+    {
+      "key": "flowering",
+      "name": "Flowering",
+      "day": 35,
+      "what_happens": "Yellow flowers open and small green fruits form.",
+      "care": [
+        "Water evenly; swings between dry and soaked cause problems.",
+        "Remove lower leaves that touch the soil."
+      ],
+      "watch_for": [
+        "Dark sunken spots on fruit bottoms.",
+        "Flowers dropping in heat above 90 F."
+      ]
+    },
+    {
+      "key": "harvest",
+      "name": "Harvest",
+      "day": 60,
+      "what_happens": "Fruits turn color and ripen a few at a time over many weeks.",
+      "care": [
+        "Pick ripe fruit every few days.",
+        "Pick everything before a frost."
+      ],
+      "watch_for": [
+        "Split skins after heavy rain."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Tomato hornworm",
+      "type": "pest",
+      "stages": [
+        "growing",
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "Fat green caterpillars up to 4 inches long that strip leaves and chew fruit, leaving dark droppings.",
+      "gentle_fix": "Pick them off by hand each week and drop them in a bucket of water. They blend in, so look for the droppings first.",
+      "organic": [
+        "bt"
+      ]
+    },
+    {
+      "name": "Blossom end rot",
+      "type": "disorder",
+      "stages": [
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "A dark, leathery, sunken patch on the bottom of the fruit.",
+      "gentle_fix": "Keep watering steady, mulch, and pick off affected fruit. It comes from uneven watering, not a sick plant, and usually stops on its own."
+    },
+    {
+      "name": "Early blight",
+      "type": "disease",
+      "stages": [
+        "growing",
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "Brown spots with rings on the lower leaves, which then turn yellow and fall.",
+      "gentle_fix": "Stake the plant for airflow, water the soil not the leaves, mulch, and remove sick lower leaves. Do not grow tomatoes in the same spot more than once every three years."
+    },
+    {
+      "name": "Cracking",
+      "type": "disorder",
+      "stages": [
+        "harvest"
+      ],
+      "look_for": "Splits across the top of ripening fruit, often after rain following a dry spell.",
+      "gentle_fix": "Water evenly and pick fruit as soon as it colors. Pick cracked fruit and eat it first."
+    },
+    {
+      "name": "Spider mites",
+      "type": "pest",
+      "stages": [
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "Tiny specks and fine webbing on leaf undersides, with pale speckled leaves in hot dry weather.",
+      "gentle_fix": "Blast the leaves with a strong spray of water, especially the undersides, every few days.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Fruit is fully colored and slightly soft when pressed.",
+      "It comes off the vine with a gentle twist."
+    ],
+    "how": "Hold the fruit and twist or snip at the joint on the stem. Leave the plant standing.",
+    "often": "Check every two or three days once fruit starts to color.",
+    "keep": "Keep ripe tomatoes on the counter, not the fridge, which dulls the flavor. Pick green ones before frost and ripen them wrapped in paper."
+  },
+  "tips": [
+    "Choose cherry types such as Sungold or Supersweet 100 for your first year.",
+    "Water at the base of the plant in the morning.",
+    "Keep tomatoes away from black walnut trees, which can poison them."
+  ],
+  "sources": [
+    {
+      "title": "Tomato",
+      "publisher": "Clemson Home and Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/tomato/"
+    },
+    {
+      "title": "Growing Home Garden Tomatoes (G6461)",
+      "publisher": "University of Missouri Extension",
+      "url": "https://extension.missouri.edu/publications/g6461"
+    },
+    {
+      "title": "Vegetable Planting Calendar, page 2 (G6201)",
+      "publisher": "University of Missouri Extension",
+      "url": "https://extension.missouri.edu/publications/g6201/2"
+    }
+  ]
+}

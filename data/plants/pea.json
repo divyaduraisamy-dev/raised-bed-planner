@@ -1,0 +1,242 @@
+{
+  "id": "pea",
+  "name": "Peas",
+  "plural": "Pea plants",
+  "short": "Peas",
+  "kind": "vegetable",
+  "family_key": "legume",
+  "summary": "Snap, snow and shelling peas all grow the same way. Plant them very early in spring and give them a trellis to climb.",
+  "beginner": {
+    "level": "easy",
+    "note": "Easy to sow in cold soil, but plants stop in heat, so plant early."
+  },
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "cool",
+  "frost": "half_hardy",
+  "sun": {
+    "min_hours": 6,
+    "part_shade_ok": true,
+    "note": "Full sun gives the sweetest pods."
+  },
+  "size": {
+    "height_in": [
+      24,
+      72
+    ],
+    "trellis": "Needs netting or a trellis. Even short types do better with some support.",
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 8,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 3,
+    "note": "Sources say 1 to 2 inches apart in a wide row, up to 6 or 7 inches for shelling peas. Eight per square along a trellis is a good middle."
+  },
+  "depth_in": {
+    "min": 6,
+    "best": 12
+  },
+  "water": {
+    "need": "medium",
+    "note": "Keep the soil evenly damp, most of all when pods form. Water in the morning at the base. Raised beds dry out fast."
+  },
+  "feeding": {
+    "need": "light",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix in a little compost before sowing. Peas make some of their own nitrogen."
+      },
+      {
+        "stage": "flowering",
+        "what": "Skip heavy feeding. Too much nitrogen gives leaves but fewer pods."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "direct_sow"
+    ],
+    "start_indoors": null,
+    "plant_out": null,
+    "direct_sow": {
+      "anchor": "last_frost",
+      "weeks": [
+        -6,
+        -2
+      ]
+    },
+    "fall": {
+      "anchor": "first_frost",
+      "weeks": [
+        -10,
+        -8
+      ],
+      "method": "direct_sow",
+      "note": "Only works where fall stays cool and mild. Sow after the summer heat breaks."
+    },
+    "succession_days": 7,
+    "soil_temp_f": {
+      "min": 40,
+      "best": [
+        50,
+        65
+      ]
+    },
+    "note": "Sow as soon as the soil can be worked. Put up the trellis before or right after sowing. Seeds go 1 to 1.5 inches deep."
+  },
+  "days_to_harvest": {
+    "from": "sowing",
+    "days": [
+      55,
+      70
+    ]
+  },
+  "harvest_weeks": 3,
+  "stages": [
+    {
+      "key": "sprouting",
+      "name": "Sprouting",
+      "day": 0,
+      "what_happens": "Seeds sprout in one to two weeks in cool soil.",
+      "care": [
+        "Keep the soil damp but not soggy.",
+        "Put up the trellis now."
+      ],
+      "watch_for": [
+        "Birds or mice digging up seeds.",
+        "Rot in cold wet soil."
+      ]
+    },
+    {
+      "key": "climbing",
+      "name": "Climbing",
+      "day": 21,
+      "what_happens": "Vines grow and reach out with tendrils (curly threads) to grab the trellis.",
+      "care": [
+        "Guide stray shoots onto the trellis.",
+        "Water at the base."
+      ],
+      "watch_for": [
+        "Aphids on tips.",
+        "Cut-off seedlings."
+      ]
+    },
+    {
+      "key": "flowering",
+      "name": "Flowering",
+      "day": 40,
+      "what_happens": "White or purple flowers open, then pods form.",
+      "care": [
+        "Keep water even.",
+        "Cover on frosty nights."
+      ],
+      "watch_for": [
+        "Powdery mildew in hot weather."
+      ]
+    },
+    {
+      "key": "harvest",
+      "name": "Harvest",
+      "day": 55,
+      "what_happens": "Pods fill out and are ready to pick.",
+      "care": [
+        "Pick often.",
+        "Remove spent vines when pods stop."
+      ],
+      "watch_for": [
+        "Tough, starchy pods left on too long."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Powdery mildew",
+      "type": "disease",
+      "stages": [
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "A white, powdery coating on leaves, stems and pods, mostly in hot, dry weather.",
+      "gentle_fix": "Space plants for airflow, water the soil not the leaves, and remove badly coated leaves. Plant early and choose resistant varieties.",
+      "organic": [
+        "potassium_bicarbonate",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Aphids",
+      "type": "pest",
+      "stages": [
+        "climbing",
+        "flowering"
+      ],
+      "look_for": "Groups of small soft insects on tips and under leaves, with curled leaves and sticky coating.",
+      "gentle_fix": "Knock them off with a strong spray of water, and check a few times each week.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Cutworms",
+      "type": "pest",
+      "stages": [
+        "sprouting",
+        "climbing"
+      ],
+      "look_for": "Young plants cut off at the soil line overnight.",
+      "gentle_fix": "Dig around the base to find the gray caterpillar and remove it. Put a paper collar around seedlings."
+    },
+    {
+      "name": "White mold and root rot",
+      "type": "disease",
+      "stages": [
+        "any"
+      ],
+      "look_for": "Stems that go soft and white with fuzzy mold, or plants that wilt and yellow.",
+      "gentle_fix": "Remove sick plants. Do not sow in cold, soggy soil, and rotate peas to a new bed each year."
+    },
+    {
+      "name": "Heat stop",
+      "type": "disorder",
+      "stages": [
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "Flowers drop and pods stop forming when weather turns hot, above about 85 F.",
+      "gentle_fix": "Plant early so peas finish before summer, or try a fall crop."
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Snap peas: pods are plump and crisp.",
+      "Snow peas: pods are flat with tiny peas inside.",
+      "Shelling peas: pods are full and bright green."
+    ],
+    "how": "Hold the vine with one hand and pull or snip the pod with the other so you do not yank up the plant.",
+    "often": "Every day or two, since quality drops quickly and picking keeps pods coming.",
+    "keep": "Eat soon, because sugar turns to starch. Unshelled peas keep a few days in the fridge, or freeze them."
+  },
+  "tips": [
+    "Plant as early as the soil can be worked.",
+    "Sow every week for a longer harvest.",
+    "After peas finish, cut vines at the soil and leave the roots in the ground."
+  ],
+  "sources": [
+    {
+      "title": "Growing Peas",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/vegetables/growing-peas"
+    },
+    {
+      "title": "Garden Peas (HGIC 1328)",
+      "publisher": "Clemson Home and Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/garden-peas/"
+    }
+  ]
+}

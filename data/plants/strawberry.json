@@ -1,0 +1,236 @@
+{
+  "id": "strawberry",
+  "name": "Strawberry",
+  "plural": "Strawberry plants",
+  "short": "Strawberry",
+  "kind": "fruit",
+  "family_key": "rose",
+  "summary": "Strawberries are low perennial plants that fruit year after year. Raised beds suit them because they drain well, which strawberries need.",
+  "beginner": {
+    "level": "moderate",
+    "note": "Easy to grow, but you must be patient the first year and remove flowers so the plants get strong."
+  },
+  "life_cycle": "perennial",
+  "hardy_zones": [
+    4,
+    9
+  ],
+  "season": "cool",
+  "frost": "half_hardy",
+  "sun": {
+    "min_hours": 6,
+    "part_shade_ok": true,
+    "note": "Full sun gives the sweetest fruit."
+  },
+  "size": {
+    "height_in": [
+      6,
+      12
+    ],
+    "trellis": null,
+    "sprawls": true
+  },
+  "spacing": {
+    "per_square": 4,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 9,
+    "note": "Day-neutral and everbearing types can sit 5 to 9 inches apart (4 per square). June-bearers need 12 inches or more if you want room for runners, so use 1 per square."
+  },
+  "depth_in": {
+    "min": 8,
+    "best": 12
+  },
+  "water": {
+    "need": "medium",
+    "note": "Roots are shallow, so keep soil evenly damp, about an inch a week. Raised beds dry quickly in summer. Drip or soaker hoses keep fruit and leaves dry."
+  },
+  "feeding": {
+    "need": "medium",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix 2 to 3 inches of compost into the bed before planting."
+      },
+      {
+        "stage": "fruiting",
+        "what": "After harvest, scatter compost around the plants and water it in. Everbearing types like a little more compost each month in summer."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "plants"
+    ],
+    "start_indoors": null,
+    "plant_out": {
+      "anchor": "last_frost",
+      "weeks": [
+        -6,
+        -2
+      ]
+    },
+    "direct_sow": null,
+    "fall": null,
+    "succession_days": null,
+    "soil_temp_f": null,
+    "note": "Plant bare-root or nursery plants in early spring as soon as the soil can be worked. Keep the crown (where the leaves meet the roots) level with the soil, with the roots buried and the crown showing. Raised beds warm early, so you can plant soon after the soil thaws."
+  },
+  "days_to_harvest": {
+    "from": "planting",
+    "days": [
+      90,
+      120
+    ]
+  },
+  "harvest_weeks": 4,
+  "stages": [
+    {
+      "key": "settling",
+      "name": "Settling in",
+      "day": 0,
+      "what_happens": "Plants root in and push out new leaves.",
+      "care": [
+        "Water often to keep soil damp.",
+        "Pinch off all flower buds."
+      ],
+      "watch_for": [
+        "Crowns buried too deep or too shallow."
+      ]
+    },
+    {
+      "key": "runners",
+      "name": "Runners and growth",
+      "day": 40,
+      "what_happens": "Plants send out runners (long stems that make baby plants) and grow bigger.",
+      "care": [
+        "For June-bearers, let a few runners root to fill gaps, and cut the rest.",
+        "For everbearing types, snip runners off."
+      ],
+      "watch_for": [
+        "Weeds crowding plants.",
+        "Slugs on leaves."
+      ]
+    },
+    {
+      "key": "fruiting",
+      "name": "Fruiting",
+      "day": 90,
+      "what_happens": "Day-neutral and everbearing plants can fruit late in the first season. June-bearers fruit the next spring.",
+      "care": [
+        "Let flowers set fruit after early July on everbearers, or after 4 to 6 weeks on day-neutrals.",
+        "Mulch with straw to keep berries clean."
+      ],
+      "watch_for": [
+        "Gray fuzzy mold on berries.",
+        "Birds and slugs eating fruit."
+      ]
+    },
+    {
+      "key": "harvest",
+      "name": "Harvest",
+      "day": 120,
+      "what_happens": "Berries turn fully red and are ready to pick.",
+      "care": [
+        "Pick every other day.",
+        "After harvest, tidy the bed and feed lightly."
+      ],
+      "watch_for": [
+        "Overripe berries that rot."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Gray mold",
+      "type": "disease",
+      "stages": [
+        "fruiting",
+        "harvest"
+      ],
+      "look_for": "Berries covered in gray fuzzy mold, often after wet weather.",
+      "gentle_fix": "Pick moldy berries right away, mulch with straw so fruit stays clean, space plants for airflow, and water the soil rather than the leaves."
+    },
+    {
+      "name": "Leaf spot",
+      "type": "disease",
+      "stages": [
+        "runners",
+        "fruiting"
+      ],
+      "look_for": "Small purple or brown spots on leaves.",
+      "gentle_fix": "Remove spotted leaves, keep weeds down for airflow, and start with healthy, disease-free plants."
+    },
+    {
+      "name": "Slugs",
+      "type": "pest",
+      "stages": [
+        "fruiting",
+        "harvest"
+      ],
+      "look_for": "Holes in ripe berries and slime trails.",
+      "gentle_fix": "Pick them off by hand at dusk, pick ripe berries often, and mulch with clean straw rather than a thick damp layer.",
+      "organic": [
+        "iron_phosphate"
+      ]
+    },
+    {
+      "name": "Birds and squirrels",
+      "type": "pest",
+      "stages": [
+        "fruiting",
+        "harvest"
+      ],
+      "look_for": "Berries pecked or missing.",
+      "gentle_fix": "Cover the bed with netting or a mesh cage, and pick ripe fruit daily."
+    },
+    {
+      "name": "Winter heaving",
+      "type": "disorder",
+      "stages": [
+        "any"
+      ],
+      "look_for": "Plants pushed partly out of the ground in late winter or spring.",
+      "gentle_fix": "Mulch with 3 to 4 inches of straw after the ground cools, and press loose crowns back into the soil."
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "Berries are fully red, with no white or green near the stem.",
+      "They come off with a gentle tug.",
+      "Berries ripen about 5 weeks after the flowers open."
+    ],
+    "how": "Pinch the stem just above the berry with your fingernails and leave the green cap on. Pick in the cool morning.",
+    "often": "Pick every other day during the harvest, which lasts about 3 weeks for June-bearers.",
+    "keep": "Refrigerate unwashed and use within 3 to 5 days, or freeze them. Wash just before eating."
+  },
+  "tips": [
+    "June-bearing plants fruit once, in late spring. Everbearing plants give two flushes, and day-neutral plants fruit from spring through fall.",
+    "In the first season, pinch off all the flowers on June-bearers, and for the first 4 to 6 weeks on day-neutral plants, so the roots get strong.",
+    "Mulch with straw in late fall, remove it in spring, and replace plants every 3 to 5 years."
+  ],
+  "sources": [
+    {
+      "title": "Growing, Selecting, Planting and Training Strawberries",
+      "publisher": "University of Maryland Extension",
+      "url": "https://extension.umd.edu/resource/growing-selecting-planting-and-training-strawberries"
+    },
+    {
+      "title": "How to Grow Strawberries in Your Garden",
+      "publisher": "Utah State University Extension",
+      "url": "https://extension.usu.edu/yardandgarden/research/strawberries-in-the-garden.php"
+    },
+    {
+      "title": "Fragaria x ananassa, Plant Toolbox",
+      "publisher": "NC State Extension",
+      "url": "https://plants.ces.ncsu.edu/plants/fragaria-x-ananassa/"
+    },
+    {
+      "title": "Growing strawberries in the home garden",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/fruit/growing-strawberries-home-garden"
+    }
+  ]
+}

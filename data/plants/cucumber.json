@@ -1,0 +1,264 @@
+{
+  "id": "cucumber",
+  "name": "Cucumber",
+  "plural": "Cucumbers",
+  "short": "Cucumber",
+  "kind": "vegetable",
+  "family_key": "squash",
+  "summary": "A fast, productive vine that saves space when grown up a trellis. Vining types suit a trellis along the back of a bed; bush types suit small beds.",
+  "beginner": {
+    "level": "easy",
+    "note": "Grows quickly from seed in warm soil; just keep water even and pick often."
+  },
+  "life_cycle": "annual",
+  "hardy_zones": null,
+  "season": "warm",
+  "frost": "tender",
+  "sun": {
+    "min_hours": 6,
+    "part_shade_ok": false,
+    "note": "More sun means more fruit."
+  },
+  "size": {
+    "height_in": [
+      48,
+      72
+    ],
+    "trellis": "Grow vining types up a sturdy trellis about 5 to 6 feet tall, strong enough to hold heavy fruit.",
+    "sprawls": false
+  },
+  "spacing": {
+    "per_square": 2,
+    "footprint": [
+      1,
+      1
+    ],
+    "inches_apart": 12,
+    "note": "On a trellis, 2 plants per square (about 6 to 12 inches apart). Bush types need more room on the ground, about one plant per square."
+  },
+  "depth_in": {
+    "min": 10,
+    "best": 12
+  },
+  "water": {
+    "need": "high",
+    "note": "Shallow roots need steady moisture, about 1 to 2 inches a week, most of all when fruit forms. Raised beds dry out fast, so mulch and water the soil, not the leaves."
+  },
+  "feeding": {
+    "need": "medium",
+    "steps": [
+      {
+        "stage": "planting",
+        "what": "Mix a couple of handfuls of compost into the square."
+      },
+      {
+        "stage": "flowering",
+        "what": "When flowers open, scatter compost beside the plants and water it in. Too much nitrogen gives lots of vine and few cucumbers."
+      }
+    ]
+  },
+  "planting": {
+    "methods": [
+      "direct_sow",
+      "transplant"
+    ],
+    "start_indoors": {
+      "weeks_before_last_frost": [
+        3,
+        2
+      ]
+    },
+    "plant_out": {
+      "anchor": "safe_date",
+      "weeks": [
+        0,
+        2
+      ]
+    },
+    "direct_sow": {
+      "anchor": "safe_date",
+      "weeks": [
+        0,
+        3
+      ]
+    },
+    "fall": {
+      "anchor": "first_frost",
+      "weeks": [
+        -12,
+        -10
+      ],
+      "method": "direct_sow",
+      "note": "A quick second sowing for fall; choose a fast pickling type."
+    },
+    "succession_days": null,
+    "soil_temp_f": {
+      "min": 60,
+      "best": [
+        70,
+        90
+      ]
+    },
+    "note": "Sow seeds 1/2 to 1 inch deep once the soil is at least 70 F for best results. Seeds will not sprout below 50 F."
+  },
+  "days_to_harvest": {
+    "from": "sowing",
+    "days": [
+      50,
+      70
+    ]
+  },
+  "harvest_weeks": 6,
+  "stages": [
+    {
+      "key": "sprout",
+      "name": "Sprouting",
+      "day": 0,
+      "what_happens": "Seeds sprout within a week in warm soil.",
+      "care": [
+        "Keep the soil moist.",
+        "Thin to the strongest seedlings."
+      ],
+      "watch_for": [
+        "Striped or spotted beetles chewing seedlings."
+      ]
+    },
+    {
+      "key": "vining",
+      "name": "Vining",
+      "day": 21,
+      "what_happens": "Long vines grow and curl their tendrils around the trellis.",
+      "care": [
+        "Guide vines onto the trellis.",
+        "Mulch the soil."
+      ],
+      "watch_for": [
+        "Aphids under the leaves."
+      ]
+    },
+    {
+      "key": "flowering",
+      "name": "Flowering",
+      "day": 38,
+      "what_happens": "Yellow flowers open and tiny cucumbers start behind them.",
+      "care": [
+        "Water evenly.",
+        "Leave flowers open to bees."
+      ],
+      "watch_for": [
+        "White powder on leaves.",
+        "Sudden wilting of whole vines."
+      ]
+    },
+    {
+      "key": "harvest",
+      "name": "Harvest",
+      "day": 55,
+      "what_happens": "Cucumbers grow quickly and are ready a few days after setting.",
+      "care": [
+        "Pick every day or two.",
+        "Remove yellow overripe fruit."
+      ],
+      "watch_for": [
+        "Bitter taste in hot dry weather."
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "name": "Cucumber beetles",
+      "type": "pest",
+      "stages": [
+        "sprout",
+        "vining",
+        "flowering"
+      ],
+      "look_for": "Small yellow beetles with black stripes or spots chewing seedlings, flowers and fruit.",
+      "gentle_fix": "Cover young plants with floating row cover, then remove it when flowers open. Pick beetles off by hand in the morning.",
+      "organic": [
+        "kaolin_clay"
+      ]
+    },
+    {
+      "name": "Bacterial wilt",
+      "type": "disease",
+      "stages": [
+        "vining",
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "Whole vines wilt and collapse even when the soil is moist; the beetles spread it.",
+      "gentle_fix": "There is no cure, so pull and throw away sick plants. Controlling beetles early is the best prevention."
+    },
+    {
+      "name": "Powdery mildew",
+      "type": "disease",
+      "stages": [
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "White powdery patches on the tops of leaves.",
+      "gentle_fix": "Grow on a trellis for airflow, pick resistant varieties, and remove badly coated leaves. Water in the morning.",
+      "organic": [
+        "potassium_bicarbonate",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Aphids",
+      "type": "pest",
+      "stages": [
+        "vining",
+        "flowering"
+      ],
+      "look_for": "Small soft bugs clustered under leaves, which curl.",
+      "gentle_fix": "Knock them off with a strong spray of water.",
+      "organic": [
+        "insecticidal_soap",
+        "horticultural_oil"
+      ]
+    },
+    {
+      "name": "Misshapen or bitter fruit",
+      "type": "disorder",
+      "stages": [
+        "flowering",
+        "harvest"
+      ],
+      "look_for": "Fruit that is pinched or curled, or tastes bitter, often in heat or drought.",
+      "gentle_fix": "Water evenly, keep bees around, and cut off and peel the stem end if it tastes bitter."
+    }
+  ],
+  "harvest": {
+    "signs": [
+      "The cucumber is firm and evenly green.",
+      "Pickling types are about 2 to 6 inches long; slicers 6 to 8 inches.",
+      "Pick before the skin turns yellow."
+    ],
+    "how": "Cut the stem about half an inch above the fruit with scissors.",
+    "often": "Check every day or two; they grow fast.",
+    "keep": "Keep unwashed in the fridge for up to a week."
+  },
+  "tips": [
+    "Bush types such as Bush Champion or Spacemaster work in small beds or pots.",
+    "Plant the trellis on the north side so it does not shade other plants.",
+    "Picking often keeps the vine producing."
+  ],
+  "sources": [
+    {
+      "title": "Cucumber",
+      "publisher": "Clemson Home and Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/cucumber/"
+    },
+    {
+      "title": "Cucumber",
+      "publisher": "University of Illinois Extension",
+      "url": "https://extension.illinois.edu/gardening/cucumber"
+    },
+    {
+      "title": "Cucumber, Squash, Melon and Other Cucurbit Insect Pests",
+      "publisher": "Clemson Home and Garden Information Center",
+      "url": "https://hgic.clemson.edu/factsheet/cucumber-squash-melon-other-cucurbit-insect-pests/"
+    }
+  ]
+}

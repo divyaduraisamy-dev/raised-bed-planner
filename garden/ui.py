@@ -6,6 +6,7 @@ from datetime import date
 
 import streamlit as st
 
+from . import account
 from . import location as L
 from . import plants as P
 from . import schedule, store
@@ -171,4 +172,4 @@ def sidebar() -> None:
         for _name, label, done, detail in status():
             icon = ":material/check_circle:" if done else ":material/radio_button_unchecked:"
             st.markdown(f"{icon} **{label}**  \n:gray[{detail}]")
-        st.caption("Everything is saved on this computer only.")
+        account.sidebar_account()

@@ -1,7 +1,8 @@
 # Raised bed garden: instructions for Claude Code
 
-A planner for raised bed gardens, for first-time gardeners. It runs on the user's computer and
-saves to data/garden.db. Read README.md first.
+A planner for raised bed gardens, for first-time gardeners. On the user's computer it saves to
+data/garden.db with no sign-in; online (Streamlit Community Cloud) people sign in with Google and
+gardens are saved in a Neon Postgres database. Read README.md first.
 
 ## Setup and running
 - Use `uv` for Python and dependencies. Never use pip, venv, conda or another environment tool.
@@ -15,8 +16,15 @@ saves to data/garden.db. Read README.md first.
   `uv run python tools/check_data.py --all` too.
 - Nothing goes to GitHub or Streamlit Cloud until the user says so. Pushing is two steps, each with
   the user's OK: `dev` first, then `main`. Commits use the GitHub no-reply email (set in this repo).
-- Online later: Streamlit Community Cloud wipes saved files on sleep and restart, so an online
-  version needs sign-in plus a hosted database. That's a decision for the user.
+- Online version (decided by the user 2026-12-22): Google sign-in (st.login) for anyone with a Google
+  account, gardens in Neon Postgres. Every store query must filter by `owner` (garden/account.py);
+  the database must never hold emails, names or raw Google IDs. Keep "Delete my garden" working.
+  The computer version stays separate and needs no sign-in. SQL in garden/store.py must run on both
+  SQLite and Postgres.
+- Secrets live only in .streamlit/secrets.toml (git-ignored) and the Streamlit Cloud Secrets box. The
+  user fills them in; never type, print or commit them. Test the online pages with the
+  "garden-app-online" preview (port 8577, local SQLite stand-in), and the real database only with
+  `GARDEN_TEST_NEON=1 uv run pytest -k online_database`.
 
 ## Plant advice
 - Plant files follow docs/PLANT_SCHEMA.md. Facts come from university extension services, at least
@@ -36,7 +44,8 @@ saves to data/garden.db. Read README.md first.
 - Zones: PRISM ZIP code lists, kept unchanged (their terms forbid altering the data; credit PRISM
   with URL and access date). Frost dates: NOAA normals (public domain). ZIP points: Census
   Gazetteer (public domain). Downloading new copies needs the user's OK.
-- The ZIP code never leaves the computer: no online geocoding.
+- The ZIP code is never sent to a geocoding service. On the computer it stays local; online it is
+  saved with the signed-in person's garden.
 - Weather (garden/weather.py): Open-Meteo only, approved by the user 2026-12-22. Send nothing but the
   ZIP center rounded to 2 decimals; cache 3 hours; credit Open-Meteo (CC BY 4.0) where weather shows.
   Tests never call it: build Weather objects by hand.

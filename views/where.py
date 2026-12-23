@@ -4,7 +4,7 @@ from datetime import date
 import streamlit as st
 
 from garden import location as L
-from garden import store, ui
+from garden import mode, store, ui
 
 st.title("Where you garden")
 st.write("Your ZIP code tells the app two different things. Both matter, and they're easy to mix up:")
@@ -39,7 +39,8 @@ with st.form("zip_form"):
         value=current.zip if current else "",
         max_chars=5,
         placeholder="12345",
-        help="The 5 digit ZIP code where your garden is. It stays on this computer.",
+        help="The 5 digit ZIP code where your garden is. "
+        + ("It's saved with your garden." if mode.is_online() else "It stays on this computer."),
     )
     submitted = st.form_submit_button("Look up my zone and frost dates", type="primary")
 

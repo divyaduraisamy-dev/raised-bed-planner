@@ -47,6 +47,40 @@ Tests: `uv run pytest`
   weather request: the ZIP code's center point, rounded to two decimals, sent to Open-Meteo
   (https://open-meteo.com, free for personal use, data under CC BY 4.0), cached for 3 hours.
 
+## The online version
+
+The same code runs online on Streamlit Community Cloud. It knows where it runs from the browser
+address (`garden/mode.py`): at localhost it is the computer version above; anywhere else people sign
+in with Google first (`garden/account.py`), and each garden is saved in a Postgres database at Neon
+(https://neon.com) under a code made from the person's Google account. The database keeps no email
+addresses or names, every query is limited to the signed-in person, and "Delete my garden" on the
+Sources and notes page removes everything saved for that account. The computer garden and the online
+gardens are separate.
+
+The private settings live in `.streamlit/secrets.toml`, which git ignores, and in the Secrets box of
+the app on Streamlit Community Cloud:
+
+```toml
+GARDEN_MODE = "online"   # Streamlit Cloud only: always the online version, whatever the address says
+
+[auth]
+redirect_uri = "https://raised-bed-planner.streamlit.app/oauth2callback"   # or http://localhost:8577/oauth2callback
+cookie_secret = "a long random string"
+
+[auth.google]
+client_id = "from Google Cloud"
+client_secret = "from Google Cloud"
+server_metadata_url = "https://accounts.google.com/.well-known/openid-configuration"
+
+[database]
+url = "postgresql://... (Neon connection string)"
+```
+
+To try the online version on this computer:
+`GARDEN_MODE=online uv run streamlit run app.py --server.port 8577 --server.headless true --server.address localhost`.
+To check the online database itself: `GARDEN_TEST_NEON=1 uv run pytest -k online_database` (it saves
+a throwaway garden and deletes it).
+
 ## Where the information comes from
 
 - **Plants:** `data/plants/*.json`, one file per plant, written in plain words from university

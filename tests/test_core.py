@@ -267,3 +267,114 @@ def test_plantings_follow_the_layout():
 def test_no_watering_in_cold_weather():
     tomatoes = {(0, 0): (date(2027, 5, 15), "plants")}
     assert not any(t.kind == "water" for t in run(tomatoes, weather=week_of([0] * 10, high=38, low=20)))
+
+
+# Sign-in and separate gardens ---------------------------------------------------------------------
+
+from garden import account, mode  # noqa: E402
+
+
+def _sample_garden() -> int:
+    store.set_setting("plan_year", 2027)
+    bed = store.add_bed("Front", 8, 4, 12, 8, "long")
+    store.set_wish("tomato", 2)
+    store.set_wish("basil", 1)
+    store.set_layout(bed, 2027, {(0, 0): ("tomato", None)})
+    store.set_planted(bed, 2027, [(0, 0)], "tomato", date(2027, 5, 20), "plants")
+    store.add_log(date(2027, 6, 1), "water", "water:front", bed)
+    store.cache_set("weather:test", {"ok": 1})
+    return bed
+
+
+def test_the_computer_version_has_one_owner():
+    assert not mode.is_online()
+    assert account.owner() == account.LOCAL
+    assert mode.is_local_url("http://localhost:8575/today")
+    assert mode.is_local_url("http://127.0.0.1:8576")
+    assert not mode.is_local_url("https://raised-bed-planner.streamlit.app/")
+
+
+def test_owner_code_is_stable_and_hides_the_account_number():
+    code = account.owner_for("1234567890")
+    assert code == account.owner_for("1234567890") != account.owner_for("1234567891")
+    assert "1234567890" not in code and code.startswith("g_")
+
+
+def test_each_owner_sees_only_their_own_garden():
+    with account.acting_as("g_alice"):
+        bed = _sample_garden()
+    with account.acting_as("g_bob"):
+        assert store.list_beds() == []
+        assert store.get_wishlist() == {}
+        assert store.get_setting("plan_year") is None
+        assert store.get_layout(bed, 2027) == {}
+        assert store.get_plantings(bed, 2027) == {}
+        assert store.get_log() == []
+        assert store.cache_get("weather:test", 3) is None
+        # Bob can't change or remove Alice's bed by its number.
+        store.update_bed(bed, "Taken", 2, 2, 6, 2, "short")
+        store.delete_bed(bed)
+    with account.acting_as("g_alice"):
+        assert [b.name for b in store.list_beds()] == ["Front"]
+        assert store.get_wishlist() == {"tomato": 2, "basil": 1}  # kept in the order added
+        assert store.get_plantings(bed, 2027) == {(0, 0): (date(2027, 5, 20), "plants")}
+
+
+def test_delete_everything_removes_only_that_owners_garden():
+    with account.acting_as("g_alice"):
+        _sample_garden()
+    with account.acting_as("g_bob"):
+        _sample_garden()
+        assert store.delete_everything() >= 8
+        assert store.list_beds() == [] and store.get_wishlist() == {} and store.get_log() == []
+        assert store.get_setting("plan_year") is None
+    with account.acting_as("g_alice"):
+        assert len(store.list_beds()) == 1 and store.get_setting("plan_year") == 2027
+
+
+def test_online_version_uses_the_online_database_and_needs_sign_in(tmp_path, monkeypatch):
+    online_db = tmp_path / "online.db"
+    monkeypatch.setenv("GARDEN_MODE", "online")
+    monkeypatch.setenv("GARDEN_DATABASE_URL", f"sqlite:///{online_db}")
+    assert mode.is_online()
+    with pytest.raises(account.NotSignedIn):
+        store.list_beds()
+    with account.acting_as("g_carol"):
+        store.add_bed("Online bed", 4, 4, 12, 8, "long")
+    assert online_db.exists()
+    monkeypatch.setenv("GARDEN_MODE", "local")
+    assert store.list_beds() == []  # the computer garden is separate
+
+
+def test_wishlist_keeps_its_order_when_amounts_change():
+    for pid in ("radish", "carrot", "lettuce"):
+        store.set_wish(pid, 1)
+    store.set_wish("radish", 4)
+    store.set_wish("carrot", 0)
+    store.set_wish("carrot", 2)
+    assert list(store.get_wishlist().items()) == [("radish", 4), ("lettuce", 1), ("carrot", 2)]
+
+
+@pytest.mark.skipif(not os.environ.get("GARDEN_TEST_NEON"), reason="set GARDEN_TEST_NEON=1 to check the online database")
+def test_online_database_round_trip(monkeypatch):
+    """Runs the garden steps against the real online database under a throwaway owner, then deletes it."""
+    import tomllib
+    import uuid
+
+    url = tomllib.loads((ROOT / ".streamlit" / "secrets.toml").read_text())["database"]["url"]
+    monkeypatch.setenv("GARDEN_MODE", "online")
+    monkeypatch.setenv("GARDEN_DATABASE_URL", url)
+    with account.acting_as(f"test_{uuid.uuid4().hex[:12]}"):
+        try:
+            bed = _sample_garden()
+            assert [b.id for b in store.list_beds()] == [bed]
+            assert store.get_wishlist() == {"tomato": 2, "basil": 1}
+            assert store.get_plantings(bed, 2027) == {(0, 0): (date(2027, 5, 20), "plants")}
+            assert store.cache_get("weather:test", 3) == {"ok": 1}
+            store.update_bed(bed, "Front", 4, 2, 12, 8, "short")
+            assert store.get_layout(bed, 2027) == {(0, 0): ("tomato", None)}
+            store.remove_log(date(2027, 6, 1), "water:front")
+            assert store.get_log() == []
+        finally:
+            store.delete_everything()
+        assert store.list_beds() == []

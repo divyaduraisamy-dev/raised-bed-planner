@@ -2,13 +2,18 @@
 
 Run it on your computer:
     uv run streamlit run app.py --server.port 8575 --server.headless true --server.address localhost
+
+Online (Streamlit Community Cloud) it asks people to sign in with Google first; see garden/account.py.
 """
 
 import streamlit as st
 
-from garden import store, ui
+from garden import account, store, ui
 
 st.set_page_config(page_title="Raised bed garden", page_icon=":material/yard:", layout="wide")
+
+# Online, nothing below runs until someone signs in. On your computer this does nothing.
+account.gate()
 
 # Once something is planted, the app opens on Today; until then, on Start here.
 in_season = store.any_planted(ui.plan_year())

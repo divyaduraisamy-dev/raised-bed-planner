@@ -1,7 +1,7 @@
 """Hardiness zone and frost dates for a US ZIP code.
 
 Reads the tables in data/location/ (built by tools/build_location_data.py). Nothing is looked up
-online: the ZIP code never leaves this computer.
+online: the ZIP code is never sent to a geocoding service.
 
 - Zone: 2023 USDA Plant Hardiness Zone Map ZIP listing (PRISM Group, Oregon State University).
 - Frost dates: the nearest NOAA weather station's 1991-2020 normals for 32 F nights.

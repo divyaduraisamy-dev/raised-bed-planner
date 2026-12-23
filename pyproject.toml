@@ -6,11 +6,10 @@ version = "0.1.0"
 description = "A raised bed garden planner and season helper for beginning gardeners"
 requires-python = ">=3.13"
 dependencies = [
-    "authlib>=1.10.0",
     "numpy>=2.5.5",
     "psycopg[binary]>=3.3.10",
     "sqlalchemy>=2.1.10",
-    "streamlit>=1.69.0",
+    "streamlit[auth]>=1.69.0",
 ]
 
 [tool.uv]

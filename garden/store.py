@@ -276,11 +276,13 @@ def set_wish(plant_id: str, squares: int) -> None:
         if squares <= 0:
             con.execute(q("DELETE FROM wishlist WHERE owner = :me AND plant_id = :pid"), args)
         else:
+            # The owner appears twice, under two names: Postgres refuses one parameter that it reads
+            # as two different types (text and varchar).
             con.execute(
                 q("INSERT INTO wishlist (owner, plant_id, squares, seq) VALUES (:me, :pid, :n, "
-                  "(SELECT COALESCE(MAX(seq), 0) + 1 FROM wishlist WHERE owner = :me)) "
+                  "(SELECT COALESCE(MAX(seq), 0) + 1 FROM wishlist WHERE owner = :me_again)) "
                   "ON CONFLICT (owner, plant_id) DO UPDATE SET squares = excluded.squares"),
-                args,
+                args | {"me_again": me},
             )
 
 

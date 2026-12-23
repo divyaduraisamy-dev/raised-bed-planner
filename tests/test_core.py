@@ -332,6 +332,13 @@ def test_delete_everything_removes_only_that_owners_garden():
         assert len(store.list_beds()) == 1 and store.get_setting("plan_year") == 2027
 
 
+def test_sign_in_packages_are_installed():
+    # Streamlit's Google sign-in imports this when someone clicks "Sign in with Google". It needs both
+    # Authlib and httpx, which the streamlit[auth] option installs; without httpx the click crashes.
+    import authlib.integrations.starlette_client  # noqa: F401
+    import httpx  # noqa: F401
+
+
 def test_online_version_uses_the_online_database_and_needs_sign_in(tmp_path, monkeypatch):
     online_db = tmp_path / "online.db"
     monkeypatch.setenv("GARDEN_MODE", "online")
@@ -344,6 +351,22 @@ def test_online_version_uses_the_online_database_and_needs_sign_in(tmp_path, mon
     assert online_db.exists()
     monkeypatch.setenv("GARDEN_MODE", "local")
     assert store.list_beds() == []  # the computer garden is separate
+
+
+def test_no_sql_statement_uses_a_parameter_twice():
+    # Postgres can read one parameter used in two places as two types and refuse the statement
+    # (SQLite never complains), so each place gets its own name.
+    import ast
+    import re
+
+    tree = ast.parse((ROOT / "garden" / "store.py").read_text())
+    statements = [n.args[0].value for n in ast.walk(tree)
+                  if isinstance(n, ast.Call) and getattr(n.func, "id", None) == "q"
+                  and n.args and isinstance(n.args[0], ast.Constant)]
+    assert len(statements) > 20
+    for sql in statements:
+        names = re.findall(r"(?<!:):(\w+)", sql)
+        assert len(names) == len(set(names)), sql
 
 
 def test_wishlist_keeps_its_order_when_amounts_change():

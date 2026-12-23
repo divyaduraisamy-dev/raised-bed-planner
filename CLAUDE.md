@@ -20,7 +20,9 @@ gardens are saved in a Neon Postgres database. Read README.md first.
   account, gardens in Neon Postgres. Every store query must filter by `owner` (garden/account.py);
   the database must never hold emails, names or raw Google IDs. Keep "Delete my garden" working.
   The computer version stays separate and needs no sign-in. SQL in garden/store.py must run on both
-  SQLite and Postgres.
+  SQLite and Postgres: give each parameter its own name within a statement (Postgres can read one
+  name used twice as two types; a test checks this), and run the Neon test after any SQL change.
+- Google sign-in needs `streamlit[auth]` (Authlib and httpx), not Authlib alone.
 - Secrets live only in .streamlit/secrets.toml (git-ignored) and the Streamlit Cloud Secrets box. The
   user fills them in; never type, print or commit them. Test the online pages with the
   "garden-app-online" preview (port 8577, local SQLite stand-in), and the real database only with

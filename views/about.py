@@ -78,6 +78,13 @@ st.write(
     "use and shared under the CC BY 4.0 license."
 )
 
+st.subheader("Fonts")
+st.write(
+    "Text is set in Rubik, by The Rubik Project Authors, and headings in Londrina Solid, by The Londrina "
+    "Solid Authors. Both are free under the SIL Open Font License 1.1 and are kept with the app, so "
+    "your browser doesn't ask any other server for them."
+)
+
 st.subheader("Your data")
 WEATHER_NOTE = (
     "The weather request sends your ZIP code's center point, rounded to within about a mile, to Open-Meteo, "

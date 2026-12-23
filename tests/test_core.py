@@ -378,3 +378,55 @@ def test_online_database_round_trip(monkeypatch):
         finally:
             store.delete_everything()
         assert store.list_beds() == []
+
+
+# The look (matches the MACSC Recipe Finder) --------------------------------------------------------
+
+import tomllib  # noqa: E402
+
+from garden import look  # noqa: E402
+
+
+def test_look_matches_the_theme_file_and_the_fonts_are_kept_in_the_app():
+    config = tomllib.loads((ROOT / ".streamlit" / "config.toml").read_text())
+    theme = config["theme"]
+    light = look.PALETTES["light"]
+    assert theme["backgroundColor"] == light["bg"]
+    assert theme["secondaryBackgroundColor"] == light["soft"]
+    assert theme["textColor"] == light["fg"]
+    # Dark mode finds :gray[...] and :orange[...] words by these exact colors.
+    assert theme["grayTextColor"] == look.GRAY_TEXT
+    assert theme["orangeTextColor"] == look.ORANGE_TEXT
+    assert config["server"]["enableStaticServing"] is True
+    families = set()
+    for face in theme["fontFaces"]:
+        assert face["url"].startswith("app/static/"), "fonts come from this app, not Google Fonts"
+        assert (ROOT / face["url"].removeprefix("app/")).is_file(), face["url"]
+        families.add(face["family"])
+    assert families == {"Rubik", "Londrina Solid"}
+    for license_file in ("OFL-Rubik.txt", "OFL-LondrinaSolid.txt"):
+        assert "SIL Open Font License" in (ROOT / "static" / "fonts" / license_file).read_text()
+
+
+def test_page_style_follows_the_text_size_and_colors():
+    light = look.page_css("light", "normal")
+    dark = look.page_css("dark", "xlarge")
+    assert "font-size: 18px" in light and "--bg: #F2EAD3" in light
+    assert "font-size: 25px" in dark and "--bg: #000000" in dark
+    assert look._rgb("#8A3B12") == "rgb(138, 59, 18)"
+    assert look._rgb(look.GRAY_TEXT) in dark
+
+
+def test_text_size_and_colors_are_saved_with_the_garden():
+    from streamlit.testing.v1 import AppTest
+
+    at = AppTest.from_file(str(ROOT / "app.py"), default_timeout=30).run()
+    assert not at.exception
+    assert at.session_state["look_size"] == "normal" and at.session_state["look_mode"] == "light"
+    at.segmented_control(key="look_size").set_value("large").run()
+    at.button(key="invert").click().run()
+    assert not at.exception
+    assert store.get_setting("look") == {"mode": "dark", "size": "large"}
+    # A new visit picks the saved choice back up.
+    again = AppTest.from_file(str(ROOT / "app.py"), default_timeout=30).run()
+    assert again.session_state["look_size"] == "large" and again.session_state["look_mode"] == "dark"

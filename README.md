@@ -24,6 +24,10 @@ to check for as plants grow, and when to pick. The bed map colors each square by
 and heat warnings come from the forecast, and "See another day" previews any date. Reminders stay
 inside the app.
 
+**Easy to read.** The look matches the MACSC Recipe Finder: black text on cream, large text, and big
+rounded buttons. A strip at the top of every page sets the text size (A, A+, A++) and switches
+between light and dark colors. The choice is saved with your garden.
+
 ## Run it
 
 In Terminal:
@@ -99,6 +103,11 @@ a throwaway garden and deletes it).
 - **Frost dates:** NOAA U.S. Climate Normals 1991-2020, from the weather station nearest the ZIP
   code (`data/location/frost_stations.csv`).
 - **ZIP code locations:** US Census Bureau 2025 Gazetteer (`data/location/zip_points.csv`).
+- **Fonts:** Rubik (The Rubik Project Authors) for text and Londrina Solid (The Londrina Solid
+  Authors) for headings, both under the SIL Open Font License 1.1. The font files and their licenses
+  are kept in `static/fonts/`, so the app never asks Google Fonts or any other server for them. The
+  colors and fonts are set in `.streamlit/config.toml`; the dark colors and the text size strip are
+  in `garden/look.py`.
 
 Credits and terms for the location data are in `data/location/NOTICE.md`. To rebuild those tables,
 run `uv run python tools/build_location_data.py` (it downloads about 56 MB into `data/raw/`, which

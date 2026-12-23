@@ -28,11 +28,11 @@ FAMILY_COLORS = {
 DEFAULT_COLORS = ("#E9E4D4", "#3B3A30")
 
 CSS = """
-.bm { font-family: inherit; color: #2b2b24; }
+.bm { font-family: inherit; color: var(--fg, #2b2b24); }
 .fit { display: inline-block; max-width: 100%; }
-.edge { text-align: center; font-size: 12px; color: #6b6655; margin: 2px 0; letter-spacing: .03em; }
+.edge { text-align: center; font-size: 12px; color: var(--muted, #6b6655); margin: 2px 0; letter-spacing: .03em; }
 .row { display: flex; align-items: stretch; gap: 4px; }
-.side { writing-mode: vertical-rl; transform: rotate(180deg); font-size: 12px; color: #6b6655;
+.side { writing-mode: vertical-rl; transform: rotate(180deg); font-size: 12px; color: var(--muted, #6b6655);
         text-align: center; letter-spacing: .03em; }
 .frame { background: #9b7653; padding: 6px; border-radius: 8px; overflow-x: auto; }
 .grid { display: grid; gap: 3px; }

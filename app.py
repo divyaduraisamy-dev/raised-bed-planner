@@ -8,9 +8,12 @@ Online (Streamlit Community Cloud) it asks people to sign in with Google first; 
 
 import streamlit as st
 
-from garden import account, store, ui
+from garden import account, look, store, ui
 
 st.set_page_config(page_title="Raised bed garden", page_icon=":material/yard:", layout="wide")
+
+# The cream-and-black look and the text size / color strip at the top of every page (garden/look.py).
+look.start()
 
 # Online, nothing below runs until someone signs in. On your computer this does nothing.
 account.gate()

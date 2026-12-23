@@ -1,9 +1,44 @@
+# The look matches the MACSC Recipe Finder: black text on cream. The app has its own text size and
+# light / dark switch at the top of each page (dark colors are in garden/look.py).
+# Secrets do NOT go here (use .streamlit/secrets.toml, which git ignores).
 [theme]
 base = "light"
-primaryColor = "#3f6b3a"
-backgroundColor = "#faf7ef"
-secondaryBackgroundColor = "#efe8d6"
-textColor = "#2b2b24"
+backgroundColor = "#F2EAD3"
+secondaryBackgroundColor = "#E6DBBC"
+textColor = "#000000"
+primaryColor = "#000000"
+# Quiet gray words and orange warnings. garden/look.py repaints these two for dark mode, so if you
+# change them here, change GRAY_TEXT and ORANGE_TEXT there too (a test checks they match).
+grayTextColor = "#4A463C"
+orangeTextColor = "#8A3B12"
+
+# Fonts: Rubik for text, Londrina Solid for headings. The font files are kept in static/fonts (with
+# their licenses), so visitors' browsers never ask Google Fonts for them.
+font = "Rubik, sans-serif"
+headingFont = "'Londrina Solid', sans-serif"
+headingFontWeights = [400, 400, 400, 400, 400, 400]
+
+[[theme.fontFaces]]
+family = "Rubik"
+url = "app/static/fonts/Rubik-Variable.ttf"
+style = "normal"
+weight = "300 900"
+
+[[theme.fontFaces]]
+family = "Rubik"
+url = "app/static/fonts/Rubik-Italic-Variable.ttf"
+style = "italic"
+weight = "300 900"
+
+[[theme.fontFaces]]
+family = "Londrina Solid"
+url = "app/static/fonts/LondrinaSolid-Regular.ttf"
+style = "normal"
+weight = 400
+
+[server]
+# Serves the font files in static/.
+enableStaticServing = true
 
 [browser]
 # Keep this private app from sending usage statistics to Streamlit.

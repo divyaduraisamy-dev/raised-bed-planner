@@ -91,6 +91,13 @@ def database_url() -> str | None:
     return url.strip() if isinstance(url, str) and url.strip() else None
 
 
+def has_garden() -> bool:
+    """True when the app knows whose garden this is and can reach where it's saved."""
+    if not mode.is_online():
+        return True
+    return sign_in_ready() and bool(database_url()) and bool(_user().is_logged_in)
+
+
 # What people see ----------------------------------------------------------------------------------
 
 

@@ -53,3 +53,11 @@ gardens are saved in a Neon Postgres database. Read README.md first.
 ## Style
 - Plain language for beginners. No emojis anywhere (UI, docs, captions). Monochrome Material icons
   are fine.
+- The look matches the MACSC Recipe Finder (decided by the user 2026-12-22): black on cream
+  (#F2EAD3), Rubik text, Londrina Solid headings, pill buttons, a text size strip (A, A+, A++;
+  A is the default) and a light / dark switch, saved with the garden. Styling lives in
+  garden/look.py; the light colors and fonts are in .streamlit/config.toml, and a test checks the two
+  agree. Fonts are kept in static/fonts with their licenses: never load fonts from Google Fonts or
+  another outside server.
+- Labels must never be cut off, at any text size. For a row of text with buttons beside it, use
+  `ui.text_and_buttons`, not a narrow `st.columns` column. Check new pages at A++ and in dark mode.

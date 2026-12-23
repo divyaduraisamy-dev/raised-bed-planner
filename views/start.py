@@ -19,7 +19,7 @@ DESCRIPTIONS = {
 
 for i, (name, label, done, detail) in enumerate(ui.status(), start=1):
     with st.container(border=True):
-        left, right = st.columns([4, 1], vertical_alignment="center")
+        left, right = ui.text_and_buttons(name, "center")
         with left:
             icon = ":material/check_circle:" if done else ":material/radio_button_unchecked:"
             st.markdown(f"#### {icon} {i}. {label}")

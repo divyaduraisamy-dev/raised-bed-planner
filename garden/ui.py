@@ -60,6 +60,17 @@ def page_link(name: str, label: str, icon: str | None = None) -> None:
         st.page_link(PAGES[name], label=label, icon=icon)
 
 
+def text_and_buttons(key: str, align: str = "center"):
+    """A card row: text on the left, buttons on the right. `key` must be unique on the page.
+
+    The button side is as wide as its labels and the text gets the rest, so labels are never cut off
+    at the larger text sizes. The text keeps a minimum width (garden/look.py), so on a narrow screen
+    the buttons move under the text.
+    """
+    row = st.container(horizontal=True, wrap=True, vertical_alignment=align, gap="small")
+    return row.container(width="stretch", key=f"cardtext_{key}"), row.container(width="content")
+
+
 def go_to_guide(pid: str) -> None:
     st.session_state["guide_plant"] = pid
     st.switch_page(PAGES["guide"])

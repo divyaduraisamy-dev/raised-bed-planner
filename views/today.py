@@ -89,7 +89,7 @@ SECTIONS = [
 def card(t: SE.Task) -> None:
     marked = t.can_mark and t.done
     with st.container(border=True):
-        left, right = st.columns([4, 1], vertical_alignment="center")
+        left, right = ui.text_and_buttons(t.key, "center")
         with left:
             title = f":gray[~~{t.title}~~]" if marked else f"**{t.title}**"
             st.markdown(f"{ICONS.get(t.kind, '')} {title}")
@@ -115,7 +115,7 @@ def check_card(group: list[SE.Task]) -> None:
     """All the 'check for' reminders as one walk around the garden, a line per plant."""
     open_ = [t for t in group if not t.done]
     with st.container(border=True):
-        left, right = st.columns([4, 1], vertical_alignment="top")
+        left, right = ui.text_and_buttons("check-all", "top")
         with left:
             if open_:
                 st.markdown(":material/search: **Walk the garden and look for:**")

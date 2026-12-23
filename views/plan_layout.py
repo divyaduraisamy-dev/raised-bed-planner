@@ -72,16 +72,17 @@ if st.session_state.get("selected_bed") != bed.id:
     st.session_state["selected_bed"] = bed.id
     st.session_state.pop("selected", None)
 
-c1, c2, c3 = st.columns([2, 2, 3])
+# A row that wraps, so the buttons keep their full labels at any text size.
+actions = st.container(horizontal=True, wrap=True, gap="small")
 has_plan = any(store.get_layout(b.id, year) for b in beds)
-if c1.button("Suggest a layout", type="primary", icon=":material/auto_awesome:", disabled=not wishes,
+if actions.button("Suggest a layout", type="primary", icon=":material/auto_awesome:", disabled=not wishes,
              help=None if wishes else "Pick plants on the What to grow page first."):
     if has_plan:
         confirm_suggest()
     else:
         run_suggestion()
         st.rerun()
-if c2.button("Clear this bed", icon=":material/layers_clear:", disabled=not layout):
+if actions.button("Clear this bed", icon=":material/layers_clear:", disabled=not layout):
     confirm_clear(bed)
 
 # What a tap does ---------------------------------------------------------------------------

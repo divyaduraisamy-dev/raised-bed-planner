@@ -74,7 +74,7 @@ def confirm_remove(bed: store.Bed) -> None:
 beds = store.list_beds()
 for bed in beds:
     with st.container(border=True):
-        left, right = st.columns([4, 1], vertical_alignment="center")
+        left, right = ui.text_and_buttons(f"bed{bed.id}", "center")
         with left:
             st.markdown(f"#### {bed.name}")
             north = {"long": "a long side faces north", "short": "a short side faces north", "unsure": "north side not checked yet"}[bed.north]
